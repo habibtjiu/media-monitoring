@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-04T10:48:26.373662+00:00",
- "generated_at_wib": "04 Dec 2026, 17:48 WIB",
+ "generated_at": "2026-12-04T19:29:36.545651+00:00",
+ "generated_at_wib": "05 Dec 2026, 02:29 WIB",
  "items": [
   {
    "brand": "Sea Bank",
@@ -32,6 +32,35 @@
    "topic": "Fraud & Scam"
   },
   {
+   "brand": "Sea Bank",
+   "channel": "Media Online",
+   "comparisonWeight": 1,
+   "date": "2026-12-04",
+   "emotion": "Trust",
+   "engagement": 0,
+   "hashtags": [
+    "#SeaBank"
+   ],
+   "id": "m384efd1703a9",
+   "keywords": [
+    "sea bank",
+    "hoaks",
+    "undian",
+    "berhadiah"
+   ],
+   "language": "Indonesia",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcV9OSmFSM0JOQkpRR1lMa3gwMkRmN3BGN0YtaUhjMS1qN3dnSmRjNk1DV1U4bTN4dndhTlZ6T0hUMW5RMWN1RUtuTk1fUFhHb1oyYjBKQzhpVW9LcW9QUnlMR2ZiMWlOMkJHWmtXaTdXclJlWm9yRTBvcmptVWdvbXJFOU1QVXpRaWNaeDBRTjE3T1VhaUlpWEN6M3B0dDFoTVdQOWpuZ0ZZaFBkOEYwVF9rcy1KVlBjbW5qNk1aOERvQ3REX3F5aXRpMHpzQV9P?oc=5",
+   "organization": "Sea Bank",
+   "person": "",
+   "region": "Nasional",
+   "sentiment": "Neutral",
+   "sentimentWeight": 1,
+   "source": "Kementerian Komunikasi dan Digital",
+   "statement": "[HOAKS] Undian Berhadiah Umroh Hingga Emas Spesial Festival Akhir Tahun dari Seabank Kementerian Komunikasi dan Digital",
+   "title": "[HOAKS] Undian Berhadiah Umroh Hingga Emas Spesial Festival Akhir Tahun dari Seabank - Kementerian Komunikasi dan Digital",
+   "topic": "Bank Artha Graha Internasional"
+  },
+  {
    "brand": "Bank Saqu",
    "channel": "Media Online",
    "comparisonWeight": 1,
@@ -41,7 +70,7 @@
    "hashtags": [
     "#BankSaqu"
    ],
-   "id": "mb68000b2bf13",
+   "id": "mdc73d97a4573",
    "keywords": [
     "bank saqu",
     "makan",
@@ -49,7 +78,7 @@
     "tahun"
    ],
    "language": "Indonesia",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAyYnFfejRhSEJDNG9yNlRPcXJXTE5Ya242RlgyaVg4R2tsMEpTdmEtSlFCMDFVLW1WWWxuQlZ0YnYzeTBrMW4xN0pabkYyZ0xtX1RTQTFuZEtEUDJZbnI3bW95MGZiQQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8yRTZocFctUzM3OGp5d1EycTc1NElnWmRsQ3l5d2duNVloZzVGNUg4dXUxVnVKWWlqdzFQa0VCWE5NWnVFUWZta2ZpMmJfeTNPQkNVSlJTUnhuYWFEckJ6T3h2NzV6UQ?oc=5",
    "organization": "Bank Saqu",
    "person": "",
    "region": "Nasional",
@@ -360,7 +389,7 @@
    "hashtags": [
     "#AlloBank"
    ],
-   "id": "m879a8978978f",
+   "id": "mbff7a98ed2e5",
    "keywords": [
     "allo bank",
     "bidik",
@@ -368,7 +397,7 @@
     "kredit"
    ],
    "language": "Indonesia",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1kZUNGYnROQUdUZmdudGxnSW1GR21kOHNpTE85dldnNVF1X2lLNE1CazJqNUdSUHNUdXFPcV9SNjc0T01FUEh2NV9TQ0xpYkZmMFE0RnJXUURDdFV0dWJaYTlGdHd5UQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4yemV4OXF2QlVCT2xrLVlhUnRSZG1nQTY4eWFoYkxlcUFoMFB5SU85NFJzZjhXanJaMmYzOFJaMlBWVTJFMHNTVzN1REFaVzlHdXc0M2hXX19sQ3FGelFPWmdHd1lTQQ?oc=5",
    "organization": "Allo Bank",
    "person": "",
    "region": "Nasional",
@@ -406,35 +435,6 @@
    "source": "Demokratis.co.id",
    "statement": "Allo Bank Bidik Pertumbuhan Kredit Hingga 20 Persen pada 2027 Demokratis.co.id",
    "title": "Allo Bank Bidik Pertumbuhan Kredit Hingga 20 Persen pada 2027 - Demokratis.co.id",
-   "topic": "Bank Artha Graha Internasional"
-  },
-  {
-   "brand": "Sea Bank",
-   "channel": "Media Online",
-   "comparisonWeight": 1,
-   "date": "2026-12-02",
-   "emotion": "Trust",
-   "engagement": 0,
-   "hashtags": [
-    "#SeaBank"
-   ],
-   "id": "me9c4a2d5daa0",
-   "keywords": [
-    "sea bank",
-    "moody",
-    "naikkan",
-    "peringkat"
-   ],
-   "language": "Indonesia",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQOHJPcnBWR0pPdlBVY1paVzRLRGhkQmVJZkZmajFtUzJJWnY3SzB4NUh5ckNQQ1k2YjVxRWhHZ2ZveTRtVjFUM1p0TTFvVTExQWlLaUJ6NjI1OUE1UHc1cXZMNmJJclZvUGxPbDJhdXIxM19YOTh6RjAzMFRsaWFvODhGMk82OWF1MVZxY1d2MlZlWFdUOVJLd2lRUXB0aXRmVTJwS2tXS0F0WjNMd2JlWUhlNVhBZjZsbjA0SmVYMmsxb2laRUMyZDVR?oc=5",
-   "organization": "Sea Bank",
-   "person": "",
-   "region": "Nasional",
-   "sentiment": "Positive",
-   "sentimentWeight": 1,
-   "source": "Riau Green.com",
-   "statement": "Moody's Naikkan Peringkat Simpanan dan Penerbit SeABank ke Ba2 dengan Prospek Stabil Riau Green.com",
-   "title": "Moody's Naikkan Peringkat Simpanan dan Penerbit SeABank ke Ba2 dengan Prospek Stabil - Riau Green.com",
    "topic": "Bank Artha Graha Internasional"
   },
   {
@@ -587,35 +587,6 @@
    "channel": "Media Online",
    "comparisonWeight": 1,
    "date": "2026-12-02",
-   "emotion": "Anticipation",
-   "engagement": 0,
-   "hashtags": [
-    "#AlloBank"
-   ],
-   "id": "mb41802f7da86",
-   "keywords": [
-    "allo bank",
-    "kredit",
-    "dengan",
-    "strategi"
-   ],
-   "language": "Indonesia",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1Na2wtMnhEU3Y3dG1SblYzU1RKLUxQREtWOUZUQjlhN0FheUpOd3dDeklDMkJVNkQxQlA3MDdCdzVEUU1VeXppZk44WV9hY2ZvZUNkWUk1WlpNU2o3a2N4SmdyZXc?oc=5",
-   "organization": "Allo Bank",
-   "person": "",
-   "region": "Nasional",
-   "sentiment": "Positive",
-   "sentimentWeight": 1,
-   "source": "Demokratis.co.id",
-   "statement": "Bank Digital Pacu Kredit dengan Strategi Ekspansi pada 2027 Demokratis.co.id",
-   "title": "Bank Digital Pacu Kredit dengan Strategi Ekspansi pada 2027 - Demokratis.co.id",
-   "topic": "Bank Artha Graha Internasional"
-  },
-  {
-   "brand": "Allo Bank",
-   "channel": "Media Online",
-   "comparisonWeight": 1,
-   "date": "2026-12-02",
    "emotion": "Trust",
    "engagement": 0,
    "hashtags": [
@@ -728,32 +699,32 @@
    "topic": "Bank Artha Graha Internasional"
   },
   {
-   "brand": "Allo Bank",
+   "brand": "Sea Bank",
    "channel": "Media Online",
    "comparisonWeight": 1,
-   "date": "2026-12-02",
+   "date": "2026-12-01",
    "emotion": "Trust",
    "engagement": 0,
    "hashtags": [
-    "#AlloBank"
+    "#SeaBank"
    ],
-   "id": "m94891bb35c52",
+   "id": "mea75a9b67bdb",
    "keywords": [
-    "allo bank",
-    "perkuat",
-    "keamanan",
-    "siber"
+    "sea bank",
+    "shopeepay",
+    "integrasikan",
+    "spaylater"
    ],
    "language": "Indonesia",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE55cjQ3aTBocHpCbXhEOVVDem82M0pfcXVSc0pua3ZINnZDVjhXck9hczFUZmgybEs3R1RlMGFwdjZBaVpYeW1rWlNSQmhqdzhNdzVN?oc=5",
-   "organization": "Allo Bank",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOb3A0Zy16S2Y3dFhiem1Ma1RzaXRpcnlHeFlUM2VIT0dBZVhXTXZ4OUNKaC1FblA4TnRMc3pLT0k1SzA0YmJUVWswSWtUNXBFRVhXLXdTVlZTNlJXWVdRZGI5bEUzeDNDLU1LazBuajF3WDZiRkFyN05KaloxblZ0TUdZbUlhMVIycG9DZlB2V05faGFNS3pmTGlESkVLVjR4amVYandzVENySDBIdlBqSUtvU2lEOEVtWnE3cQ?oc=5",
+   "organization": "Sea Bank",
    "person": "",
    "region": "Nasional",
-   "sentiment": "Positive",
+   "sentiment": "Neutral",
    "sentimentWeight": 1,
-   "source": "شبكة تواصل الإخبارية",
-   "statement": "Allo Bank Perkuat Keamanan Siber Hadapi Lonjakan Transaksi 2027 شبكة تواصل الإخبارية",
-   "title": "Allo Bank Perkuat Keamanan Siber Hadapi Lonjakan Transaksi 2027 - شبكة تواصل الإخبارية",
+   "source": "KONTAN",
+   "statement": "ShopeePay Integrasikan SPayLater hingga Kartu Kredit dan Debit untuk Pembayaran QRIS KONTAN",
+   "title": "ShopeePay Integrasikan SPayLater hingga Kartu Kredit dan Debit untuk Pembayaran QRIS - KONTAN",
    "topic": "Bank Artha Graha Internasional"
   },
   {
@@ -870,6 +841,64 @@
    "source": "CNN Indonesia",
    "statement": "Bawa Semangat Kuta Kita, Berawa Sunset Market Hadir di Canggu CNN Indonesia",
    "title": "Bawa Semangat Kuta Kita, Berawa Sunset Market Hadir di Canggu - CNN Indonesia",
+   "topic": "Bank Artha Graha Internasional"
+  },
+  {
+   "brand": "Artha Graha",
+   "channel": "Media Online",
+   "comparisonWeight": 1,
+   "date": "2026-11-29",
+   "emotion": "Trust",
+   "engagement": 0,
+   "hashtags": [
+    "#BankArthaGraha"
+   ],
+   "id": "mf631f71e5488",
+   "keywords": [
+    "bank artha graha internasional",
+    "bank artha graha",
+    "artha graha",
+    "ratusan"
+   ],
+   "language": "Indonesia",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeEtCRjFKRkw2SXVqZEFnc0owTWVKWU5nT1ZmQVp1Q2tSR2FpcnlJLTBTU2g4YmItOXloeGJ5emNKNUVGa1hpcmZ2OUFwVldmdDByeG5pRTY5NHNTbkhFMzVlVXVCNExIYUpQc3RTY09oUDdOUDlfeU9WZlhKRFhqSlN0TDRQWjZPSG9naUxRMmt6YzRmQjFzX2tmc2N5X1owNUJmZzJFLWxCeEVwdzNQOUVURGNoMDg?oc=5",
+   "organization": "Bank Artha Graha Internasional",
+   "person": "",
+   "region": "Nasional",
+   "sentiment": "Neutral",
+   "sentimentWeight": 1,
+   "source": "Kabarbatam.com",
+   "statement": "Ratusan UMKM Binaan MEG dan Artha Graha Peduli Meriahkan Peluncuran Blue Policing di Rempang Kabarbatam.com",
+   "title": "Ratusan UMKM Binaan MEG dan Artha Graha Peduli Meriahkan Peluncuran Blue Policing di Rempang - Kabarbatam.com",
+   "topic": "(CSSR) Artha Graha Peduli - BAGI"
+  },
+  {
+   "brand": "Artha Graha",
+   "channel": "Media Online",
+   "comparisonWeight": 1,
+   "date": "2026-11-29",
+   "emotion": "Anticipation",
+   "engagement": 0,
+   "hashtags": [
+    "#BankArthaGraha"
+   ],
+   "id": "md2f9ac2ca560",
+   "keywords": [
+    "bank artha graha internasional",
+    "bank artha graha",
+    "artha graha",
+    "polri"
+   ],
+   "language": "Indonesia",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOd3NZWVJiTS1PTE1CQkdmSk91Z0xyWXBtc25NamlFT2gtSjlMemo1dEZTMlhZM1JLaHRpY0hJcmVScWlkdVF0cS1uOHZjR0dRcE1aNklXeDRzSFZsR2dzLUQ2Y2VMSU83YmU3aFVHd3lyMGxobk50Z0JsaEpDXzJrUTlqVFhlZ3lTN1d0dUhSVkVUQkRkZmdKaHB2Nl9YLWRDS0swS0pTN3YxaXprYXVR?oc=5",
+   "organization": "Bank Artha Graha Internasional",
+   "person": "",
+   "region": "Nasional",
+   "sentiment": "Positive",
+   "sentimentWeight": 1,
+   "source": "RM.ID",
+   "statement": "Polri Luncurkan Blue Policing di Rempang, Siapkan 2.000 Lapangan Kerja RM.ID",
+   "title": "Polri Luncurkan Blue Policing di Rempang, Siapkan 2.000 Lapangan Kerja - RM.ID",
    "topic": "Bank Artha Graha Internasional"
   },
   {
@@ -1018,6 +1047,64 @@
    "topic": "(CSSR) Artha Graha Peduli - BAGI"
   },
   {
+   "brand": "Artha Graha",
+   "channel": "Media Online",
+   "comparisonWeight": 1,
+   "date": "2026-11-28",
+   "emotion": "Trust",
+   "engagement": 0,
+   "hashtags": [
+    "#BankArthaGraha"
+   ],
+   "id": "maec8261254f5",
+   "keywords": [
+    "bank artha graha internasional",
+    "bank artha graha",
+    "artha graha",
+    "perkuat"
+   ],
+   "language": "Indonesia",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBUb24zaVY0UVZ4NXhJeHRMaFpqT0IwaE5UQkQzWl9faTM3WlR5ZVJjX0toLTVnbl9uN3hyR25pWE9rVlB0SXhjZFBJc2U5MzZYazJSQnhfdTloYkpZLVNoVklzNWFOUV9Cb3c?oc=5",
+   "organization": "Bank Artha Graha Internasional",
+   "person": "",
+   "region": "Nasional",
+   "sentiment": "Positive",
+   "sentimentWeight": 1,
+   "source": "Lensa Hukum",
+   "statement": "Artha Graha Perkuat Lingkungan dan Ekonomi Pesisir Batam Lensa Hukum",
+   "title": "Artha Graha Perkuat Lingkungan dan Ekonomi Pesisir Batam - Lensa Hukum",
+   "topic": "Bank Artha Graha Internasional"
+  },
+  {
+   "brand": "Artha Graha",
+   "channel": "Media Online",
+   "comparisonWeight": 1,
+   "date": "2026-11-27",
+   "emotion": "Anticipation",
+   "engagement": 0,
+   "hashtags": [
+    "#BankArthaGraha"
+   ],
+   "id": "mdae381dfbc77",
+   "keywords": [
+    "bank artha graha internasional",
+    "bank artha graha",
+    "artha graha",
+    "program"
+   ],
+   "language": "Indonesia",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxORy0yN2NrODFCTmtIcXV4dzk2enJ1aU0zX19aNldveE9TOFZPTFUwbW9LUFJYcnMxR09jT2tKMXM2anRqcFJWb0kta2pUcTZOQ09GQ3Q1RUlvWWtuWHBIQXVFaEhncDhDNFF1SGktUkljQ0ZtNGozNFp2aU0wVWV0b05wOGt4NDF0MHRpWkhJVzVleXNnYV9EUl83QlZNOUtFTGJTWE9qODJaWS1tYVZZaXc2UllScVBTeU5falFFQWEwTTB4bG4zUGtLZElkZFpCOUo1TGRUX2VXMW9SLWl2d3NkdjZ6VE9tT3F6cXl4S3ptODA?oc=5",
+   "organization": "Bank Artha Graha Internasional",
+   "person": "",
+   "region": "Nasional",
+   "sentiment": "Positive",
+   "sentimentWeight": 1,
+   "source": "Sudut Batam",
+   "statement": "Program Blue Policing Resmi Diluncurkan di Rempang Eco-City, Perkuat Keamanan Laut dan Kesejahteraan Pesisir Sudut Batam",
+   "title": "Program Blue Policing Resmi Diluncurkan di Rempang Eco-City, Perkuat Keamanan Laut dan Kesejahteraan Pesisir - Sudut Batam",
+   "topic": "Bank Artha Graha Internasional"
+  },
+  {
    "brand": "Allo Bank",
    "channel": "Media Online",
    "comparisonWeight": 1,
@@ -1105,35 +1192,6 @@
    "topic": "Bank Artha Graha Internasional"
   },
   {
-   "brand": "Allo Bank",
-   "channel": "Media Online",
-   "comparisonWeight": 1,
-   "date": "2026-11-27",
-   "emotion": "Trust",
-   "engagement": 0,
-   "hashtags": [
-    "#AlloBank"
-   ],
-   "id": "m2ddc0fb66306",
-   "keywords": [
-    "allo bank",
-    "telah",
-    "buyback",
-    "saham"
-   ],
-   "language": "Indonesia",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1uZnkyeUFsaDJaZHlsU2dHbmNRMWFQREFJNmtXWjRGZTNONXlhaGx6QVRDVW5oSDJMaWIySENYajhLOEVnanNGUElyNmhRUlg1NjlCbU9ucXduanFJMjdzOHZVWkp6QQ?oc=5",
-   "organization": "Allo Bank",
-   "person": "",
-   "region": "Nasional",
-   "sentiment": "Neutral",
-   "sentimentWeight": 1,
-   "source": "TradingView",
-   "statement": "Allo Bank (BBHI) Telah Buyback Saham Rp 293 Miliar, Segini Dana yang Tersisa TradingView",
-   "title": "Allo Bank (BBHI) Telah Buyback Saham Rp 293 Miliar, Segini Dana yang Tersisa - TradingView",
-   "topic": "Bank Artha Graha Internasional"
-  },
-  {
    "brand": "Artha Graha",
    "channel": "Media Online",
    "comparisonWeight": 1,
@@ -1166,87 +1224,29 @@
    "brand": "Artha Graha",
    "channel": "Media Online",
    "comparisonWeight": 1,
-   "date": "2026-11-13",
+   "date": "2026-11-12",
    "emotion": "Trust",
    "engagement": 0,
    "hashtags": [
     "#BankArthaGraha"
    ],
-   "id": "ma57f5efe2a39",
+   "id": "mca0182b6333d",
    "keywords": [
     "bank artha graha internasional",
     "bank artha graha",
     "artha graha",
-    "kenang"
+    "wujud"
    ],
    "language": "Indonesia",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOd3FVcVJjZFhfQWxPVV9UVV9xckhEdmxDNGJIcVMyUndMa1JrcXVGS1dSQk1PelU3NzJOT1R5MUFLR3p2eWFuU3o4ejJETG5JRkZsWG8tUTJQZWIycTRBS0ZPX3lKR0RkSTlNQnB6SHlCZDg2YmJZczJHR0FxZkZvSDBBSlVTYmh2aGFvcHBjZU1kdUNnREplZE9oLVBxemZMQy1jQ2JKMUk0OUUy?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdFJNV1ZKM2pBdHpvMHBieEpqb1VPV3NNdUdSaUNRVXpVUU1CdzBNcllGc215WVUtUllXRk5QR3A4SmVtSlIxLVk3UzBCMVhjcUZrUTFOVGRRdi1MSHVJMHVfN3FmZGQ4eGdzN1lJVzh1RUNRTGhkRzRuZ25naVdVZ0F5SllSN0NVc3dsU3ZnZnRia0kzZ1hhMUYwcGFjLU9tc0xnbXB6Vi1nR0dD0gGyAUFVX3lxTFBkZEdqRTdmeXVjc3hGZEV0NjJuY3JCUG1FUmdjZTVjSkNudmRMSnpPeC1iV2Y0elRUckFfUkRrVEFmNG9Ib3laUm1TajBiWGN1bTJ6d09JcmFrOGsyWkg2Q2ZBT3JscWdPNDhRNWI3dE5mOGJpYm84bUZXblc5Nnk4cEE3Wjd2a2FHSHpUeDVqZGlpVXdqUjNTZDU5bWYyaVZPbmNlN1NXaUZnNnJqQzFUc0E?oc=5",
    "organization": "Bank Artha Graha Internasional",
    "person": "Tomy Winata",
    "region": "Nasional",
    "sentiment": "Neutral",
    "sentimentWeight": 1,
-   "source": "Indonesia Satu",
-   "statement": "Tomy Winata menyoroti Kenang Kepergian Ibunda, Tomy Winata Berbagi Lewat Baksos Artha Graha Peduli - Indonesia Satu.",
-   "title": "Kenang Kepergian Ibunda, Tomy Winata Berbagi Lewat Baksos Artha Graha Peduli - Indonesia Satu",
-   "topic": "(CSSR) Artha Graha Peduli - BAGI"
-  },
-  {
-   "brand": "Artha Graha",
-   "channel": "Media Online",
-   "comparisonWeight": 1,
-   "date": "2026-11-13",
-   "emotion": "Trust",
-   "engagement": 0,
-   "hashtags": [
-    "#BankArthaGraha"
-   ],
-   "id": "m8a83a8ecd196",
-   "keywords": [
-    "bank artha graha internasional",
-    "bank artha graha",
-    "artha graha",
-    "wujud"
-   ],
-   "language": "Indonesia",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMHpQSlRCMFBJZS15R1pGUVB3SzctNE5aWjdZXzhqR3lOdkE3T250R0J4V3RmSnd2X3RMUzZENk1LOTNyYS1MTk94Y19NdlhMenFRc3dQTUVGXzZzaXFSeEZySXFiR01kbVNOcEI3bUZvdUJwM2FETjlrY3I3MENYYVd3NFpDdFRnaThkalV5ZHB3bF94X0E4Mk1XaUFXT1k1R3RwSC0yRXBSWHhmM1BJSzMwdTNPanJZam5GZzZyMzdQM3N3d0ZRemtwYUhKR1h5Mlk4?oc=5",
-   "organization": "Bank Artha Graha Internasional",
-   "person": "Tomy Winata",
-   "region": "Nasional",
-   "sentiment": "Positive",
-   "sentimentWeight": 1,
-   "source": "Kompas.com",
-   "statement": "Tomy Winata menyoroti Foto : Wujud Bakti kepada Mendiang Ibunda, Tomy Winata Gelar Aksi Sosial melalui Artha Graha Peduli Halaman 2 - Kompas.com.",
-   "title": "Foto : Wujud Bakti kepada Mendiang Ibunda, Tomy Winata Gelar Aksi Sosial melalui Artha Graha Peduli Halaman 2 - Kompas.com",
-   "topic": "(CSSR) Artha Graha Peduli - BAGI"
-  },
-  {
-   "brand": "Artha Graha",
-   "channel": "Media Online",
-   "comparisonWeight": 1,
-   "date": "2026-11-13",
-   "emotion": "Trust",
-   "engagement": 0,
-   "hashtags": [
-    "#BankArthaGraha"
-   ],
-   "id": "m2b466d78a9b9",
-   "keywords": [
-    "bank artha graha internasional",
-    "bank artha graha",
-    "artha graha",
-    "wujud"
-   ],
-   "language": "Indonesia",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOSTBxR0cxSHgzd1Ftb0ZUdWZQdjc0T1VXR2VVd3NRc0twY1pLbmNia1dZNE1BV0ExLXdlZ1AwOVlHeHNfUVRZN3h4ZkZVX3NJWXByZUtOVEtZZHZOWHc0Q3RlQ2FUaE5pbFpRTzhOYXVIWE9JRVhRanU3NkgybTJxTzk2Q193NERaTEd3VmRma3lfVmpiX2pOeVg1SzJ6bXYxRGszYzFHbk5fOGdlMkZ5VlljandpRUNZT2VrdmVaeWNDR3lZNHg1RHByMzE4OXZ3dHRB?oc=5",
-   "organization": "Bank Artha Graha Internasional",
-   "person": "Tomy Winata",
-   "region": "Nasional",
-   "sentiment": "Positive",
-   "sentimentWeight": 1,
-   "source": "Kompas.com",
-   "statement": "Tomy Winata menyoroti Foto : Wujud Bakti kepada Mendiang Ibunda, Tomy Winata Gelar Aksi Sosial melalui Artha Graha Peduli Halaman 1 - Kompas.com.",
-   "title": "Foto : Wujud Bakti kepada Mendiang Ibunda, Tomy Winata Gelar Aksi Sosial melalui Artha Graha Peduli Halaman 1 - Kompas.com",
+   "source": "detikNews",
+   "statement": "Tomy Winata menyoroti Wujud Bakti Tomy Winata untuk Ibunda Lewat Baksos Artha Graha Peduli - detikNews.",
+   "title": "Wujud Bakti Tomy Winata untuk Ibunda Lewat Baksos Artha Graha Peduli - detikNews",
    "topic": "(CSSR) Artha Graha Peduli - BAGI"
   },
   {
@@ -1288,6 +1288,64 @@
    "hashtags": [
     "#BankArthaGraha"
    ],
+   "id": "m9c7e75ca8ecb",
+   "keywords": [
+    "bank artha graha internasional",
+    "bank artha graha",
+    "artha graha",
+    "kenang"
+   ],
+   "language": "Indonesia",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNT1JZQVowSFpQZFp6OG5tTGpzenRIdFAtS2V5Q1ZGWVpJRDhZb2REQWlGZHdOQ3p6REpaV3lEalJRd0lMVUt3ZlBvYzlLOFRscVZyelhxcF8tNnFlZS1BSEUtNUJSMGpzcHJTTUV6OTZwclNIMW1jclFpS1doNWQ5YVhWYnRaOHpvVlVfWVQ1dTI3N2tFMTdGakdvQmhNRTZ5Y1ZTdW53WWk?oc=5",
+   "organization": "Bank Artha Graha Internasional",
+   "person": "",
+   "region": "Nasional",
+   "sentiment": "Neutral",
+   "sentimentWeight": 1,
+   "source": "republika.co.id",
+   "statement": "Kenang Yuliana Winata, Artha Graha Peduli Gelar Bakti Sosial republika.co.id",
+   "title": "Kenang Yuliana Winata, Artha Graha Peduli Gelar Bakti Sosial - republika.co.id",
+   "topic": "(CSSR) Artha Graha Peduli - BAGI"
+  },
+  {
+   "brand": "Artha Graha",
+   "channel": "Media Online",
+   "comparisonWeight": 1,
+   "date": "2026-11-12",
+   "emotion": "Trust",
+   "engagement": 0,
+   "hashtags": [
+    "#BankArthaGraha"
+   ],
+   "id": "mc20f2c404522",
+   "keywords": [
+    "bank artha graha internasional",
+    "bank artha graha",
+    "artha graha",
+    "meninggal"
+   ],
+   "language": "Indonesia",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNT3lEU0xEUUJRbjdOLS1FcHNNcG5oZ21xRlltQkdqN2VKWlYzaWFBckttTnNRdEU5by1tOUV0anJpRHRyU3ZaN21CaF9qZ2NZZi1pbEh1R1VmekgwRTRNWmhvTDFoS2xWUkM1N0hRY2hSRUhidExGTHUzV3pKMGV2SjRWTXkxWTZSc0ZfODZmeTZfaEhVSE1OWXMwVXpfVnlhM0VZX1BhZHB5MWo3MHdqQlR1ZEd1Z9IBuwFBVV95cUxQTmNfc24yZzI1TUg2MUJkZWdsZkVoLVJuNzJSMi1wMW5fMmoycVZzekZxVzZtWHFJc0FpMGI1X0M5T0JxTlhueGgwM2JtVHlSc2MtdTlrUG90Y1NCWEM0NUVoZDJqc1RUanNubm1tRmdMZnY2X1J1VnZUTkdENWpXMVMtdU5FSTViRHZMcXBJdkhmTG0wZGhvd3RDejYwSFB4LW02R1Z1ZmhHYjVEakRFXzNhQ09YN3diREZB?oc=5",
+   "organization": "Bank Artha Graha Internasional",
+   "person": "Tomy Winata",
+   "region": "Nasional",
+   "sentiment": "Neutral",
+   "sentimentWeight": 1,
+   "source": "GenPI.co",
+   "statement": "Tomy Winata menyoroti Ibu Meninggal, Founder Artha Graha Peduli Tomy Winata Gelar Bakti Sosial Kedukaan - GenPI.co - GenPI.co.",
+   "title": "Ibu Meninggal, Founder Artha Graha Peduli Tomy Winata Gelar Bakti Sosial Kedukaan - GenPI.co - GenPI.co",
+   "topic": "(CSSR) Artha Graha Peduli - BAGI"
+  },
+  {
+   "brand": "Artha Graha",
+   "channel": "Media Online",
+   "comparisonWeight": 1,
+   "date": "2026-11-12",
+   "emotion": "Trust",
+   "engagement": 0,
+   "hashtags": [
+    "#BankArthaGraha"
+   ],
    "id": "m400c35ee133e",
    "keywords": [
     "bank artha graha internasional",
@@ -1317,7 +1375,7 @@
    "hashtags": [
     "#BankArthaGraha"
    ],
-   "id": "m8144afb48b3d",
+   "id": "m6e5a4247a043",
    "keywords": [
     "bank artha graha internasional",
     "bank artha graha",
@@ -1325,103 +1383,16 @@
     "gelar"
    ],
    "language": "Indonesia",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBoNjlXaU9zQUlfVjB2SnNIdWhjQUtQbi1uanVWdnZOMHRfaUVpMGRkYnZCTHd2c19qVENJd0wwMXJONDFFbnNnSXM1Z2RPbVl2a2kw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1PVlhBaVRVRmo0eml5LUFqRGkwR2V5ejFmLWdtYi1ZODRzWUNQRWNPRWpGUVQ4VVBjQnV5elE0Z2FzSmdUQzNTSW5BcnNzeWF4YkZmYS1iOFFaY21mUlpUV1BOcXN6M2M?oc=5",
    "organization": "Bank Artha Graha Internasional",
    "person": "",
    "region": "Nasional",
    "sentiment": "Neutral",
    "sentimentWeight": 1,
-   "source": "شبكة تواصل الإخبارية",
-   "statement": "AGP Gelar Bakti Sosial untuk Kenang Yuliana Winata شبكة تواصل الإخبارية",
-   "title": "AGP Gelar Bakti Sosial untuk Kenang Yuliana Winata - شبكة تواصل الإخبارية",
+   "source": "Lensa Hukum",
+   "statement": "AGP Gelar Bakti Sosial untuk Kenang Yuliana Winata Lensa Hukum",
+   "title": "AGP Gelar Bakti Sosial untuk Kenang Yuliana Winata - Lensa Hukum",
    "topic": "(CSSR) Artha Graha Peduli - BAGI"
-  },
-  {
-   "brand": "Artha Graha",
-   "channel": "Media Online",
-   "comparisonWeight": 1,
-   "date": "2026-11-12",
-   "emotion": "Trust",
-   "engagement": 0,
-   "hashtags": [
-    "#BankArthaGraha"
-   ],
-   "id": "m73e5a80defbe",
-   "keywords": [
-    "bank artha graha internasional",
-    "bank artha graha",
-    "artha graha",
-    "gelar"
-   ],
-   "language": "Indonesia",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOS0lybldBVFQ0eVctM1FQN2NsY1dqM0lBUWtKUEJfeUpuRnFLMXhlT2hjSEdhSVdhOEFTWVFZRW1FRGxicW5IQlJpYjdhTmhDUXBKYkUxT1B2a3pKX1dNTmRYMTZHZmMtVC1CYWwzN0o4bHVRZTBMdUU2bjNVbmttd00waHRueDh1czh4UVJHV0V2UHVVZnpsVnJRdm1JZVlKLTVpUjlnd3o1dmExR3pVclRna0wtQjl4QnRaNVpJZEUzYm5NY2fSAcsBQVVfeXFMTWNZZi1aUnFTdlYyc3VHY3NOcURwbkFtSmZ4QkktSUlVWVNtVjAzUzF6ZlhDblM4dVluTFhsd01QQlNmMm1vRThCbXFNZFRoV1ZNMFBJd244LWFYNkhFd2UwZzIxMzZ4M2owbkZaR3p6MUhrcnZUT1RKVDlScWJJMVd4bGZqTWgyY2xVc1pYbUY0b1ZFeERLcDcwQlVpdHNHTDJzTU1mNHBYQkIzcm9BQjY4dUFLbWN2bDNzallYTlFJQTJjOHFhdjlRbjA?oc=5",
-   "organization": "Bank Artha Graha Internasional",
-   "person": "",
-   "region": "Nasional",
-   "sentiment": "Neutral",
-   "sentimentWeight": 1,
-   "source": "CNN Indonesia",
-   "statement": "AGP Gelar Aksi Sosial sebagai Wujud Bakti kepada Ibunda Founder CNN Indonesia",
-   "title": "AGP Gelar Aksi Sosial sebagai Wujud Bakti kepada Ibunda Founder - CNN Indonesia",
-   "topic": "(CSSR) Artha Graha Peduli - BAGI"
-  },
-  {
-   "brand": "Artha Graha",
-   "channel": "Media Online",
-   "comparisonWeight": 1,
-   "date": "2026-11-11",
-   "emotion": "Trust",
-   "engagement": 0,
-   "hashtags": [
-    "#BankArthaGraha"
-   ],
-   "id": "m65e28e28cf5e",
-   "keywords": [
-    "bank artha graha internasional",
-    "bank artha graha",
-    "artha graha",
-    "dukung"
-   ],
-   "language": "Indonesia",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPX0paZWk2Z04yRjd3NGd2YmtucXJ6RlZqQnpFeEZuQ09fcW9iWW41R0V1UzF3Mi1LaWpvYm96X2Q0T0pCanpKWWZUMXR1RDRnTEVoNmZHQmctcXJxYmMwcnBSdktPM1U4c0xCbXZlZkJYSV9md0dhU0F0LUdlV05kcXVvVjMweTNnY09uVWoycEc0Mm9HVmNNbHNwS2pQeWhzTGJlXzgzdmJxMkJGZkRPUVdVbzdSNTZKWnBpU2JYVXR4YUZSQWVJaUFsZ0g3Zw?oc=5",
-   "organization": "Bank Artha Graha Internasional",
-   "person": "",
-   "region": "Nasional",
-   "sentiment": "Positive",
-   "sentimentWeight": 1,
-   "source": "Kompas.com",
-   "statement": "Foto : Artha Graha Dukung Pasar Wiwitan SCBD, Hadirkan UMKM hingga Inovator Kampus Halaman 2 Kompas.com",
-   "title": "Foto : Artha Graha Dukung Pasar Wiwitan SCBD, Hadirkan UMKM hingga Inovator Kampus Halaman 2 - Kompas.com",
-   "topic": "The Local Market ID Pasar Wiwitan SCBD"
-  },
-  {
-   "brand": "Artha Graha",
-   "channel": "Media Online",
-   "comparisonWeight": 1,
-   "date": "2026-11-11",
-   "emotion": "Trust",
-   "engagement": 0,
-   "hashtags": [
-    "#BankArthaGraha"
-   ],
-   "id": "mc2d97b25fd57",
-   "keywords": [
-    "bank artha graha internasional",
-    "bank artha graha",
-    "artha graha",
-    "dukung"
-   ],
-   "language": "Indonesia",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUlhtUW5oY1pIcDZtS2s3clRPeThlSkFkRzluZE53V0lkdGx1bEZFeTFqYzMzQWQyVHN1Zy1XaFBnaE9YTGIybTlZaGNzNmlfWDl6WGQtQWEzNDdSdWZKcFZ4cXA2aFVfdHIwNFloT1VmcVJOcVZrWlZHeDRKUUtkQ1ByOFU4UGFtRE4tSHhSV1lodHNaODZEVzdhMGI2Ykk2QWhyZjI0VUMtQ3p5dWJ1aDJVSXJsUjBKYjh1cWdiRm96cEk?oc=5",
-   "organization": "Bank Artha Graha Internasional",
-   "person": "",
-   "region": "Nasional",
-   "sentiment": "Positive",
-   "sentimentWeight": 1,
-   "source": "Kompas.com",
-   "statement": "Artha Graha Dukung Pasar Wiwitan SCBD, Hadirkan UMKM hingga Inovator Kampus Kompas.com",
-   "title": "Artha Graha Dukung Pasar Wiwitan SCBD, Hadirkan UMKM hingga Inovator Kampus - Kompas.com",
-   "topic": "The Local Market ID Pasar Wiwitan SCBD"
   },
   {
    "brand": "Allo Bank",
@@ -1509,6 +1480,35 @@
    "statement": "Tomy Winata menyoroti Yuliana Winata, Ibunda Tomy Winata Meninggal Dunia Sabtu (7/11) - Kabar24.",
    "title": "Yuliana Winata, Ibunda Tomy Winata Meninggal Dunia Sabtu (7/11) - Kabar24",
    "topic": "Bank Artha Graha Internasional"
+  },
+  {
+   "brand": "Artha Graha",
+   "channel": "Media Online",
+   "comparisonWeight": 1,
+   "date": "2026-11-08",
+   "emotion": "Trust",
+   "engagement": 0,
+   "hashtags": [
+    "#BankArthaGraha"
+   ],
+   "id": "m69c49692dadb",
+   "keywords": [
+    "bank artha graha internasional",
+    "bank artha graha",
+    "artha graha",
+    "kabar"
+   ],
+   "language": "Indonesia",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVGhBOXNQRVNQV2xxbFFqN1JaUFlHb2xSeDE3SmJaOTg2TnBUc0p1aDNtWHJmdHgtbEotZWdDcXhjUDdwbE9rMnZDS3hqTEtGNUdTUWg5QkNpT0VtM2YtVXV0VW51UlBQN2FsQ3JRZU1uVm8yVFU5R2hNZ3FIdzh1MVZJNUczc0otVUpEVWxmWnZrckhyN04weWVXMnk?oc=5",
+   "organization": "Bank Artha Graha Internasional",
+   "person": "Tomy Winata",
+   "region": "Nasional",
+   "sentiment": "Neutral",
+   "sentimentWeight": 1,
+   "source": "Harianjogja.com",
+   "statement": "Tomy Winata menyoroti Kabar Duka dari Keluarga Tomy Winata, Yuliana Winata Wafat - Harianjogja.com.",
+   "title": "Kabar Duka dari Keluarga Tomy Winata, Yuliana Winata Wafat - Harianjogja.com",
+   "topic": "(CSSR) Artha Graha Peduli - BAGI"
   },
   {
    "brand": "Artha Graha",
