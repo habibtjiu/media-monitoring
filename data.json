@@ -1,7 +1,181 @@
 {
- "generated_at": "2026-12-14T10:18:45.025924+00:00",
- "generated_at_wib": "14 Dec 2026, 17:18 WIB",
+ "generated_at": "2026-12-15T07:48:48.586797+00:00",
+ "generated_at_wib": "15 Dec 2026, 14:48 WIB",
  "items": [
+  {
+   "brand": "Allo Bank",
+   "channel": "Media Online",
+   "comparisonWeight": 1,
+   "date": "2026-12-15",
+   "emotion": "Trust",
+   "engagement": 0,
+   "hashtags": [
+    "#AlloBank"
+   ],
+   "id": "mc6d838738c30",
+   "keywords": [
+    "allo bank",
+    "video",
+    "belanja",
+    "jajan"
+   ],
+   "language": "Indonesia",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZDZfelV6VFRER0phT3E1enJtamNsNV9HQkItUjQ4S0drOHdabThLcklOXzJCVGxHdEZRYUdVYW1RTmxHU083eEZ4V1lfVGdmVDViNnVCWnhzcktzVUFJczl2VWZ2bWhTVDBsbGhta3I4Y0U3aVhlVnA2WkhVZi1iMWhXaklsMmRHbWVUZF9hRGhmaW9PdzdONGpqVmpFSWxYc3FWdDI5QQ?oc=5",
+   "organization": "Allo Bank",
+   "person": "",
+   "region": "Nasional",
+   "sentiment": "Neutral",
+   "sentimentWeight": 1,
+   "source": "20detik",
+   "statement": "Video Belanja & Jajan Hemat s.d. 50% dengan Allo Bank PayLater 20detik",
+   "title": "Video Belanja & Jajan Hemat s.d. 50% dengan Allo Bank PayLater - 20detik",
+   "topic": "Bank Artha Graha Internasional"
+  },
+  {
+   "brand": "Sea Bank",
+   "channel": "Media Online",
+   "comparisonWeight": 1,
+   "date": "2026-12-15",
+   "emotion": "Trust",
+   "engagement": 0,
+   "hashtags": [
+    "#SeaBank"
+   ],
+   "id": "mfa5e7568c210",
+   "keywords": [
+    "sea bank",
+    "seabank",
+    "dorong",
+    "digitalisasi"
+   ],
+   "language": "Indonesia",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWlQ0QklUUmlkSE5kYXNDUE1taVFCRDdBR1R5MFNvQy1HTlpYZVZuU1BHdXpfNVN4NVRWN3FCekxROFNWcHBZTS1oWkRCYWlfWll4QUlJVzVsWVZmeWtjVmRFR2c3cFFtS1hrVDFYV3VtUlp6QVluV2thaDNxS0hwMzIwOHFUMVhPMzB6LXhaWURYT0pXZThDZC00Y3VkS1BhTVBOM3EwaWJwTVQw?oc=5",
+   "organization": "Sea Bank",
+   "person": "",
+   "region": "Nasional",
+   "sentiment": "Positive",
+   "sentimentWeight": 1,
+   "source": "Traders Union",
+   "statement": "SeaBank dorong digitalisasi penjualan dan keuangan pedagang pasar Bogor Traders Union",
+   "title": "SeaBank dorong digitalisasi penjualan dan keuangan pedagang pasar Bogor - Traders Union",
+   "topic": "Program Digital Banking"
+  },
+  {
+   "brand": "Sea Bank",
+   "channel": "Media Online",
+   "comparisonWeight": 1,
+   "date": "2026-12-15",
+   "emotion": "Trust",
+   "engagement": 0,
+   "hashtags": [
+    "#SeaBank"
+   ],
+   "id": "maec130f6e356",
+   "keywords": [
+    "sea bank",
+    "seabank",
+    "edukasi",
+    "pedagang"
+   ],
+   "language": "Indonesia",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1lTHI1LVBnU2QyLUFpOWJFTmt4Q3dXaFY0SzBUVDdHdDFYZkFLQU5wUVBHYzVZbXlMQVlLTjhVRzR6YW15VUpVcFVTUnpMMXI2Q1VWbEdIUklHdFVNUTNqMU1faEQ5aGxnZjJQbFY2N1NkQQ?oc=5",
+   "organization": "Sea Bank",
+   "person": "",
+   "region": "Nasional",
+   "sentiment": "Neutral",
+   "sentimentWeight": 1,
+   "source": "Limapagi",
+   "statement": "SeaBank Edukasi Pedagang Pasar Jambu Dua soal Keuangan Digital Limapagi",
+   "title": "SeaBank Edukasi Pedagang Pasar Jambu Dua soal Keuangan Digital - Limapagi",
+   "topic": "Edukasi dan Literasi keuangan Bank Artha Graha Internasional"
+  },
+  {
+   "brand": "Sea Bank",
+   "channel": "Media Online",
+   "comparisonWeight": 1,
+   "date": "2026-12-15",
+   "emotion": "Trust",
+   "engagement": 0,
+   "hashtags": [
+    "#SeaBank"
+   ],
+   "id": "m9b77f76a2ec2",
+   "keywords": [
+    "sea bank",
+    "seabank",
+    "edukasi",
+    "pedagang"
+   ],
+   "language": "Indonesia",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE10aFNXUUkyYTdKZnRPZmRBSGV1clpNSUp4WVFfVDJGb3dqVE5iR3Ewemg5ZTlIcW96Z3VUWk96TFFEaXRRRjBSRDFKS2l2NXpPYzNr?oc=5",
+   "organization": "Sea Bank",
+   "person": "",
+   "region": "Nasional",
+   "sentiment": "Neutral",
+   "sentimentWeight": 1,
+   "source": "شبكة تواصل الإخبارية",
+   "statement": "SeaBank Edukasi 80 Pedagang UMKM di Pasar Jambu Dua Bogor شبكة تواصل الإخبارية",
+   "title": "SeaBank Edukasi 80 Pedagang UMKM di Pasar Jambu Dua Bogor - شبكة تواصل الإخبارية",
+   "topic": "Edukasi dan Literasi keuangan Bank Artha Graha Internasional"
+  },
+  {
+   "brand": "Sea Bank",
+   "channel": "Media Online",
+   "comparisonWeight": 1,
+   "date": "2026-12-15",
+   "emotion": "Trust",
+   "engagement": 0,
+   "hashtags": [
+    "#SeaBank"
+   ],
+   "id": "m651e8f5fddac",
+   "keywords": [
+    "sea bank",
+    "seabank",
+    "dorong",
+    "pasar"
+   ],
+   "language": "Indonesia",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5oV1cxVmFxNWJfQVZnWGdycVVscC03RDhZTkV2Z0FYSDNaS1JGUm5HNDVxM1ljWU9hOG1xRG01WUVLZ1Z2QVJVX2doZjJ0VndHYmxLM2lqR2JaSHJ2RjNZaThod1VmMHZl?oc=5",
+   "organization": "Sea Bank",
+   "person": "",
+   "region": "Nasional",
+   "sentiment": "Neutral",
+   "sentimentWeight": 1,
+   "source": "Demokratis.co.id",
+   "statement": "SeaBank Dorong UMKM Pasar Tradisional Manfaatkan Layanan Digital Demokratis.co.id",
+   "title": "SeaBank Dorong UMKM Pasar Tradisional Manfaatkan Layanan Digital - Demokratis.co.id",
+   "topic": "Bank Artha Graha Internasional"
+  },
+  {
+   "brand": "Allo Bank",
+   "channel": "Media Online",
+   "comparisonWeight": 1,
+   "date": "2026-12-15",
+   "emotion": "Trust",
+   "engagement": 0,
+   "hashtags": [
+    "#AlloBank"
+   ],
+   "id": "md10be29224f8",
+   "keywords": [
+    "allo bank",
+    "promo",
+    "paylater",
+    "antavaya"
+   ],
+   "language": "Indonesia",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWGNJRjZrTnpoMUUwSzZTR1JEQnM3Vm12eFItZ01mN3BjaDJVUFRLZ3I5SkJweE1ORmdIa2plUXdfa3cyRjhDOEgtQmRzN0p6aXJOcVYwc1FZajlYdG9UTTRva2NpSko0U2Y3cHFwWEQ0eHpYY2JJNndUN3doZ1JTOUlTUWFIcmFmYXN5d3d0b1dMNU5WSUFYTXdJdVB2Q1Boay1nSnpKQXNJOEdwOENFam94ekZObzJTQlYyQ1FldjV2TjhxMEVfdl9hZVdkZ9IB0wFBVV95cUxNWWhwaVFUYmN2b0JvRElYc0Q4eTB6WGZ1bUN0d3pIM3dLYXNwZjFrTHRLR1FHRnBGcVZzQ09QYnU2ckEyTHV4WDRRUG1abkRac2xLQ0FzdWFnZUNSdlFJN3pxbkRGWHc0N3BTWWVnckFXQ1ZLR0NUSDJlZ05hLVBYZnpjNmpxN21CZURrWURTcTdiVHJGREYxRmIwZjh1ZWtJLWdYZUpIX0NrX2NSMmNGSkE5QWFQNTBIaHZnUDVvQkRnZDdiaHpoY19yQUJJRjdtMG00?oc=5",
+   "organization": "Allo Bank",
+   "person": "",
+   "region": "Nasional",
+   "sentiment": "Neutral",
+   "sentimentWeight": 1,
+   "source": "CNN Indonesia",
+   "statement": "Promo Allo Bank PayLater di Antavaya, Ada Diskon 20 Persen Setiap Hari CNN Indonesia",
+   "title": "Promo Allo Bank PayLater di Antavaya, Ada Diskon 20 Persen Setiap Hari - CNN Indonesia",
+   "topic": "Bank Artha Graha Internasional"
+  },
   {
    "brand": "Allo Bank",
    "channel": "Media Online",
@@ -58,6 +232,35 @@
    "source": "CNN Indonesia",
    "statement": "Kawasan Industri Artha Graha Jadi Tuan Rumah Pabrik Baterai CATIB CNN Indonesia",
    "title": "Kawasan Industri Artha Graha Jadi Tuan Rumah Pabrik Baterai CATIB - CNN Indonesia",
+   "topic": "Bank Artha Graha Internasional"
+  },
+  {
+   "brand": "Artha Graha",
+   "channel": "Media Online",
+   "comparisonWeight": 1,
+   "date": "2026-12-14",
+   "emotion": "Trust",
+   "engagement": 0,
+   "hashtags": [
+    "#BankArthaGraha"
+   ],
+   "id": "mcea61d332b8b",
+   "keywords": [
+    "bank artha graha internasional",
+    "bank artha graha",
+    "artha graha",
+    "brutal"
+   ],
+   "language": "Indonesia",
+   "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNZTR4aXJrWUhIdXRVS3BKc0Nxdkdwb0VVZXE5QW1mNVdBZEpoTFQwTVkybjlYV3E3NWJrQjgwaVBtRWV4cy1Bd2I4Q0s3TU9jbXZsRFV0UnhtRElPYkNhdVJCNFFIdm81S3ZhQlpvMW1ROXRER05ENGp1S3c5UzFUTXo3b1puY2VVMHhPZ1BjclM4eHpCVHpUUGRCTmNmQkxScmZRckhVNFZ5NERES29acGFxdlcwdUlHQWVscDJFSHBnUk1pZG5VcXIxbDYxQVlNNnMyYy02UGZQLVVqREtjOEM0QzU3aWtnajNiRWZ5b2VrSmNtejFQa3hsTEc0NlpjT1dTQkNiUlMxSGNNRVMwdWszQXU?oc=5",
+   "organization": "Bank Artha Graha Internasional",
+   "person": "",
+   "region": "Nasional",
+   "sentiment": "Neutral",
+   "sentimentWeight": 1,
+   "source": "WALHI",
+   "statement": "Brutal Eviction by PT Marketindo Selaras of the Artha Graha Group (Owned by Tomi Winata): Farmers’ Homes Burned, Residents Intimidated, Allegedly without HGU and Backed by Security Officers WALHI",
+   "title": "Brutal Eviction by PT Marketindo Selaras of the Artha Graha Group (Owned by Tomi Winata): Farmers’ Homes Burned, Residents Intimidated, Allegedly without HGU and Backed by Security Officers - WALHI",
    "topic": "Bank Artha Graha Internasional"
   },
   {
@@ -175,6 +378,64 @@
    "statement": "Dua Pilihan Wisata Keluarga, Ada Diskon 20% Allo Bank CNN Indonesia",
    "title": "Dua Pilihan Wisata Keluarga, Ada Diskon 20% Allo Bank - CNN Indonesia",
    "topic": "Bank Artha Graha Internasional"
+  },
+  {
+   "brand": "Sea Bank",
+   "channel": "Media Online",
+   "comparisonWeight": 1,
+   "date": "2026-12-12",
+   "emotion": "Trust",
+   "engagement": 0,
+   "hashtags": [
+    "#SeaBank"
+   ],
+   "id": "m5bf8a0eff99d",
+   "keywords": [
+    "sea bank",
+    "seabank",
+    "dorong",
+    "bogor"
+   ],
+   "language": "Indonesia",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQYkdabzVHaUw3OGV2ZnNtNWNuYlBBWkV6cWVhY3BEZzRvandUVmExakhZNHMyWkttbkZLUzBrbGZBelZ2a0tzeXRoaEpuY1d0ZEFUbnlsSjMwSWVMdExsTEZvbXBSZGU4T1RaQ25PQmV2QlJGaXduZ2JyQUd3OFJQYmRiRjc0dEtOVmVBMWFEaUJnOHJjOThkNVJLcXU3SnV4RjREZnFNZlkzVktFaXZGVXdDWnR6TmF6Z094N1FzNF9wZmpOY3Fv0gHMAUFVX3lxTE1yaHk5TnNrVE9pcGJBeENUb2xMOEVYbFN0a01MYnNoVUt3TkZNMTN4eG9LdWJxamNsNFYza3JCUW5IS19WWFlGNGluM3VkbGxjcGUyQ1gyd25MZGNPbnBQMmtZZF9HNGVNdzlVS2k4TUU0S3EwZEJIYTlRTnd0Y3FjU2Z6YWw1Q3BNQWdFN2JCYUF4YkR3ekxicDBpeGJjdy11QTEtcGYwQWh4dGQyVEVPOWxnVHVWWWdyelh4V19EMDgtZDBaOWFFS2tRMQ?oc=5",
+   "organization": "Sea Bank",
+   "person": "",
+   "region": "Nasional",
+   "sentiment": "Neutral",
+   "sentimentWeight": 1,
+   "source": "Suarabogor.id",
+   "statement": "SeaBank Dorong UMKM Bogor Jualan Online, Pedagang Pasar Tak Perlu Tinggalkan Lapak Suarabogor.id",
+   "title": "SeaBank Dorong UMKM Bogor Jualan Online, Pedagang Pasar Tak Perlu Tinggalkan Lapak - Suarabogor.id",
+   "topic": "Bank Artha Graha Internasional"
+  },
+  {
+   "brand": "Sea Bank",
+   "channel": "Media Online",
+   "comparisonWeight": 1,
+   "date": "2026-12-12",
+   "emotion": "Trust",
+   "engagement": 0,
+   "hashtags": [
+    "#SeaBank"
+   ],
+   "id": "m3f290bad12fd",
+   "keywords": [
+    "sea bank",
+    "pasar",
+    "tradisional",
+    "berbenah"
+   ],
+   "language": "Indonesia",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdG5lOVVwUzZvTmYzWGl4b1A1XzZYM0F3M2RxOWxjTlBNUTBRdzNUdzFLWUdjVi1HTnRSUndSSVRRR3J3bDBPMzJHN0pDdzZzZW5waDYzaWsyVWgzeGNLQl85TldSYUZjTVA2ZWRUWThNbFNJLXVnSm1ndUtJYlVfRS1PR1Q3V1hJZ0xhb2YtZ3lqdU5HSWpFeE5jWU5SNER2MmFTdFlXai1oQQ?oc=5",
+   "organization": "Sea Bank",
+   "person": "",
+   "region": "Nasional",
+   "sentiment": "Positive",
+   "sentimentWeight": 1,
+   "source": "RASIOO.id",
+   "statement": "Pasar Tradisional Berbenah, UMKM Bogor Didorong Adaptif terhadap Digitalisasi RASIOO.id",
+   "title": "Pasar Tradisional Berbenah, UMKM Bogor Didorong Adaptif terhadap Digitalisasi - RASIOO.id",
+   "topic": "Program Digital Banking"
   },
   {
    "brand": "Allo Bank",
@@ -789,35 +1050,6 @@
    "channel": "Media Online",
    "comparisonWeight": 1,
    "date": "2026-12-07",
-   "emotion": "Anticipation",
-   "engagement": 0,
-   "hashtags": [
-    "#AlloBank"
-   ],
-   "id": "m7fd3ba59e86b",
-   "keywords": [
-    "allo bank",
-    "perkuat",
-    "pendapatan",
-    "komisi"
-   ],
-   "language": "Indonesia",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE50QXdoTWVNQmczWkkzcm1oaFdubnVvbThVdG5VOV95YTRvSWl2YVJEV3JlR0dSMEVLdjBGZ2JEazRfdkJOR1FoZ0g4dFFIbHZ5c2xkdGUzQmxCS3VVYU9oa0UyRWVPMU4xTUNVcg?oc=5",
-   "organization": "Allo Bank",
-   "person": "",
-   "region": "Nasional",
-   "sentiment": "Positive",
-   "sentimentWeight": 1,
-   "source": "Demokratis.co.id",
-   "statement": "Allo Bank Perkuat Pendapatan Komisi dengan Ekspansi Transaksi Digital Demokratis.co.id",
-   "title": "Allo Bank Perkuat Pendapatan Komisi dengan Ekspansi Transaksi Digital - Demokratis.co.id",
-   "topic": "Bank Artha Graha Internasional"
-  },
-  {
-   "brand": "Allo Bank",
-   "channel": "Media Online",
-   "comparisonWeight": 1,
-   "date": "2026-12-07",
    "emotion": "Trust",
    "engagement": 0,
    "hashtags": [
@@ -997,35 +1229,6 @@
    "hashtags": [
     "#SeaBank"
    ],
-   "id": "m771ed9fa3226",
-   "keywords": [
-    "sea bank",
-    "seabank",
-    "bantah",
-    "klaim"
-   ],
-   "language": "Indonesia",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAydElPY1dXVUNwQW04R3dqQU13ZGJzQnVxTmcyQXdpOGpGd3QyaEVPU19kWWJNcDRWSVJPR2pHZDdXY0JpNDQyMXFibWtHT044dDFz?oc=5",
-   "organization": "Sea Bank",
-   "person": "",
-   "region": "Nasional",
-   "sentiment": "Neutral",
-   "sentimentWeight": 1,
-   "source": "شبكة تواصل الإخبارية",
-   "statement": "SeaBank Bantah Klaim Peretasan 943.000 Data Nasabah شبكة تواصل الإخبارية",
-   "title": "SeaBank Bantah Klaim Peretasan 943.000 Data Nasabah - شبكة تواصل الإخبارية",
-   "topic": "Bank Artha Graha Internasional"
-  },
-  {
-   "brand": "Sea Bank",
-   "channel": "Media Online",
-   "comparisonWeight": 1,
-   "date": "2026-12-06",
-   "emotion": "Trust",
-   "engagement": 0,
-   "hashtags": [
-    "#SeaBank"
-   ],
    "id": "m4e27378cc673",
    "keywords": [
     "sea bank",
@@ -1043,35 +1246,6 @@
    "source": "Demokratis.co.id",
    "statement": "SeaBank Bantah Klaim Peretasan 943.000 Data Nasabah Demokratis.co.id",
    "title": "SeaBank Bantah Klaim Peretasan 943.000 Data Nasabah - Demokratis.co.id",
-   "topic": "Bank Artha Graha Internasional"
-  },
-  {
-   "brand": "Sea Bank",
-   "channel": "Media Online",
-   "comparisonWeight": 1,
-   "date": "2026-12-06",
-   "emotion": "Sadness",
-   "engagement": 0,
-   "hashtags": [
-    "#SeaBank"
-   ],
-   "id": "m1de598ce0952",
-   "keywords": [
-    "sea bank",
-    "seabank",
-    "bantah",
-    "kebocoran"
-   ],
-   "language": "Indonesia",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBGLXY1TWVxT2JzQUd3M2JXVngzMGt0dFhKUnZ4MkdTcmFTWUNYUFBnV2N0bmZmNUQySENhRUJROEJaYmZaa0lidS0zWmU2bHc5bzhN?oc=5",
-   "organization": "Sea Bank",
-   "person": "",
-   "region": "Nasional",
-   "sentiment": "Negative",
-   "sentimentWeight": 1,
-   "source": "شبكة تواصل الإخبارية",
-   "statement": "SeaBank Bantah Kebocoran Data 943 Ribu Nasabah شبكة تواصل الإخبارية",
-   "title": "SeaBank Bantah Kebocoran Data 943 Ribu Nasabah - شبكة تواصل الإخبارية",
    "topic": "Bank Artha Graha Internasional"
   },
   {
@@ -1130,64 +1304,6 @@
    "source": "TradingView",
    "statement": "Ancaman Serangan Siber Mengintai Industri Perbankan Digital TradingView",
    "title": "Ancaman Serangan Siber Mengintai Industri Perbankan Digital - TradingView",
-   "topic": "Bank Artha Graha Internasional"
-  },
-  {
-   "brand": "Sea Bank",
-   "channel": "Media Online",
-   "comparisonWeight": 1,
-   "date": "2026-12-06",
-   "emotion": "Fear",
-   "engagement": 0,
-   "hashtags": [
-    "#SeaBank"
-   ],
-   "id": "m368efa6b1282",
-   "keywords": [
-    "sea bank",
-    "ancaman",
-    "serangan",
-    "siber"
-   ],
-   "language": "Indonesia",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9wNHFXSnd2YkltVUxNYjY4VTUzanhkUWR6NU9kRFlQdUtzZjhhREFnUWNIaVhrNjhGWmJWR2M0SWx1SHBKZ3M3NjJTd0hEbWZLV3lMS084NWl0d29DSE91OXBaaXN4WUU?oc=5",
-   "organization": "Sea Bank",
-   "person": "",
-   "region": "Nasional",
-   "sentiment": "Positive",
-   "sentimentWeight": 1,
-   "source": "TradingView",
-   "statement": "Ancaman Serangan Siber Mengintai Industri Perbankan Digital TradingView",
-   "title": "Ancaman Serangan Siber Mengintai Industri Perbankan Digital - TradingView",
-   "topic": "Bank Artha Graha Internasional"
-  },
-  {
-   "brand": "Allo Bank",
-   "channel": "Media Online",
-   "comparisonWeight": 1,
-   "date": "2026-12-06",
-   "emotion": "Trust",
-   "engagement": 0,
-   "hashtags": [
-    "#AlloBank"
-   ],
-   "id": "meeaad6b29339",
-   "keywords": [
-    "allo bank",
-    "promo",
-    "menarik",
-    "sepeda"
-   ],
-   "language": "Indonesia",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQXpSMTF5Z19TbE1xckZ5aHU5UGJQek8wZmlheTloQkdVektSWmF1M0hIeWZoZl9RWExNaWRMZVdaSFFOcXNKR1J6c3U4T2l1elVHS3pFTF9HUTVYV3diNlNBYXdpRnNVZzZCcHU5ZlRrVW1rdXJCR3l2SDVITm41WFphWEJpX3dOcGJsTEN0U2Q4TVNDNHZPSWluZGttdXVrdHpR0gGoAUFVX3lxTE9DZmVSejhWV2pxbjctelJSZ1RsUU9rWW45RnZTaEEtVF9VQjFOSkFLLUpmc1hBUEhfYTJRcFBSbGk0eXhBSTZQRTNEOERnQ05YWVBtN21uc3QxSHlGdFpwSlNaQzVwUUlVQVBFSl9taHM1MU9RUm9kNWtoLTctcjJnazliX2ZkWXh0SWU1RXVBbTZKUGZYdGRacHJsdHZqb291VkJ0YjhzZg?oc=5",
-   "organization": "Allo Bank",
-   "person": "",
-   "region": "Nasional",
-   "sentiment": "Neutral",
-   "sentimentWeight": 1,
-   "source": "detikInet",
-   "statement": "Ada Promo Menarik Sepeda Listrik di Transmart Full Day Sale detikInet",
-   "title": "Ada Promo Menarik Sepeda Listrik di Transmart Full Day Sale - detikInet",
    "topic": "Bank Artha Graha Internasional"
   },
   {
@@ -1316,7 +1432,7 @@
    "hashtags": [
     "#BankArthaGraha"
    ],
-   "id": "m88112253ac63",
+   "id": "m2661c6702941",
    "keywords": [
     "bank artha graha internasional",
     "bank artha graha",
@@ -1324,7 +1440,7 @@
     "salurkan"
    ],
    "language": "Indonesia",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAzR2pxb0lOUU9qYVhtZ1UzR1lWaF9FOVFieW9iUUZ4RHhZbEFwaTJrREJDTDdqWFZzWEhqVkt6cTJRU2d6d2xmbEViblQzZUE0bWcw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1aNGVIVDc4dHZuZzJRUHgyNTM0RnlYd3RfOFUzNVJmbk5vQ1Zxa1pORHFPWWdCM0pVVWdQVE9FUUlDaFVPb2dORFFLbVdJR1FiUEhN?oc=5",
    "organization": "Bank Artha Graha Internasional",
    "person": "",
    "region": "Nasional",
@@ -1421,6 +1537,35 @@
    "statement": "Bank Artha Graha Salurkan Kredit UMKM Rp 400 Miliar Limapagi",
    "title": "Bank Artha Graha Salurkan Kredit UMKM Rp 400 Miliar - Limapagi",
    "topic": "Bank Artha Graha Internasional"
+  },
+  {
+   "brand": "Artha Graha",
+   "channel": "Media Online",
+   "comparisonWeight": 1,
+   "date": "2026-12-05",
+   "emotion": "Trust",
+   "engagement": 0,
+   "hashtags": [
+    "#BankArthaGraha"
+   ],
+   "id": "m6d1ec0d87cdc",
+   "keywords": [
+    "bank artha graha internasional",
+    "bank artha graha",
+    "artha graha",
+    "bekali"
+   ],
+   "language": "Indonesia",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVlk4ZkxZOEdoV2hpTjBfNnRIWXp4UzhMNFJ0ZnZkV1VsZXMtN1BYYmhvbWRsRW9tWWpBWlctbGhkaHppMEpkUzdiNXoyeVphTFVJLVB0VFg5RVpkN3pWTFFGc2c1TjlQZVBYWFZFdmMxaXY2Wjk2MHhqVnZ2UTlaN3NZZDhKTWpxUFdiM0RUS292ZE14akFKZjdjbV9XU0tLd05QMW1sdFE1V2NTNW1lcC1YWFdmYzFNZ1A5Sk43ZHhWbE130gHKAUFVX3lxTE83V3lET2pRcVpQdEtqLVJ0SGROdm81aXRiczgxcGVsS0JrNS04UjZKdklaa01zNFBET25wbzlGb0E2SlRkTm1YWThqYjVDbEdfcF9NS0hFODRSdUM5ZUtSaGpXSjF5dmM4S1Z3RExoOFhLeUg0bkMwZDhiamRRU3VqS2RhbllFNzloYTI4dUV2MGZwaVM3dlJVZmNRaF93OEwzNnNubVh1QWZsTEtoN1dYNEZ1d3dscG5sdk5KU2lMNC1pRWxELWVNZWc?oc=5",
+   "organization": "Bank Artha Graha Internasional",
+   "person": "",
+   "region": "Nasional",
+   "sentiment": "Neutral",
+   "sentimentWeight": 1,
+   "source": "detikFinance",
+   "statement": "Artha Graha Bekali UMKM Difabel Literasi Keuangan hingga Akses Modal detikFinance",
+   "title": "Artha Graha Bekali UMKM Difabel Literasi Keuangan hingga Akses Modal - detikFinance",
+   "topic": "Edukasi dan Literasi keuangan Bank Artha Graha Internasional"
   },
   {
    "brand": "Sea Bank",
@@ -1693,35 +1838,6 @@
    "hashtags": [
     "#AlloBank"
    ],
-   "id": "mbff7a98ed2e5",
-   "keywords": [
-    "allo bank",
-    "bidik",
-    "pertumbuhan",
-    "kredit"
-   ],
-   "language": "Indonesia",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4yemV4OXF2QlVCT2xrLVlhUnRSZG1nQTY4eWFoYkxlcUFoMFB5SU85NFJzZjhXanJaMmYzOFJaMlBWVTJFMHNTVzN1REFaVzlHdXc0M2hXX19sQ3FGelFPWmdHd1lTQQ?oc=5",
-   "organization": "Allo Bank",
-   "person": "",
-   "region": "Nasional",
-   "sentiment": "Positive",
-   "sentimentWeight": 1,
-   "source": "TradingView",
-   "statement": "Allo Bank Bidik Pertumbuhan Kredit Hingga 20% pada 2027, Andalkan Direct Lending TradingView",
-   "title": "Allo Bank Bidik Pertumbuhan Kredit Hingga 20% pada 2027, Andalkan Direct Lending - TradingView",
-   "topic": "Bank Artha Graha Internasional"
-  },
-  {
-   "brand": "Allo Bank",
-   "channel": "Media Online",
-   "comparisonWeight": 1,
-   "date": "2026-12-02",
-   "emotion": "Trust",
-   "engagement": 0,
-   "hashtags": [
-    "#AlloBank"
-   ],
    "id": "m46de39d43763",
    "keywords": [
     "allo bank",
@@ -1739,6 +1855,35 @@
    "source": "Bisnis.com",
    "statement": "Allo Bank (BBHI) Siapkan Buyback Saham hingga 2 Desember 2026 Bisnis.com",
    "title": "Allo Bank (BBHI) Siapkan Buyback Saham hingga 2 Desember 2026 - Bisnis.com",
+   "topic": "Bank Artha Graha Internasional"
+  },
+  {
+   "brand": "Sea Bank",
+   "channel": "Media Online",
+   "comparisonWeight": 1,
+   "date": "2026-12-01",
+   "emotion": "Trust",
+   "engagement": 0,
+   "hashtags": [
+    "#SeaBank"
+   ],
+   "id": "md3ad506a4cf8",
+   "keywords": [
+    "sea bank",
+    "promo",
+    "seabank",
+    "desember"
+   ],
+   "language": "Indonesia",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Wc0NCS2N5YTRENUlmbnVZLWtoYWdad29JRzNSSjVDUGlSeWRaWjBZWXp2aXRnQUtSc1BVdUZFUjlGOGpIcmRQdXFEYUpmZVNmckNMclNxYTQzUFVHRTZuZlV3?oc=5",
+   "organization": "Sea Bank",
+   "person": "",
+   "region": "Nasional",
+   "sentiment": "Neutral",
+   "sentimentWeight": 1,
+   "source": "Marketing.co.id",
+   "statement": "Promo SeaBank Desember 2026 Ramai Dibicarakan, Cek Cashback di Merchant Kuliner Marketing.co.id",
+   "title": "Promo SeaBank Desember 2026 Ramai Dibicarakan, Cek Cashback di Merchant Kuliner - Marketing.co.id",
    "topic": "Bank Artha Graha Internasional"
   },
   {
@@ -1798,35 +1943,6 @@
    "statement": "Polri Luncurkan Blue Policing di Rempang, Siapkan 2.000 Lapangan Kerja RM.ID",
    "title": "Polri Luncurkan Blue Policing di Rempang, Siapkan 2.000 Lapangan Kerja - RM.ID",
    "topic": "(CSSR) Artha Graha Peduli - BAGI"
-  },
-  {
-   "brand": "Artha Graha",
-   "channel": "Media Online",
-   "comparisonWeight": 1,
-   "date": "2026-11-29",
-   "emotion": "Anticipation",
-   "engagement": 0,
-   "hashtags": [
-    "#BankArthaGraha"
-   ],
-   "id": "m069754984c97",
-   "keywords": [
-    "bank artha graha internasional",
-    "bank artha graha",
-    "artha graha",
-    "polri"
-   ],
-   "language": "Indonesia",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPMUZyMldndzhvMjdveTFmQVp5RnpQbjBtdzc5S1MweUZtUXk1SnBabHQ5UmF1bFplZjZlUDVaMTB2dUR6Y0k0b0tnclE4dTZlRndVUkg1Z3BSdjFoc2E3alEyQ0RXalc0SkxuYmktR0MtbnpvWUlOTjdJRmdBYmdkQ1RKTUd0LUNha0laWkZSc2d2MDBjd21MOFlrMXUxcXJjanhsTnRwZXozaGVIOE15aUktOWFBTkpVQVh2RXk2czhCdllRX3Y00gHMAUFVX3lxTE9iXzlZbU9SalFzMW9zSm1iaDRMaWl6MzZ4S3R4QklkdmJwZGdKTE5PY1N0ZGRVQWMwdlNPQ3lYUXJqS3JxU29kMXk1dVdKaFBIbjZabmRUSmVjeWVoSGVVdlVZaVA5SHNwQVdtVHhDWVhBZm1nbzk5bjlsTnMwdVdQZG5zdzF4NGNQOExJQ2tiMFhnSURGSVRjS2xmN00xSEg1d05oNFBWWjVhZFFlTkNZczFkLVBVNmFxNUZFQ0pMSEtrMUJrV1RmSjVwYQ?oc=5",
-   "organization": "Bank Artha Graha Internasional",
-   "person": "",
-   "region": "Nasional",
-   "sentiment": "Positive",
-   "sentimentWeight": 1,
-   "source": "CNN Indonesia",
-   "statement": "Polri Luncurkan Blue Policing di Rempang, Perkuat Ekonomi Pesisir CNN Indonesia",
-   "title": "Polri Luncurkan Blue Policing di Rempang, Perkuat Ekonomi Pesisir - CNN Indonesia",
-   "topic": "Bank Artha Graha Internasional"
   },
   {
    "brand": "Allo Bank",
