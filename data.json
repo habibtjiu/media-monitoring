@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-19T07:48:13.144597+00:00",
- "generated_at_wib": "19 Dec 2026, 14:48 WIB",
+ "generated_at": "2026-12-19T13:39:41.384426+00:00",
+ "generated_at_wib": "19 Dec 2026, 20:39 WIB",
  "items": [
   {
    "brand": "Allo Bank",
@@ -61,6 +61,35 @@
    "topic": "Bank Artha Graha Internasional"
   },
   {
+   "brand": "Bank Saqu",
+   "channel": "Media Online",
+   "comparisonWeight": 1,
+   "date": "2026-12-19",
+   "emotion": "Trust",
+   "engagement": 0,
+   "hashtags": [
+    "#BankSaqu"
+   ],
+   "id": "m9e83454e3480",
+   "keywords": [
+    "bank saqu",
+    "keluhkan",
+    "akses",
+    "bisnis"
+   ],
+   "language": "Indonesia",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMWJVRmlkZi16R3VxY0RjODc3TkpXUXk4ckstR3JmSUJtM3I2eGVSNHh4em5tdEJiaVd5YjJteVNxVDZuT0NxOV9UbzJvWGR2SHJRS1VYTUJyV0pFbUtkSW9YTWNyV1l4V0hmX2xpSDY4a0xxTzh4Vzl0d0F1Y0hGUEJNRUNpZU1OZnNTQk5KMnBsYVh3aDI4ek8ySXgtR1RoUFZfX1lwMGYyVHlnWkZRVUpjOA?oc=5",
+   "organization": "Bank Saqu",
+   "person": "",
+   "region": "Nasional",
+   "sentiment": "Neutral",
+   "sentimentWeight": 1,
+   "source": "Bisnis.com",
+   "statement": "Layanan Bank Saqu Down, Nasabah Keluhkan Tak Bisa Akses Dana Bisnis.com",
+   "title": "Layanan Bank Saqu Down, Nasabah Keluhkan Tak Bisa Akses Dana - Bisnis.com",
+   "topic": "Bank Artha Graha Internasional"
+  },
+  {
    "brand": "Allo Bank",
    "channel": "Media Online",
    "comparisonWeight": 1,
@@ -116,6 +145,35 @@
    "source": "CNN Indonesia",
    "statement": "Diskon 5 Persen Allo PayLater Menanti Buat yang Belanja di E-commerce CNN Indonesia",
    "title": "Diskon 5 Persen Allo PayLater Menanti Buat yang Belanja di E-commerce - CNN Indonesia",
+   "topic": "Bank Artha Graha Internasional"
+  },
+  {
+   "brand": "Bank Saqu",
+   "channel": "Media Online",
+   "comparisonWeight": 1,
+   "date": "2026-12-19",
+   "emotion": "Sadness",
+   "engagement": 0,
+   "hashtags": [
+    "#BankSaqu"
+   ],
+   "id": "mf017cf32c422",
+   "keywords": [
+    "bank saqu",
+    "aplikasi",
+    "gangguan",
+    "penjelasan"
+   ],
+   "language": "Indonesia",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVl9iek0wSUEweTctbnBwYUxoXzNpd0dQc1dYMkRuellPZEl2djFyeUJRZjhGTGpUVHl2MUt5WG9qTjNDcWl6R1FaOEZMcGl1MTlPX1FHQWF5UEh2by1PX3c2SUo3bUVVcVp3NVFYeV9SYy0yeXFGOUI5UzNxcU16QzYwVFQ3Z215YTAzdzdRMjRHMUdFRkw5dGM4YmlEM0VtZ2MwLWNDOFIwQQ?oc=5",
+   "organization": "Bank Saqu",
+   "person": "",
+   "region": "Nasional",
+   "sentiment": "Negative",
+   "sentimentWeight": 1,
+   "source": "Bisnis.com",
+   "statement": "Aplikasi Bank Saqu Gangguan, Ini Penjelasan Manajemen Bisnis.com",
+   "title": "Aplikasi Bank Saqu Gangguan, Ini Penjelasan Manajemen - Bisnis.com",
    "topic": "Bank Artha Graha Internasional"
   },
   {
@@ -215,35 +273,6 @@
    "hashtags": [
     "#AlloBank"
    ],
-   "id": "m54edd83809b6",
-   "keywords": [
-    "allo bank",
-    "liburan",
-    "hingga",
-    "jajan"
-   ],
-   "language": "Indonesia",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRUZYc2NIUTBuOHhqQzM4QXpmSzkyR0gzU2tNamEtY0FSWlpmTmp0dHhieGc0N3FfbktiWmNNS0k0dlQtR1JVUXJYQWVuSDB5Yno4U29LVm1GQ1MyR0ROVXh6LV9NenhDczE2Y2xfc09sZFFuUFVpbE9vWkRNOWtuYmJPWTZZLS1obG9vMl9yRi12OU94cDVXaFdiUVFLNldILUpuTkRJN2N5Mmxs?oc=5",
-   "organization": "Allo Bank",
-   "person": "",
-   "region": "Nasional",
-   "sentiment": "Neutral",
-   "sentimentWeight": 1,
-   "source": "20detik",
-   "statement": "Liburan hingga Jajan Jadi Lebih Murah Pakai Allo Bank Paylater 20detik",
-   "title": "Liburan hingga Jajan Jadi Lebih Murah Pakai Allo Bank Paylater - 20detik",
-   "topic": "Bank Artha Graha Internasional"
-  },
-  {
-   "brand": "Allo Bank",
-   "channel": "Media Online",
-   "comparisonWeight": 1,
-   "date": "2026-12-18",
-   "emotion": "Trust",
-   "engagement": 0,
-   "hashtags": [
-    "#AlloBank"
-   ],
    "id": "m1f482f1179d2",
    "keywords": [
     "allo bank",
@@ -290,6 +319,35 @@
    "source": "CNN Indonesia",
    "statement": "Berburu Koleksi Liburan Akhir Tahun di Metro, Diskon Pakai Allo Bank CNN Indonesia",
    "title": "Berburu Koleksi Liburan Akhir Tahun di Metro, Diskon Pakai Allo Bank - CNN Indonesia",
+   "topic": "Bank Artha Graha Internasional"
+  },
+  {
+   "brand": "Allo Bank",
+   "channel": "Media Online",
+   "comparisonWeight": 1,
+   "date": "2026-12-18",
+   "emotion": "Trust",
+   "engagement": 0,
+   "hashtags": [
+    "#AlloBank"
+   ],
+   "id": "m7e17edba7b35",
+   "keywords": [
+    "allo bank",
+    "hadirkan",
+    "fitur",
+    "cross"
+   ],
+   "language": "Indonesia",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcUc0UlhwSkRaREl5U24teFpzZnh6TGtXcndrdkhNRWFEbjFhQ3NtMHJjYjJvS2JHYWtmQ2NOV2QwX0dqMnJFVzFGdjR6SFFYbnZLVG9BcWwxNlFKU0hNSzRQSGJyVjZqd19DV0FUUkptVkl3ejNnbXYyQ0dqb3oyQnphYWE5aHE2UVVQQzJtbUtrSGpwR24yMlMxdXltR1BwM29BWUxyeGNMQjA4WlE?oc=5",
+   "organization": "Allo Bank",
+   "person": "",
+   "region": "Nasional",
+   "sentiment": "Neutral",
+   "sentimentWeight": 1,
+   "source": "InvestorTrust",
+   "statement": "Allo Bank Hadirkan Fitur QRIS Cross Border untuk Transaksi di China InvestorTrust",
+   "title": "Allo Bank Hadirkan Fitur QRIS Cross Border untuk Transaksi di China - InvestorTrust",
    "topic": "Bank Artha Graha Internasional"
   },
   {
@@ -377,6 +435,35 @@
    "source": "Jala Hoaks",
    "statement": "[HOAKS] - FESTIVAL AKHIR TAHUN 2026 DARI SEABANK BERHADIAH UMRAH DAN EMAS Jala Hoaks",
    "title": "[HOAKS] - FESTIVAL AKHIR TAHUN 2026 DARI SEABANK BERHADIAH UMRAH DAN EMAS - Jala Hoaks",
+   "topic": "Bank Artha Graha Internasional"
+  },
+  {
+   "brand": "Allo Bank",
+   "channel": "Media Online",
+   "comparisonWeight": 1,
+   "date": "2026-12-17",
+   "emotion": "Trust",
+   "engagement": 0,
+   "hashtags": [
+    "#AlloBank"
+   ],
+   "id": "m3690b7d8a73a",
+   "keywords": [
+    "allo bank",
+    "video",
+    "diskon",
+    "bensin"
+   ],
+   "language": "Indonesia",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPV3MzWEV1Vy1tZWRMOXBBM2tUMklQVElzd2haWFZhLW0tdE9WWU1WSVJYd3l3V09Zc0hHeVktMWRzb0F0SVJ6cGhtbDJzUXE0X1NjWkZlTlJIMVZTVUo2RlF6TVhNSnRKazNOR0l1dE02YWE2WHo4bjM5eDRBTmJlRHZTaFhJVTEzSURHQ19sUXdtVFZ6M0s0YUFXQzhXckhOcEttRzZn?oc=5",
+   "organization": "Allo Bank",
+   "person": "",
+   "region": "Nasional",
+   "sentiment": "Neutral",
+   "sentimentWeight": 1,
+   "source": "20detik",
+   "statement": "Video: Diskon Isi Bensin & Token Listrik Pakai Allo PayLater! 20detik",
+   "title": "Video: Diskon Isi Bensin & Token Listrik Pakai Allo PayLater! - 20detik",
    "topic": "Bank Artha Graha Internasional"
   },
   {
@@ -1915,35 +2002,6 @@
    "statement": "Artha Graha Bekali UMKM Difabel Literasi Keuangan hingga Akses Modal detikFinance",
    "title": "Artha Graha Bekali UMKM Difabel Literasi Keuangan hingga Akses Modal - detikFinance",
    "topic": "Edukasi dan Literasi keuangan Bank Artha Graha Internasional"
-  },
-  {
-   "brand": "Sea Bank",
-   "channel": "Media Online",
-   "comparisonWeight": 1,
-   "date": "2026-12-04",
-   "emotion": "Anger",
-   "engagement": 0,
-   "hashtags": [
-    "#SeaBank"
-   ],
-   "id": "m41edc46b1685",
-   "keywords": [
-    "sea bank",
-    "penipuan",
-    "undian",
-    "berhadiah"
-   ],
-   "language": "Indonesia",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTXptcUpKY1RSend6UmswcTJMUENCbHUxT1ZFOVhneWhlOUVua1pGUjkxWG84eGphZ3N3dVBlbEtJX2k4M1R1R3NzRXI0WFV2THBwN2ZmbS1qVS1Pc3VrelJZV3VWVEZRNnpIMHE1VC1oVVBOYUZmbldDOHl6U0ltd2tLcDBoX2FqcVV1bEJwUU44WnBRSnJRbXZTZXBzM25oZ2VTdUZFRGtrODc2SElGR1Z0RU0ybENObU9BamIyeS1rT00?oc=5",
-   "organization": "Sea Bank",
-   "person": "",
-   "region": "Nasional",
-   "sentiment": "Negative",
-   "sentimentWeight": 1,
-   "source": "Tribratanews Polda Jabar",
-   "statement": "[PENIPUAN] Undian Berhadiah Umroh Hingga Emas Spesial Festival Akhir Tahun dari Seabank Tribratanews Polda Jabar",
-   "title": "[PENIPUAN] Undian Berhadiah Umroh Hingga Emas Spesial Festival Akhir Tahun dari Seabank - Tribratanews Polda Jabar",
-   "topic": "Fraud & Scam"
   },
   {
    "brand": "Sea Bank",
