@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-19T20:38:12.392925+00:00",
- "generated_at_wib": "20 Dec 2026, 03:38 WIB",
+ "generated_at": "2026-12-19T23:29:30.595426+00:00",
+ "generated_at_wib": "20 Dec 2026, 06:29 WIB",
  "items": [
   {
    "brand": "Allo Bank",
@@ -348,35 +348,6 @@
    "source": "CNN Indonesia",
    "statement": "Berburu Koleksi Liburan Akhir Tahun di Metro, Diskon Pakai Allo Bank CNN Indonesia",
    "title": "Berburu Koleksi Liburan Akhir Tahun di Metro, Diskon Pakai Allo Bank - CNN Indonesia",
-   "topic": "Bank Artha Graha Internasional"
-  },
-  {
-   "brand": "Allo Bank",
-   "channel": "Media Online",
-   "comparisonWeight": 1,
-   "date": "2026-12-18",
-   "emotion": "Trust",
-   "engagement": 0,
-   "hashtags": [
-    "#AlloBank"
-   ],
-   "id": "m7e17edba7b35",
-   "keywords": [
-    "allo bank",
-    "hadirkan",
-    "fitur",
-    "cross"
-   ],
-   "language": "Indonesia",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcUc0UlhwSkRaREl5U24teFpzZnh6TGtXcndrdkhNRWFEbjFhQ3NtMHJjYjJvS2JHYWtmQ2NOV2QwX0dqMnJFVzFGdjR6SFFYbnZLVG9BcWwxNlFKU0hNSzRQSGJyVjZqd19DV0FUUkptVkl3ejNnbXYyQ0dqb3oyQnphYWE5aHE2UVVQQzJtbUtrSGpwR24yMlMxdXltR1BwM29BWUxyeGNMQjA4WlE?oc=5",
-   "organization": "Allo Bank",
-   "person": "",
-   "region": "Nasional",
-   "sentiment": "Neutral",
-   "sentimentWeight": 1,
-   "source": "InvestorTrust",
-   "statement": "Allo Bank Hadirkan Fitur QRIS Cross Border untuk Transaksi di China InvestorTrust",
-   "title": "Allo Bank Hadirkan Fitur QRIS Cross Border untuk Transaksi di China - InvestorTrust",
    "topic": "Bank Artha Graha Internasional"
   },
   {
@@ -2031,6 +2002,35 @@
    "statement": "Bank Artha Graha Salurkan Kredit UMKM Rp 400 Miliar Limapagi",
    "title": "Bank Artha Graha Salurkan Kredit UMKM Rp 400 Miliar - Limapagi",
    "topic": "Bank Artha Graha Internasional"
+  },
+  {
+   "brand": "Artha Graha",
+   "channel": "Media Online",
+   "comparisonWeight": 1,
+   "date": "2026-12-05",
+   "emotion": "Trust",
+   "engagement": 0,
+   "hashtags": [
+    "#BankArthaGraha"
+   ],
+   "id": "m840f0da35af6",
+   "keywords": [
+    "bank artha graha internasional",
+    "bank artha graha",
+    "artha graha",
+    "perkuat"
+   ],
+   "language": "Indonesia",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaEdfbVM1ektWR2kzVzYwX0ZENjJZay1UMUNMVkl3UHVKQWx6Z1N2Q2hXNUNhaXB0RERJS3lJU2sxNFdLNjR2NGwtZFI2ajNnWVFkXzZncVFmOFg3U3VpSWZoNmhIREZ2c2dGcENOazA2MS1ZQTk4VG5iNVUxVWZJSjIwdlRIUzR0NnFER1RxWjJTNVdYaWFnaDF1XzVhYzdMb2NEYk56SHQ1cGplOUNNSE1Icw?oc=5",
+   "organization": "Bank Artha Graha Internasional",
+   "person": "",
+   "region": "Nasional",
+   "sentiment": "Positive",
+   "sentimentWeight": 1,
+   "source": "Bisnis.com",
+   "statement": "Bank Artha Graha Perkuat Literasi Keuangan UMKM Disabilitas Bisnis.com",
+   "title": "Bank Artha Graha Perkuat Literasi Keuangan UMKM Disabilitas - Bisnis.com",
+   "topic": "Edukasi dan Literasi keuangan Bank Artha Graha Internasional"
   },
   {
    "brand": "Artha Graha",
