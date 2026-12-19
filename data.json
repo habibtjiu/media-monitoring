@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-19T17:53:27.889464+00:00",
- "generated_at_wib": "20 Dec 2026, 00:53 WIB",
+ "generated_at": "2026-12-19T20:38:12.392925+00:00",
+ "generated_at_wib": "20 Dec 2026, 03:38 WIB",
  "items": [
   {
    "brand": "Allo Bank",
@@ -1392,6 +1392,35 @@
    "source": "CNN Indonesia",
    "statement": "Liburan ke Trans Studio & Trans Snow World Diskon 20% Pakai Allo Bank CNN Indonesia",
    "title": "Liburan ke Trans Studio & Trans Snow World Diskon 20% Pakai Allo Bank - CNN Indonesia",
+   "topic": "Bank Artha Graha Internasional"
+  },
+  {
+   "brand": "Allo Bank",
+   "channel": "Media Online",
+   "comparisonWeight": 1,
+   "date": "2026-12-09",
+   "emotion": "Trust",
+   "engagement": 0,
+   "hashtags": [
+    "#AlloBank"
+   ],
+   "id": "m80f00e2c313c",
+   "keywords": [
+    "allo bank",
+    "tebar",
+    "bunga",
+    "deposito"
+   ],
+   "language": "Indonesia",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZmNtWTNfdlFiSXJ0UVRQV2xqRGphN1lMSU5ZS2pzSUU0SENNYjQ3Q3R5dVdBMTNxY2lqbzlKRVJSeC1fbWtsRWVURjVLbHdGM25kNjIyZjliYk45NzZjZDZ5Mk8xLUh1UzRDSmZFU3NlODVUbUdfZl9Lb283UEo4X1RUbUFuX2I5XzR5andxNnFGZWdXazBUaGt4SFFxbGJhM0k00gGcAUFVX3lxTE1UbjYzQ0tZYkktcmhQM3NkZXk0d1BudndfYVZ4U2llTVJETGc2R3JUZkR2MVY2Z0I1c1lQLTNCa2hic284NUhkM3hJU25BYlBGQjdmLXgxck1USEtKeThwQi1UYWFyN3N0QnRlZjZqUUg5clU0WHc5cEtvN0RUV0RiX1FFOXZSTjBHUm96RTNCQS00bzBLVmU1Sm81Sg?oc=5",
+   "organization": "Allo Bank",
+   "person": "",
+   "region": "Nasional",
+   "sentiment": "Neutral",
+   "sentimentWeight": 1,
+   "source": "kontan.co.id",
+   "statement": "Tebar Bunga Deposito hingga 9%, DPK Allo Bank Melonjak Rp 2,8 Triliun kontan.co.id",
+   "title": "Tebar Bunga Deposito hingga 9%, DPK Allo Bank Melonjak Rp 2,8 Triliun - kontan.co.id",
    "topic": "Bank Artha Graha Internasional"
   },
   {
