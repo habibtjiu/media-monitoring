@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-20T07:58:40.195410+00:00",
- "generated_at_wib": "20 Dec 2026, 14:58 WIB",
+ "generated_at": "2026-12-20T14:01:53.152088+00:00",
+ "generated_at_wib": "20 Dec 2026, 21:01 WIB",
  "items": [
   {
    "brand": "Allo Bank",
@@ -90,6 +90,93 @@
    "topic": "Bank Artha Graha Internasional"
   },
   {
+   "brand": "Bank Saqu",
+   "channel": "Media Online",
+   "comparisonWeight": 1,
+   "date": "2026-12-20",
+   "emotion": "Sadness",
+   "engagement": 0,
+   "hashtags": [
+    "#BankSaqu"
+   ],
+   "id": "mbe5fc7029340",
+   "keywords": [
+    "bank saqu",
+    "limit",
+    "transfer",
+    "turun"
+   ],
+   "language": "Indonesia",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE43T2ZWM1pPS2Z5NXBQcGlKUHBYVW9kRzVHTU0zS1lVQ3dfY3ZRTTBPZlFELWliWWMzaUJj?oc=5",
+   "organization": "Bank Saqu",
+   "person": "",
+   "region": "Nasional",
+   "sentiment": "Negative",
+   "sentimentWeight": 1,
+   "source": "Howl.link",
+   "statement": "Limit Transfer Bank Turun 60 Persen Saat Nataru, Ini Alasannya Howl.link",
+   "title": "Limit Transfer Bank Turun 60 Persen Saat Nataru, Ini Alasannya - Howl.link",
+   "topic": "Bank Artha Graha Internasional"
+  },
+  {
+   "brand": "Bank Saqu",
+   "channel": "Media Online",
+   "comparisonWeight": 1,
+   "date": "2026-12-20",
+   "emotion": "Trust",
+   "engagement": 0,
+   "hashtags": [
+    "#BankSaqu"
+   ],
+   "id": "m4606edd74e3a",
+   "keywords": [
+    "bank saqu",
+    "limit",
+    "transfer",
+    "dipangkas"
+   ],
+   "language": "Indonesia",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNU1FrVENtSk5lckd5VVRPMVpzOGhFMWFiZzFDWU9uVFBhU3FWcmZLS0F2eU9RZUVVbG80c1R6cG95Z0dlM0ZCYjhOcnZKVG1ERXF1alFTdFpsdE9FVG5pZXZ3MkJUYzJlcFAtazNCSXBPVXd6TzhkekJ0UlNiY0MtSGNmak5hZjBDT2ZvZ1VWLWJHSzVjd0dqZG1jY29IZkJsNkRwVHBTbXZyeHV1bTJ4RTZwdmVQV1E?oc=5",
+   "organization": "Bank Saqu",
+   "person": "",
+   "region": "Nasional",
+   "sentiment": "Neutral",
+   "sentimentWeight": 1,
+   "source": "Bisnis.com",
+   "statement": "Limit Transfer Bank Dipangkas 60% Saat Nataru, Ini Kata Pengamat Bisnis.com",
+   "title": "Limit Transfer Bank Dipangkas 60% Saat Nataru, Ini Kata Pengamat - Bisnis.com",
+   "topic": "Bank Artha Graha Internasional"
+  },
+  {
+   "brand": "Sea Bank",
+   "channel": "Media Online",
+   "comparisonWeight": 1,
+   "date": "2026-12-20",
+   "emotion": "Trust",
+   "engagement": 0,
+   "hashtags": [
+    "#SeaBank"
+   ],
+   "id": "mf50ef05eb80a",
+   "keywords": [
+    "sea bank",
+    "artikel",
+    "pengaruh",
+    "biaya"
+   ],
+   "language": "Indonesia",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNVXNYdmNWMkMzeG94RzRWN1h2WmFhLVoyM2x6OFNjUXBvb1Uwa3ExeDI3clFVMTY5SUlPREJrTHJuSHJTWXBIQi1MLUp3YW9yWGtlbkoxelBELXhycXZpazRhb280ZVcybzRlMUcyWTRER255dXl0dFVQU2kyZnJkbHh1dGZoMGM5TV8wRHdXWDZjLUFVdi02NmVIbjFDNGI0dmpzbEFNWlJKNUdvWGZvby1oWnR2RFFtT0NWb1BWVmZpbHV1V0QtQ2poUkpVamFacWJJZV9KcUgxQQ?oc=5",
+   "organization": "Sea Bank",
+   "person": "",
+   "region": "Nasional",
+   "sentiment": "Neutral",
+   "sentimentWeight": 1,
+   "source": "Kompasiana.com",
+   "statement": "Foto Artikel : Pengaruh Biaya Layanan terhadap Keputusan Menggunakan SeaBank Foto 2 Kompasiana.com",
+   "title": "Foto Artikel : Pengaruh Biaya Layanan terhadap Keputusan Menggunakan SeaBank Foto 2 - Kompasiana.com",
+   "topic": "Bank Artha Graha Internasional"
+  },
+  {
    "brand": "Allo Bank",
    "channel": "Media Online",
    "comparisonWeight": 1,
@@ -116,6 +203,64 @@
    "source": "20detik",
    "statement": "Dinner Cantik Makin Hemat Pakai Allo Bank PayLater 20detik",
    "title": "Dinner Cantik Makin Hemat Pakai Allo Bank PayLater - 20detik",
+   "topic": "Bank Artha Graha Internasional"
+  },
+  {
+   "brand": "Bank Saqu",
+   "channel": "Media Online",
+   "comparisonWeight": 1,
+   "date": "2026-12-20",
+   "emotion": "Sadness",
+   "engagement": 0,
+   "hashtags": [
+    "#BankSaqu"
+   ],
+   "id": "m6b912a32b133",
+   "keywords": [
+    "bank saqu",
+    "turunkan",
+    "limit",
+    "transfer"
+   ],
+   "language": "Indonesia",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNN2NVUXROV1lnWUNQbDAzZmx0U3FjMnhmNkVkUzZMcUo4bkc5WHJhYzBnMWlzVUltcGx4cHlGYzdfSWdqSlBnSExUdi1lNFBYVVdaSnkwb3ljVXA5dDFTUkJ1WERJMVQ5Yl90bW5kSHVUYjEtNHJ6blFkdmFZWG0ybnUtbHNta1lieXJnRFpNZkRMRnVJS25KNTB0RExScm9Md1lCN09oMzh3T19uY3dlSktBQzV3ME9raGNJY1dDUjVlU0RZ?oc=5",
+   "organization": "Bank Saqu",
+   "person": "",
+   "region": "Nasional",
+   "sentiment": "Negative",
+   "sentimentWeight": 1,
+   "source": "Bisnis.com",
+   "statement": "Bank Saqu Turunkan Limit Transfer selama Nataru, Ini Penjelasan Manajemen Bisnis.com",
+   "title": "Bank Saqu Turunkan Limit Transfer selama Nataru, Ini Penjelasan Manajemen - Bisnis.com",
+   "topic": "Bank Artha Graha Internasional"
+  },
+  {
+   "brand": "Allo Bank",
+   "channel": "Media Online",
+   "comparisonWeight": 1,
+   "date": "2026-12-20",
+   "emotion": "Trust",
+   "engagement": 0,
+   "hashtags": [
+    "#AlloBank"
+   ],
+   "id": "m57e786331f23",
+   "keywords": [
+    "allo bank",
+    "menjaga",
+    "likuiditas",
+    "tanpa"
+   ],
+   "language": "Indonesia",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYzlTRWt1N2VOQ1A4Q0hvQ0dEYjZuT2UwUHBzaEdZSDQ1S3RYeGdER2xELVY5TExacVNUcVYteGlYOW5KT25ITWc1aGRBSHFWVVp4WjZCTTZjdUtxdll6R3UtTXNwbG8zZ2gyaVJVTkI1bFJIWjJ2Mm5RZWxET0hraGlzTXhxcWNiTjJQWlZn0gGHAUFVX3lxTFBzUHZFc1Q3dGZkdHRzN2g0V1JvY2swREIwaGV6Q1pnZXV5NWMzSHd6cThpcUNaS3puSDV6VGFpTHNmM3RUTktQa1JaaVdmNXlZSXJGRWJER3I1ci1NUEdCdGZGQnZaazAxZDJhQzFfc1NOMm9ndk5MaUhBT2YteWVOeVA5NmRTbw?oc=5",
+   "organization": "Allo Bank",
+   "person": "",
+   "region": "Nasional",
+   "sentiment": "Neutral",
+   "sentimentWeight": 1,
+   "source": "kontan.co.id",
+   "statement": "Bank Digital Menjaga Likuiditas Tanpa Perang Bunga kontan.co.id",
+   "title": "Bank Digital Menjaga Likuiditas Tanpa Perang Bunga - kontan.co.id",
    "topic": "Bank Artha Graha Internasional"
   },
   {
@@ -244,6 +389,35 @@
    "hashtags": [
     "#AlloBank"
    ],
+   "id": "m84a541c0e38d",
+   "keywords": [
+    "allo bank",
+    "bensin",
+    "token",
+    "listrik"
+   ],
+   "language": "Indonesia",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRjFaVWo2WkNONV85QkpibGtnVjFqUnhpejFOa0JWZ0p6WExiZmYyYzB1bjFZWmVPNVpHMm5GME55UHFkZkdzbGxPcHd6ZmVSZ0tTXy05RHpqZHhWeGVkZXhfWUsxVnZlbHZuQnBnX0duNjZXMmFQLVZGc0xJOVY4azRieGpQMWViWW1mSHNYbTVwRm1fZFl0SzN5ZkV5SVV5WkVYRVRR?oc=5",
+   "organization": "Allo Bank",
+   "person": "",
+   "region": "Nasional",
+   "sentiment": "Neutral",
+   "sentimentWeight": 1,
+   "source": "20detik",
+   "statement": "Isi Bensin & Token Listrik Dapat Diskon Pakai Allo PayLater! 20detik",
+   "title": "Isi Bensin & Token Listrik Dapat Diskon Pakai Allo PayLater! - 20detik",
+   "topic": "Bank Artha Graha Internasional"
+  },
+  {
+   "brand": "Allo Bank",
+   "channel": "Media Online",
+   "comparisonWeight": 1,
+   "date": "2026-12-19",
+   "emotion": "Trust",
+   "engagement": 0,
+   "hashtags": [
+    "#AlloBank"
+   ],
    "id": "m3b1d5cd0562f",
    "keywords": [
     "allo bank",
@@ -297,28 +471,28 @@
    "channel": "Media Online",
    "comparisonWeight": 1,
    "date": "2026-12-19",
-   "emotion": "Trust",
+   "emotion": "Sadness",
    "engagement": 0,
    "hashtags": [
     "#BankSaqu"
    ],
-   "id": "ma2d9d74154ee",
+   "id": "mf017cf32c422",
    "keywords": [
     "bank saqu",
     "aplikasi",
-    "mulai",
-    "pulih"
+    "gangguan",
+    "penjelasan"
    ],
    "language": "Indonesia",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZmVHeHNSbGNxTUlvUDIwSXpGS3laR0o2bDdnQnBfemY0QUZ4OVhaaWlPSV9vMUhsX0I2cm5LM3Rick9vNnBHemZtLTRfcW1Fa3dfNmZRbW01ZnZLLThmRnZVczdHTUp5Xzd0VHpCNC1iY0ZYOVlDNkNvY2FmOG9mNHB4cENyaFNCYi1Bb1Q4Ui04d3QwTDd2Wmp0bmdHSVROODNCRDFCU0NGSS1UUWpTTzFRNkdWcEx5aHRyODNUZUt1U25u?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVl9iek0wSUEweTctbnBwYUxoXzNpd0dQc1dYMkRuellPZEl2djFyeUJRZjhGTGpUVHl2MUt5WG9qTjNDcWl6R1FaOEZMcGl1MTlPX1FHQWF5UEh2by1PX3c2SUo3bUVVcVp3NVFYeV9SYy0yeXFGOUI5UzNxcU16QzYwVFQ3Z215YTAzdzdRMjRHMUdFRkw5dGM4YmlEM0VtZ2MwLWNDOFIwQQ?oc=5",
    "organization": "Bank Saqu",
    "person": "",
    "region": "Nasional",
-   "sentiment": "Neutral",
+   "sentiment": "Negative",
    "sentimentWeight": 1,
    "source": "Bisnis.com",
-   "statement": "Aplikasi Bank Saqu Mulai Pulih Usai Sempat Down, Ini Penjelasan Manajemen Bisnis.com",
-   "title": "Aplikasi Bank Saqu Mulai Pulih Usai Sempat Down, Ini Penjelasan Manajemen - Bisnis.com",
+   "statement": "Aplikasi Bank Saqu Gangguan, Ini Penjelasan Manajemen Bisnis.com",
+   "title": "Aplikasi Bank Saqu Gangguan, Ini Penjelasan Manajemen - Bisnis.com",
    "topic": "Bank Artha Graha Internasional"
   },
   {
@@ -1288,35 +1462,6 @@
    "hashtags": [
     "#AlloBank"
    ],
-   "id": "m1cc5b85671f7",
-   "keywords": [
-    "allo bank",
-    "pakai",
-    "paylater",
-    "banyak"
-   ],
-   "language": "Indonesia",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdTF2ekUwNmxvTXhQUjNaNHNmajZRV1N6ZUlFNmY1NDR0LUFjS0w3LWFXb2FHOFRGaXFOSnZmLWtKdV90LWVqSm1DLTRwN1kzMWhNeUZTWjVNOHJtYXIwbGI4TlY2N3pMbmVLaXlHSEpwYkRlZm5CVWNRTUJwTGZ2a1pFbTBJWTJaY3BaaS16NzJhSEhtN0ItU21YTG1qU0huekZKY09xY0lMODhtZmc?oc=5",
-   "organization": "Allo Bank",
-   "person": "",
-   "region": "Nasional",
-   "sentiment": "Neutral",
-   "sentimentWeight": 1,
-   "source": "20detik",
-   "statement": "Pakai Allo Paylater Banyak Diskonnya, Liburan-Belanja Jadi Hemat! 20detik",
-   "title": "Pakai Allo Paylater Banyak Diskonnya, Liburan-Belanja Jadi Hemat! - 20detik",
-   "topic": "Bank Artha Graha Internasional"
-  },
-  {
-   "brand": "Allo Bank",
-   "channel": "Media Online",
-   "comparisonWeight": 1,
-   "date": "2026-12-13",
-   "emotion": "Trust",
-   "engagement": 0,
-   "hashtags": [
-    "#AlloBank"
-   ],
    "id": "m08424b372e3e",
    "keywords": [
     "allo bank",
@@ -1334,6 +1479,35 @@
    "source": "CNN Indonesia",
    "statement": "Dua Pilihan Wisata Keluarga, Ada Diskon 20% Allo Bank CNN Indonesia",
    "title": "Dua Pilihan Wisata Keluarga, Ada Diskon 20% Allo Bank - CNN Indonesia",
+   "topic": "Bank Artha Graha Internasional"
+  },
+  {
+   "brand": "Allo Bank",
+   "channel": "Media Online",
+   "comparisonWeight": 1,
+   "date": "2026-12-13",
+   "emotion": "Trust",
+   "engagement": 0,
+   "hashtags": [
+    "#AlloBank"
+   ],
+   "id": "m4c0fb355ef76",
+   "keywords": [
+    "allo bank",
+    "kulkas",
+    "hingga",
+    "diskon"
+   ],
+   "language": "Indonesia",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObFB1dl9waGwtRVFsRUh0NngwR3pfS3RUUDFRSm5jQ082dmliZjB5NHRYQkhyQ185Q2VOcDhHT1duMHpraTVRNTcxRGNCZVo1Q2t6YzVtZUxjUFJJN2xxbERSLTltX3pxbHgwRlU2X1RIaGhXTXBmRzdjOFROamVsTmFNWE1sY0M2YlVxNkZQek50anZVQTJ4RGRHNExxdGdHMGV6SU1hRjhGcFVsT3kyczlRSVFIbEI5Zm5yZDlkT3PSAcYBQVVfeXFMUHNQbi1YSGdua3lNaHpBZnNDUEVKNUJ3MFdJdXJtUXhXWFlkQmJ0OFRSSUVaNnQzemRoU2EtWjJxS1VibVFDUlIzS0owazRjc2RJcmtNN2ZHOWdHZnV2MS1waWNHU3l2VVFHUGZ4SWdnbFk3bGJMSUNMb2h2UkJBU3NCM2dwcTlOSHlBb0EteEpSZ0JCa01zNkp0WXhYWXBkVTA4bktGWVdKZnR4eW9Rejd6U2Nsc1ZVbm8tREFjSVlseHZUOVFn?oc=5",
+   "organization": "Allo Bank",
+   "person": "",
+   "region": "Nasional",
+   "sentiment": "Neutral",
+   "sentimentWeight": 1,
+   "source": "CNBC Indonesia",
+   "statement": "Beli Kulkas Hingga AC Diskon Besar-Besaran di Transmart Hari Ini CNBC Indonesia",
+   "title": "Beli Kulkas Hingga AC Diskon Besar-Besaran di Transmart Hari Ini - CNBC Indonesia",
    "topic": "Bank Artha Graha Internasional"
   },
   {
@@ -1598,6 +1772,35 @@
    "topic": "Bank Artha Graha Internasional"
   },
   {
+   "brand": "IBK Bank",
+   "channel": "Media Online",
+   "comparisonWeight": 1,
+   "date": "2026-12-09",
+   "emotion": "Trust",
+   "engagement": 0,
+   "hashtags": [
+    "#IBKBank"
+   ],
+   "id": "m928a11520391",
+   "keywords": [
+    "ibk bank",
+    "soroti",
+    "lonjakan",
+    "transaksi"
+   ],
+   "language": "Indonesia",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5LMWJwUDlxY2NGVHNQRk0tSTh2bldSSUxxR2FfbVNHNkc3LVNFcF9TWVNFMVhhbmxCRnJGeUYxWlBud0RMaVp6UE8weFliUUFNdnpsUk1wSFM4dkVrLWNaWW8yNGNVUQ?oc=5",
+   "organization": "IBK Bank",
+   "person": "",
+   "region": "Nasional",
+   "sentiment": "Neutral",
+   "sentimentWeight": 1,
+   "source": "TradingView",
+   "statement": "BEI Soroti Lonjakan Transaksi Saham AGRS, Begini Respon IBK Bank TradingView",
+   "title": "BEI Soroti Lonjakan Transaksi Saham AGRS, Begini Respon IBK Bank - TradingView",
+   "topic": "Bank Artha Graha Internasional"
+  },
+  {
    "brand": "Sea Bank",
    "channel": "Media Online",
    "comparisonWeight": 1,
@@ -1711,6 +1914,35 @@
    "source": "TradingView",
    "statement": "Perkuat Keamanan Siber, Allo Bank Anggarkan 3%-10% dari Pendapatan untuk Capex IT TradingView",
    "title": "Perkuat Keamanan Siber, Allo Bank Anggarkan 3%-10% dari Pendapatan untuk Capex IT - TradingView",
+   "topic": "Bank Artha Graha Internasional"
+  },
+  {
+   "brand": "Allo Bank",
+   "channel": "Media Online",
+   "comparisonWeight": 1,
+   "date": "2026-12-07",
+   "emotion": "Trust",
+   "engagement": 0,
+   "hashtags": [
+    "#AlloBank"
+   ],
+   "id": "m397d90461077",
+   "keywords": [
+    "allo bank",
+    "targetkan",
+    "based",
+    "income"
+   ],
+   "language": "Indonesia",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBPV1R4eEZaeE5zbnFLQWtaZW5aN2ZWcklfZUx5TC0wZzRmX1J3eWE1aVJ1YkJHN29OZWUzem9xeWhZUjVncmxfeXFtMjE3MV9UeUFaTnpqaXZTbVBESmZwWnhZMjNXUQ?oc=5",
+   "organization": "Allo Bank",
+   "person": "",
+   "region": "Nasional",
+   "sentiment": "Positive",
+   "sentimentWeight": 1,
+   "source": "TradingView",
+   "statement": "Allo Bank Targetkan Fee Based Income Tumbuh Dua Digit TradingView",
+   "title": "Allo Bank Targetkan Fee Based Income Tumbuh Dua Digit - TradingView",
    "topic": "Bank Artha Graha Internasional"
   },
   {
@@ -1856,35 +2088,6 @@
    "source": "TradingView",
    "statement": "Ancaman Serangan Siber Mengintai Industri Perbankan Digital TradingView",
    "title": "Ancaman Serangan Siber Mengintai Industri Perbankan Digital - TradingView",
-   "topic": "Bank Artha Graha Internasional"
-  },
-  {
-   "brand": "Allo Bank",
-   "channel": "Media Online",
-   "comparisonWeight": 1,
-   "date": "2026-12-06",
-   "emotion": "Trust",
-   "engagement": 0,
-   "hashtags": [
-    "#AlloBank"
-   ],
-   "id": "mc8ac00b8b37d",
-   "keywords": [
-    "allo bank",
-    "targetkan",
-    "based",
-    "income"
-   ],
-   "language": "Indonesia",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBBUnhLZU5CLVhBNUppYlIwZVByYVpGZXJrdll5NF9iNW5sOHh5Z2ItRHFua1lrMXRZVEo0b3pHUHhCVjk3Q2RuWVc5NnliMzZ1d0FWYTE0Yng4MjJlenhxWWFjU19zQQ?oc=5",
-   "organization": "Allo Bank",
-   "person": "",
-   "region": "Nasional",
-   "sentiment": "Positive",
-   "sentimentWeight": 1,
-   "source": "TradingView",
-   "statement": "Allo Bank Targetkan Fee Based Income Tumbuh Dua Digit TradingView",
-   "title": "Allo Bank Targetkan Fee Based Income Tumbuh Dua Digit - TradingView",
    "topic": "Bank Artha Graha Internasional"
   },
   {
@@ -2176,35 +2379,6 @@
    "statement": "Artha Graha Bekali UMKM Difabel Literasi Keuangan hingga Akses Modal detikFinance",
    "title": "Artha Graha Bekali UMKM Difabel Literasi Keuangan hingga Akses Modal - detikFinance",
    "topic": "Edukasi dan Literasi keuangan Bank Artha Graha Internasional"
-  },
-  {
-   "brand": "Sea Bank",
-   "channel": "Media Online",
-   "comparisonWeight": 1,
-   "date": "2026-12-04",
-   "emotion": "Anger",
-   "engagement": 0,
-   "hashtags": [
-    "#SeaBank"
-   ],
-   "id": "m41edc46b1685",
-   "keywords": [
-    "sea bank",
-    "penipuan",
-    "undian",
-    "berhadiah"
-   ],
-   "language": "Indonesia",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTXptcUpKY1RSend6UmswcTJMUENCbHUxT1ZFOVhneWhlOUVua1pGUjkxWG84eGphZ3N3dVBlbEtJX2k4M1R1R3NzRXI0WFV2THBwN2ZmbS1qVS1Pc3VrelJZV3VWVEZRNnpIMHE1VC1oVVBOYUZmbldDOHl6U0ltd2tLcDBoX2FqcVV1bEJwUU44WnBRSnJRbXZTZXBzM25oZ2VTdUZFRGtrODc2SElGR1Z0RU0ybENObU9BamIyeS1rT00?oc=5",
-   "organization": "Sea Bank",
-   "person": "",
-   "region": "Nasional",
-   "sentiment": "Negative",
-   "sentimentWeight": 1,
-   "source": "Tribratanews Polda Jabar",
-   "statement": "[PENIPUAN] Undian Berhadiah Umroh Hingga Emas Spesial Festival Akhir Tahun dari Seabank Tribratanews Polda Jabar",
-   "title": "[PENIPUAN] Undian Berhadiah Umroh Hingga Emas Spesial Festival Akhir Tahun dari Seabank - Tribratanews Polda Jabar",
-   "topic": "Fraud & Scam"
   },
   {
    "brand": "Sea Bank",
@@ -2564,6 +2738,35 @@
    "hashtags": [
     "#SeaBank"
    ],
+   "id": "m8440dc9447d7",
+   "keywords": [
+    "sea bank",
+    "bayar",
+    "shopeepay",
+    "pakai"
+   ],
+   "language": "Indonesia",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdG5iSXQycEdzVXVWSlpJbW9KZ3lrVXNULXdCRE5UM3ZveGRmeGlxM0oyZms5M2ZPaW9KVlZrYTlYR0RPZG93MG9wQjhWOTBDTVAySjY1cnRfVjJVcVZTeU9mUGoweVIzel9seWFSUzk2RlJOY2I2aE5iNTFLS0VVWHVFOXRvYlRPUkFSQUk3eTNiVTJBOTNTbFBMS2VnS0x5YkNJYjdMMHN1RHdQWFp4a2JqbHVDdTFRWEV5YzhBN0hjeUl60gHEAUFVX3lxTE90bmJJdDJwR3NVdVZKWkltb0pneWtVc1Qtd0JETlQzdm94ZGZ4aXEzSjJmazkzZk9pb0pWVmthOVhHRE9kb3cwb3BCOFY5MENNUDJKNjVydF9WMlVxVlN5T2ZQajB5UjN6X2x5YVJTOTZGUk5jYjZoTmI1MUtLRVVYdUU5dG9iVE9SQVJBSTd5M2JVMkE5M1NsUExLZWdLTHliQ0liN0wwc3VEd1BYWnhrYmpsdUN1MVFYRXljOEE3SGN5SXo?oc=5",
+   "organization": "Sea Bank",
+   "person": "",
+   "region": "Nasional",
+   "sentiment": "Neutral",
+   "sentimentWeight": 1,
+   "source": "youngster.id",
+   "statement": "Bayar QRIS di ShopeePay Kini Bisa Pakai SeaBank, Kartu Kredit, hingga SPayLater youngster.id",
+   "title": "Bayar QRIS di ShopeePay Kini Bisa Pakai SeaBank, Kartu Kredit, hingga SPayLater - youngster.id",
+   "topic": "Bank Artha Graha Internasional"
+  },
+  {
+   "brand": "Sea Bank",
+   "channel": "Media Online",
+   "comparisonWeight": 1,
+   "date": "2026-12-01",
+   "emotion": "Trust",
+   "engagement": 0,
+   "hashtags": [
+    "#SeaBank"
+   ],
    "id": "mb9e8f19445fd",
    "keywords": [
     "sea bank",
@@ -2640,35 +2843,6 @@
    "statement": "Bawa Semangat Kuta Kita, Berawa Sunset Market Hadir di Canggu CNN Indonesia",
    "title": "Bawa Semangat Kuta Kita, Berawa Sunset Market Hadir di Canggu - CNN Indonesia",
    "topic": "Bank Artha Graha Internasional"
-  },
-  {
-   "brand": "Artha Graha",
-   "channel": "Media Online",
-   "comparisonWeight": 1,
-   "date": "2026-11-29",
-   "emotion": "Anticipation",
-   "engagement": 0,
-   "hashtags": [
-    "#BankArthaGraha"
-   ],
-   "id": "md2f9ac2ca560",
-   "keywords": [
-    "bank artha graha internasional",
-    "bank artha graha",
-    "artha graha",
-    "polri"
-   ],
-   "language": "Indonesia",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOd3NZWVJiTS1PTE1CQkdmSk91Z0xyWXBtc25NamlFT2gtSjlMemo1dEZTMlhZM1JLaHRpY0hJcmVScWlkdVF0cS1uOHZjR0dRcE1aNklXeDRzSFZsR2dzLUQ2Y2VMSU83YmU3aFVHd3lyMGxobk50Z0JsaEpDXzJrUTlqVFhlZ3lTN1d0dUhSVkVUQkRkZmdKaHB2Nl9YLWRDS0swS0pTN3YxaXprYXVR?oc=5",
-   "organization": "Bank Artha Graha Internasional",
-   "person": "",
-   "region": "Nasional",
-   "sentiment": "Positive",
-   "sentimentWeight": 1,
-   "source": "RM.ID",
-   "statement": "Polri Luncurkan Blue Policing di Rempang, Siapkan 2.000 Lapangan Kerja RM.ID",
-   "title": "Polri Luncurkan Blue Policing di Rempang, Siapkan 2.000 Lapangan Kerja - RM.ID",
-   "topic": "(CSSR) Artha Graha Peduli - BAGI"
   },
   {
    "brand": "Allo Bank",
@@ -2784,7 +2958,7 @@
    "source": "detikNews",
    "statement": "Artha Graha-Makmur Elok Graha Dukung Lingkungan & Ekonomi Pesisir Batam detikNews",
    "title": "Artha Graha-Makmur Elok Graha Dukung Lingkungan & Ekonomi Pesisir Batam - detikNews",
-   "topic": "(CSSR) Artha Graha Peduli - BAGI"
+   "topic": "Bank Artha Graha Internasional"
   },
   {
    "brand": "Allo Bank",
