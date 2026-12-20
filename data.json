@@ -1,7 +1,94 @@
 {
- "generated_at": "2026-12-19T23:29:30.595426+00:00",
- "generated_at_wib": "20 Dec 2026, 06:29 WIB",
+ "generated_at": "2026-12-20T02:07:29.589263+00:00",
+ "generated_at_wib": "20 Dec 2026, 09:07 WIB",
  "items": [
+  {
+   "brand": "Allo Bank",
+   "channel": "Media Online",
+   "comparisonWeight": 1,
+   "date": "2026-12-20",
+   "emotion": "Trust",
+   "engagement": 0,
+   "hashtags": [
+    "#AlloBank"
+   ],
+   "id": "m56c6896adab5",
+   "keywords": [
+    "allo bank",
+    "serbu",
+    "makan",
+    "trans"
+   ],
+   "language": "Indonesia",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNb2RSSllQZ1M3UXd6NnFXM1dGMnA5cVgwMm16UzhJbTlmUF9VRjMxdDlCTGVLQjRoUEZzUW9NUmtacGc4X2hnYzA4eEdDNXpTNnlZaktla19SeDhWMVpSMGhWNGdkZXI0T0xnTHdzeGJvSGQxd253ajh4UEV1U2l5TkJCcUVnRE1DakFDXzJDTFhkN3NJSDZGV1VjTTJUTGNWZU5jbUc1aW5qUktxQ0o0c1ZnSQ?oc=5",
+   "organization": "Allo Bank",
+   "person": "",
+   "region": "Nasional",
+   "sentiment": "Neutral",
+   "sentimentWeight": 1,
+   "source": "20detik",
+   "statement": "Serbu! Makan di Trans Studio Mall Diskon 50% Pakai Allo Bank PayLater 20detik",
+   "title": "Serbu! Makan di Trans Studio Mall Diskon 50% Pakai Allo Bank PayLater - 20detik",
+   "topic": "Bank Artha Graha Internasional"
+  },
+  {
+   "brand": "Allo Bank",
+   "channel": "Media Online",
+   "comparisonWeight": 1,
+   "date": "2026-12-20",
+   "emotion": "Trust",
+   "engagement": 0,
+   "hashtags": [
+    "#AlloBank"
+   ],
+   "id": "mb3ec0f638dbe",
+   "keywords": [
+    "allo bank",
+    "dinner",
+    "cantik",
+    "makin"
+   ],
+   "language": "Indonesia",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPR05Sbm1PR3NuNWZkRjV4Y3BVb1JfSE5IRlF5LXVFMk1tbE9CMmUzckdrV3pBa2FJems1OVhOT081NnFIY3JKYkcza0NqUldiVDhSZHV2OURfTUtfZ19zcG1obENpa0JMdjdzMzBLOWdQSVMyYmVWZHc1dXhJV0ZUYXlvTkNfOGcxT0RobXpuQkdVRlJJRXZxRGpvUWQ?oc=5",
+   "organization": "Allo Bank",
+   "person": "",
+   "region": "Nasional",
+   "sentiment": "Neutral",
+   "sentimentWeight": 1,
+   "source": "20detik",
+   "statement": "Dinner Cantik Makin Hemat Pakai Allo Bank PayLater 20detik",
+   "title": "Dinner Cantik Makin Hemat Pakai Allo Bank PayLater - 20detik",
+   "topic": "Bank Artha Graha Internasional"
+  },
+  {
+   "brand": "Allo Bank",
+   "channel": "Media Online",
+   "comparisonWeight": 1,
+   "date": "2026-12-20",
+   "emotion": "Trust",
+   "engagement": 0,
+   "hashtags": [
+    "#AlloBank"
+   ],
+   "id": "m4ba9c9d992cf",
+   "keywords": [
+    "allo bank",
+    "promo",
+    "menarik",
+    "sepeda"
+   ],
+   "language": "Indonesia",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMlBrbE1mb0EycURfUW14ZTJqUjYwUE5QODFrVThIUE1OekJTOGt6TGlUM1NxSjhPVEJWV3ZsTVNncXdLM3F3dXNPWTN6WXMzVE96SjR2Yzc2UXpxY09VaHU0anJFaVRQVmlhcWZZOHp2VG9Cdm5tNXE2ZW5BTUt2TlBHb1F0UGFwT2JHck1yOW56REZlTnR2ZFNKTWI1M3ctWjlN0gGoAUFVX3lxTFBfbFlMa1lWeHlrNXdOQWlnVFlONlRrZjVPZTFlU0J5Yy1zUmVyMWpEY3hPNzBpZTJjRFJlV29xd1ZidWVGUThiWVJRRGlyb1RlWFVPQlk2MERHdEd0WDBEVVBHdGMwSFhWM1RadzlnTkpRbkxXel8xOTl5S2l4Tk5pX29HY2huWGJTQXptWXl6M0VrdW92Ym1qZGkzbUFKdGJaM0xFZnlrTw?oc=5",
+   "organization": "Allo Bank",
+   "person": "",
+   "region": "Nasional",
+   "sentiment": "Neutral",
+   "sentimentWeight": 1,
+   "source": "detikInet",
+   "statement": "Ada Promo Menarik Sepeda Listrik di Transmart Full Day Sale detikInet",
+   "title": "Ada Promo Menarik Sepeda Listrik di Transmart Full Day Sale - detikInet",
+   "topic": "Bank Artha Graha Internasional"
+  },
   {
    "brand": "Allo Bank",
    "channel": "Media Online",
@@ -87,35 +174,6 @@
    "source": "Bisnis.com",
    "statement": "Layanan Bank Saqu Down, Nasabah Keluhkan Tak Bisa Akses Dana Bisnis.com",
    "title": "Layanan Bank Saqu Down, Nasabah Keluhkan Tak Bisa Akses Dana - Bisnis.com",
-   "topic": "Bank Artha Graha Internasional"
-  },
-  {
-   "brand": "Allo Bank",
-   "channel": "Media Online",
-   "comparisonWeight": 1,
-   "date": "2026-12-19",
-   "emotion": "Trust",
-   "engagement": 0,
-   "hashtags": [
-    "#AlloBank"
-   ],
-   "id": "m84a541c0e38d",
-   "keywords": [
-    "allo bank",
-    "bensin",
-    "token",
-    "listrik"
-   ],
-   "language": "Indonesia",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRjFaVWo2WkNONV85QkpibGtnVjFqUnhpejFOa0JWZ0p6WExiZmYyYzB1bjFZWmVPNVpHMm5GME55UHFkZkdzbGxPcHd6ZmVSZ0tTXy05RHpqZHhWeGVkZXhfWUsxVnZlbHZuQnBnX0duNjZXMmFQLVZGc0xJOVY4azRieGpQMWViWW1mSHNYbTVwRm1fZFl0SzN5ZkV5SVV5WkVYRVRR?oc=5",
-   "organization": "Allo Bank",
-   "person": "",
-   "region": "Nasional",
-   "sentiment": "Neutral",
-   "sentimentWeight": 1,
-   "source": "20detik",
-   "statement": "Isi Bensin & Token Listrik Dapat Diskon Pakai Allo PayLater! 20detik",
-   "title": "Isi Bensin & Token Listrik Dapat Diskon Pakai Allo PayLater! - 20detik",
    "topic": "Bank Artha Graha Internasional"
   },
   {
@@ -290,6 +348,35 @@
    "source": "detikTravel",
    "statement": "Mau Staycation di Trans Hotel Group? Ada Diskon 20% Pakai Allo Bank PayLater detikTravel",
    "title": "Mau Staycation di Trans Hotel Group? Ada Diskon 20% Pakai Allo Bank PayLater - detikTravel",
+   "topic": "Bank Artha Graha Internasional"
+  },
+  {
+   "brand": "Allo Bank",
+   "channel": "Media Online",
+   "comparisonWeight": 1,
+   "date": "2026-12-18",
+   "emotion": "Trust",
+   "engagement": 0,
+   "hashtags": [
+    "#AlloBank"
+   ],
+   "id": "m54edd83809b6",
+   "keywords": [
+    "allo bank",
+    "liburan",
+    "hingga",
+    "jajan"
+   ],
+   "language": "Indonesia",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRUZYc2NIUTBuOHhqQzM4QXpmSzkyR0gzU2tNamEtY0FSWlpmTmp0dHhieGc0N3FfbktiWmNNS0k0dlQtR1JVUXJYQWVuSDB5Yno4U29LVm1GQ1MyR0ROVXh6LV9NenhDczE2Y2xfc09sZFFuUFVpbE9vWkRNOWtuYmJPWTZZLS1obG9vMl9yRi12OU94cDVXaFdiUVFLNldILUpuTkRJN2N5Mmxs?oc=5",
+   "organization": "Allo Bank",
+   "person": "",
+   "region": "Nasional",
+   "sentiment": "Neutral",
+   "sentimentWeight": 1,
+   "source": "20detik",
+   "statement": "Liburan hingga Jajan Jadi Lebih Murah Pakai Allo Bank Paylater 20detik",
+   "title": "Liburan hingga Jajan Jadi Lebih Murah Pakai Allo Bank Paylater - 20detik",
    "topic": "Bank Artha Graha Internasional"
   },
   {
@@ -1218,6 +1305,35 @@
    "source": "CNN Indonesia",
    "statement": "Dua Pilihan Wisata Keluarga, Ada Diskon 20% Allo Bank CNN Indonesia",
    "title": "Dua Pilihan Wisata Keluarga, Ada Diskon 20% Allo Bank - CNN Indonesia",
+   "topic": "Bank Artha Graha Internasional"
+  },
+  {
+   "brand": "Allo Bank",
+   "channel": "Media Online",
+   "comparisonWeight": 1,
+   "date": "2026-12-13",
+   "emotion": "Trust",
+   "engagement": 0,
+   "hashtags": [
+    "#AlloBank"
+   ],
+   "id": "m4c0fb355ef76",
+   "keywords": [
+    "allo bank",
+    "kulkas",
+    "hingga",
+    "diskon"
+   ],
+   "language": "Indonesia",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObFB1dl9waGwtRVFsRUh0NngwR3pfS3RUUDFRSm5jQ082dmliZjB5NHRYQkhyQ185Q2VOcDhHT1duMHpraTVRNTcxRGNCZVo1Q2t6YzVtZUxjUFJJN2xxbERSLTltX3pxbHgwRlU2X1RIaGhXTXBmRzdjOFROamVsTmFNWE1sY0M2YlVxNkZQek50anZVQTJ4RGRHNExxdGdHMGV6SU1hRjhGcFVsT3kyczlRSVFIbEI5Zm5yZDlkT3PSAcYBQVVfeXFMUHNQbi1YSGdua3lNaHpBZnNDUEVKNUJ3MFdJdXJtUXhXWFlkQmJ0OFRSSUVaNnQzemRoU2EtWjJxS1VibVFDUlIzS0owazRjc2RJcmtNN2ZHOWdHZnV2MS1waWNHU3l2VVFHUGZ4SWdnbFk3bGJMSUNMb2h2UkJBU3NCM2dwcTlOSHlBb0EteEpSZ0JCa01zNkp0WXhYWXBkVTA4bktGWVdKZnR4eW9Rejd6U2Nsc1ZVbm8tREFjSVlseHZUOVFn?oc=5",
+   "organization": "Allo Bank",
+   "person": "",
+   "region": "Nasional",
+   "sentiment": "Neutral",
+   "sentimentWeight": 1,
+   "source": "CNBC Indonesia",
+   "statement": "Beli Kulkas Hingga AC Diskon Besar-Besaran di Transmart Hari Ini CNBC Indonesia",
+   "title": "Beli Kulkas Hingga AC Diskon Besar-Besaran di Transmart Hari Ini - CNBC Indonesia",
    "topic": "Bank Artha Graha Internasional"
   },
   {
@@ -2465,6 +2581,35 @@
    "source": "JurnalPost",
    "statement": "Laba Allo Bank dan BFI Finance Sama-Sama Turun di Kuartal I 2026, Beban Penyisihan Jadi Penyebab JurnalPost",
    "title": "Laba Allo Bank dan BFI Finance Sama-Sama Turun di Kuartal I 2026, Beban Penyisihan Jadi Penyebab - JurnalPost",
+   "topic": "Bank Artha Graha Internasional"
+  },
+  {
+   "brand": "Sea Bank",
+   "channel": "Media Online",
+   "comparisonWeight": 1,
+   "date": "2026-12-01",
+   "emotion": "Trust",
+   "engagement": 0,
+   "hashtags": [
+    "#SeaBank"
+   ],
+   "id": "mb9e8f19445fd",
+   "keywords": [
+    "sea bank",
+    "bayar",
+    "pakai",
+    "aplikasi"
+   ],
+   "language": "Indonesia",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZUhld2VVX3lrNEdSeHhkYlZhUGlTTlFzbmxEMFhSNlotbFBmb0NoWWhlajhQVm9KZ0xjSDdfUm1GTlRUa2tJcGZhMlRKLVdCeUl4cjM5RTJrMlQ3TjBZVEJKZGlnTlBxY1FXWEN3bmcxUzNCN180OVhCNDBQcHlkM0N4QjVKSVp1QzdwQUhXQ25ncGl0dFhwNl90eC04WkNrbHF5TjFRajVETTZHVW9GbWZoWlhaUFk4TWZUejRSdXNDY05NUUZKNdIByAFBVV95cUxPdmV4eDZ5WEtSZEFfdkRtcFFGOTE0WFdmWVctaU5QcmNFOTRnb3NJeVdHN0Y1dURUQXBaVlJEclk4YVE3bUNKUWpZdWRpbjJTUTRQc196SlFYTDRjdFJWbWtxWnlFT0JZbXplZ1cxMUlqX2liT1h2QmZCTi1LVzV6SkRSR01KbTFhcjVvZXl2Mm5nSFJkWWJDX1ZEdVJUZGtoRG1GTlR6cjVQYUI1c09lekphTmYwNk94ZkV1RFJaYjNvSzNiZGN2cQ?oc=5",
+   "organization": "Sea Bank",
+   "person": "",
+   "region": "Nasional",
+   "sentiment": "Neutral",
+   "sentimentWeight": 1,
+   "source": "Suara.com",
+   "statement": "Bayar QRIS Pakai Aplikasi ShopeePay, SPayLater Hingga Kartu Kredit & Debit Terintegrasi Suara.com",
+   "title": "Bayar QRIS Pakai Aplikasi ShopeePay, SPayLater Hingga Kartu Kredit & Debit Terintegrasi - Suara.com",
    "topic": "Bank Artha Graha Internasional"
   },
   {
