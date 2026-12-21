@@ -1,7 +1,65 @@
 {
- "generated_at": "2026-12-20T21:48:23.256026+00:00",
- "generated_at_wib": "21 Dec 2026, 04:48 WIB",
+ "generated_at": "2026-12-21T00:48:34.518682+00:00",
+ "generated_at_wib": "21 Dec 2026, 07:48 WIB",
  "items": [
+  {
+   "brand": "Allo Bank",
+   "channel": "Media Online",
+   "comparisonWeight": 1,
+   "date": "2026-12-21",
+   "emotion": "Trust",
+   "engagement": 0,
+   "hashtags": [
+    "#AlloBank"
+   ],
+   "id": "m58f2d73783ec",
+   "keywords": [
+    "allo bank",
+    "happy",
+    "bensin",
+    "token"
+   ],
+   "language": "Indonesia",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbTlhZnlXcDROa0E2QkR2aGlmRE9JQThUSzZXTUcxUkJkMF9qUUJvd3A4ZXc0aTBOXy1HSlQyVmxBYUswcndjMzREQ21vbXhFbnRuRFREYXBFenViZFZ5ZldrejZXQ0NhQTNiQ3lIMThDUi1NLTFhdGZld0NzMnAwcG5JRkF2dFVJWElQUy1HZWZzMGp1M0tSdzNJVklKTmdKRjA1cWFwZjNvTDdERXc?oc=5",
+   "organization": "Allo Bank",
+   "person": "",
+   "region": "Nasional",
+   "sentiment": "Neutral",
+   "sentimentWeight": 1,
+   "source": "20detik",
+   "statement": "Happy Isi Bensin & Token Listrik Dapat Diskon Pakai Allo PayLater! 20detik",
+   "title": "Happy Isi Bensin & Token Listrik Dapat Diskon Pakai Allo PayLater! - 20detik",
+   "topic": "Bank Artha Graha Internasional"
+  },
+  {
+   "brand": "Allo Bank",
+   "channel": "Media Online",
+   "comparisonWeight": 1,
+   "date": "2026-12-21",
+   "emotion": "Trust",
+   "engagement": 0,
+   "hashtags": [
+    "#AlloBank"
+   ],
+   "id": "m412c04510dc0",
+   "keywords": [
+    "allo bank",
+    "belanja",
+    "transmart",
+    "selalu"
+   ],
+   "language": "Indonesia",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeEZNcHdqNEw1dmJqa3BQcXA1S1ZXNkQtNElZeVhxMUM5Sm9nYVp5V0JwNjg1SVU4R3FsdmprNlhtUml5X0pmVWNBMnA0OVRTcThKR3JiT1Q4Y3hVdklEV1dxbUdXdVNLdzlpU2JrV1VqeXdYcWRIaDhzOF9va0FpM0N5RmluYWl3UDJkU3p4VkpubTF4b2YwTXFST19MbUZKOU5VV3Jwem5Nak52TDhVeTV3?oc=5",
+   "organization": "Allo Bank",
+   "person": "",
+   "region": "Nasional",
+   "sentiment": "Neutral",
+   "sentimentWeight": 1,
+   "source": "20detik",
+   "statement": "Belanja di Transmart Selalu Ada Diskon 20% Pakai Allo Bank Paylater 20detik",
+   "title": "Belanja di Transmart Selalu Ada Diskon 20% Pakai Allo Bank Paylater - 20detik",
+   "topic": "Bank Artha Graha Internasional"
+  },
   {
    "brand": "Allo Bank",
    "channel": "Media Online",
@@ -2442,6 +2500,35 @@
    "brand": "Bank Saqu",
    "channel": "Media Online",
    "comparisonWeight": 1,
+   "date": "2026-12-04",
+   "emotion": "Trust",
+   "engagement": 0,
+   "hashtags": [
+    "#BankSaqu"
+   ],
+   "id": "mdc73d97a4573",
+   "keywords": [
+    "bank saqu",
+    "makan",
+    "akhir",
+    "tahun"
+   ],
+   "language": "Indonesia",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8yRTZocFctUzM3OGp5d1EycTc1NElnWmRsQ3l5d2duNVloZzVGNUg4dXUxVnVKWWlqdzFQa0VCWE5NWnVFUWZta2ZpMmJfeTNPQkNVSlJTUnhuYWFEckJ6T3h2NzV6UQ?oc=5",
+   "organization": "Bank Saqu",
+   "person": "",
+   "region": "Nasional",
+   "sentiment": "Neutral",
+   "sentimentWeight": 1,
+   "source": "TradingView",
+   "statement": "Makan Enak Akhir Tahun! Serbu Promo HokBen Cashback 50% Pakai Bank Saqu, yuk TradingView",
+   "title": "Makan Enak Akhir Tahun! Serbu Promo HokBen Cashback 50% Pakai Bank Saqu, yuk - TradingView",
+   "topic": "Bank Artha Graha Internasional"
+  },
+  {
+   "brand": "Bank Saqu",
+   "channel": "Media Online",
+   "comparisonWeight": 1,
    "date": "2026-12-03",
    "emotion": "Trust",
    "engagement": 0,
@@ -2622,7 +2709,7 @@
    "hashtags": [
     "#AlloBank"
    ],
-   "id": "m933cc8ec5c6e",
+   "id": "m910f3a702148",
    "keywords": [
     "allo bank",
     "siapkan",
@@ -2630,15 +2717,15 @@
     "penguatan"
    ],
    "language": "Indonesia",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxORjV1OE4wU00wN3lQZ0ViRXR0X244WUEwNnd2ZWQ5dUF1MjVabkVLMEV4dXVtU2k5dnp4OUd4b0txQ0R4cDVrNVIzdG1DWlhMYkc1aERUelBLSnRiVXVTOGQ3dVUwVVJ0SlJpcEVHMEwzMk9sckhLRTNURUhSQ2JPaUtLbVBKcFUzal9uMy1oNVdzLTc4TlNGOWkwTlRiZ9IBlwFBVV95cUxPeERXR2NCaW51dzFmZEtVdDZNZkZmVGtfb0FrczU0OXpDNXdNRXJidzlLdXE2RnNaa25UYVkxZllfZFlRalZxQy1yMG95RHlqY0lxMTk2MmFpSnlLUk05LS1WQ29raW5pSWxlUW96VVBWWUI5enc4LV9CRlRtYVlPV2JqUFNJTmY1U0tHazN0ZS1UUUNMMXVZ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE85R2JTc0drVmxRbzN2dDdtV2xmTEtHYUFJMkhuM3lyU1pQZm9NZFFLT2JRazhpeXdBREhqWjNPTERoOWg1c0dSLVY2RnlDSmJQbENoRnFMdFNuNDNuM2o5SlJ0UG1DUQ?oc=5",
    "organization": "Allo Bank",
    "person": "",
    "region": "Nasional",
    "sentiment": "Neutral",
    "sentimentWeight": 1,
-   "source": "kontan.co.id",
-   "statement": "Allo Bank Siapkan Strategi Penguatan Ketahanan Siber pada 2027 kontan.co.id",
-   "title": "Allo Bank Siapkan Strategi Penguatan Ketahanan Siber pada 2027 - kontan.co.id",
+   "source": "TradingView",
+   "statement": "Allo Bank Siapkan Strategi Penguatan Ketahanan Siber pada 2027 TradingView",
+   "title": "Allo Bank Siapkan Strategi Penguatan Ketahanan Siber pada 2027 - TradingView",
    "topic": "Bank Artha Graha Internasional"
   },
   {
@@ -2843,35 +2930,6 @@
    "statement": "Bank IBK Indonesia Targetkan CASA 25% dan Masuk KBMI 2 di 2027 Media Asuransi News",
    "title": "Bank IBK Indonesia Targetkan CASA 25% dan Masuk KBMI 2 di 2027 - Media Asuransi News",
    "topic": "Bank Artha Graha Internasional"
-  },
-  {
-   "brand": "Artha Graha",
-   "channel": "Media Online",
-   "comparisonWeight": 1,
-   "date": "2026-11-30",
-   "emotion": "Anticipation",
-   "engagement": 0,
-   "hashtags": [
-    "#BankArthaGraha"
-   ],
-   "id": "m3aaee5583699",
-   "keywords": [
-    "bank artha graha internasional",
-    "bank artha graha",
-    "artha graha",
-    "polri"
-   ],
-   "language": "Indonesia",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5CY0o5R2FzenZwazRQMlRoRGJuZ3FWNkUyNkJiMEtuREhJWll0a3RNZTdSLXhyeVdSWHBhOElmUVRVcC1zRzhEN2UtY2VsNXRFQjJPYk1EdHJJaDRtbUtOQWpuVWRBZw?oc=5",
-   "organization": "Bank Artha Graha Internasional",
-   "person": "",
-   "region": "Nasional",
-   "sentiment": "Positive",
-   "sentimentWeight": 1,
-   "source": "cwibc.co.id",
-   "statement": "Polri Luncurkan Blue Policing untuk Lindungi Pesisir Rempang cwibc.co.id",
-   "title": "Polri Luncurkan Blue Policing untuk Lindungi Pesisir Rempang - cwibc.co.id",
-   "topic": "(CSSR) Artha Graha Peduli - BAGI"
   },
   {
    "brand": "Artha Graha",
