@@ -1,7 +1,36 @@
 {
- "generated_at": "2026-12-23T21:33:09.561625+00:00",
- "generated_at_wib": "24 Dec 2026, 04:33 WIB",
+ "generated_at": "2026-12-24T01:52:45.212473+00:00",
+ "generated_at_wib": "24 Dec 2026, 08:52 WIB",
  "items": [
+  {
+   "brand": "Allo Bank",
+   "channel": "Media Online",
+   "comparisonWeight": 1,
+   "date": "2026-12-24",
+   "emotion": "Trust",
+   "engagement": 0,
+   "hashtags": [
+    "#AlloBank"
+   ],
+   "id": "mfca79304d5bb",
+   "keywords": [
+    "allo bank",
+    "diskon",
+    "hingga",
+    "hidup"
+   ],
+   "language": "Indonesia",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOODk2TkxwdnVYZDlPYjYtNGc1dkZXOG9QLVlXTVZsVFE1S1VXUVpNYmNfemVYTkk1VlJDTkFsd3pFY1VQa1NFUXNzOWJLLTFHUlBaZlpmUHRXSWI3RWtqZV9FaXQwYjJ6Q0QydXZ6SlZMdGJiS0tGR2NfQ3NMOXhfTmw5c3hvZmhESlZFYlVILUlRN0oxNktxaHduWGhySHk3QmdyQnQ1V1BwM2x1MGc?oc=5",
+   "organization": "Allo Bank",
+   "person": "",
+   "region": "Nasional",
+   "sentiment": "Neutral",
+   "sentimentWeight": 1,
+   "source": "20detik",
+   "statement": "Diskon hingga 50% Tiap Hari, Hidup Lebih Seru Pakai Allo PayLater 20detik",
+   "title": "Diskon hingga 50% Tiap Hari, Hidup Lebih Seru Pakai Allo PayLater - 20detik",
+   "topic": "Bank Artha Graha Internasional"
+  },
   {
    "brand": "Allo Bank",
    "channel": "Media Online",
@@ -145,35 +174,6 @@
    "source": "20detik",
    "statement": "Belanja di Alfamart-Indomaret Jadi Lebih Murah Pakai Allo Bank Paylater! 20detik",
    "title": "Belanja di Alfamart-Indomaret Jadi Lebih Murah Pakai Allo Bank Paylater! - 20detik",
-   "topic": "Bank Artha Graha Internasional"
-  },
-  {
-   "brand": "Allo Bank",
-   "channel": "Media Online",
-   "comparisonWeight": 1,
-   "date": "2026-12-23",
-   "emotion": "Trust",
-   "engagement": 0,
-   "hashtags": [
-    "#AlloBank"
-   ],
-   "id": "m9def5c0694bf",
-   "keywords": [
-    "allo bank",
-    "belanja",
-    "akhir",
-    "bulan"
-   ],
-   "language": "Indonesia",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdEQwdFhLWGNUaU1WUWdIazFVc1VQSjNoSWJtdjRnSngxbVluT2NnWUluRXhRZjhRR09HNi1NWDEyUXlXSUhnd09MLWNEQTUwdkh2NDZPbjJWVzRzaUdxMTBwU2w5VWdPb3Y5R0s3VnJQYzBjcXVsdWk5Z2NfU3pLOFd1Q2VCdEUzLUF2ZXh3ZHlSbzZ6SXgzeTd4ZXVGYXl0ZGI5dw?oc=5",
-   "organization": "Allo Bank",
-   "person": "",
-   "region": "Nasional",
-   "sentiment": "Neutral",
-   "sentimentWeight": 1,
-   "source": "20detik",
-   "statement": "Belanja Akhir Bulan Makin Happy Pakai Allo Bank PayLater 20detik",
-   "title": "Belanja Akhir Bulan Makin Happy Pakai Allo Bank PayLater - 20detik",
    "topic": "Bank Artha Graha Internasional"
   },
   {
@@ -1520,23 +1520,23 @@
    "hashtags": [
     "#AlloBank"
    ],
-   "id": "md7f088a1a9cc",
+   "id": "m181deb9a8114",
    "keywords": [
     "allo bank",
-    "belanja",
-    "alfamart",
-    "indomaret"
+    "tetap",
+    "stylish",
+    "pakai"
    ],
    "language": "Indonesia",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPREdJOWdLWUdVb2Z6U1BRZlZWSEgxZlZ2TjAxVVlvNDNlM1RTX1dwb0JDdWNqYXNwZEtkMHB4WE4ydXpZbjBiMi1GTnh2S0paRXVzcGNJWUZZUk44U3Bta1RJN3hLTmNsYlRIZ3JibkM1RTl5THdIeDN0a3pBOXBMMWpMemJKVVVZZkVkWUQ5OVcxa0lNWUJvcFB6OFRFbzdtMjBoMGhBZzZCYXptaTlXNmtTc2pyWEE3QUx2TW53?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMkR6VmJjc2piZ1MxNFZybGo3R04xOVVaZDA4SUxCYWJGN1hwT1pkYlQ4Rlp4YzZaLTB6OVgzeUxpcmFXZ2dCUTg4QkhPcDY4SnlCQUZXVmE4X1pZOEFQX0JWWURwOHdkVmFVR3hSdVZTZWp4MHJLZEVZVW1YdllOTW84eFgtUHFITGNBNHZIb1RFRTZMT21xWHNGNjdBdXQ0encyU3dvY19sb0Noei1fX2Uzdk5GMXFKWUNiUGlxWnVDaDF5Q0dDUUpfRdIB0AFBVV95cUxNTmRsTkptUzBidjVvLWtqenN0MXdsM2JmUk9MYnlmWkxHMEQ1NU5GMVNGVnJKQzVJNFdLa0x4LV91R2JFemRXX1JiVGpqTU1WNGN1dUM0RnNUY1dVYnB0c2RJVmtJUDJSX196Nm9sUHF4N2tWWFFyODdHY3A2WVpLZXJ4ZXRkZ19DakUxeFJpSlVhNENkcWN3ZmNvYk9iS0NLR1V0RUZtYVhlczVsNGp2X0UyVmJNbE5QbWxWWGE3VktycEpTZUoxMkY5WGtjekN3?oc=5",
    "organization": "Allo Bank",
    "person": "",
    "region": "Nasional",
    "sentiment": "Neutral",
    "sentimentWeight": 1,
-   "source": "20detik",
-   "statement": "Yuk Belanja di Alfamart-Indomaret Pakai Allo Bank Paylater, Jadi Lebih Murah! 20detik",
-   "title": "Yuk Belanja di Alfamart-Indomaret Pakai Allo Bank Paylater, Jadi Lebih Murah! - 20detik",
+   "source": "CNN Indonesia",
+   "statement": "Tetap Stylish Pakai Trans Fashion Indonesia, Hemat via Allo PayLater CNN Indonesia",
+   "title": "Tetap Stylish Pakai Trans Fashion Indonesia, Hemat via Allo PayLater - CNN Indonesia",
    "topic": "Bank Artha Graha Internasional"
   },
   {
@@ -1897,6 +1897,35 @@
    "hashtags": [
     "#AlloBank"
    ],
+   "id": "m3690b7d8a73a",
+   "keywords": [
+    "allo bank",
+    "video",
+    "diskon",
+    "bensin"
+   ],
+   "language": "Indonesia",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPV3MzWEV1Vy1tZWRMOXBBM2tUMklQVElzd2haWFZhLW0tdE9WWU1WSVJYd3l3V09Zc0hHeVktMWRzb0F0SVJ6cGhtbDJzUXE0X1NjWkZlTlJIMVZTVUo2RlF6TVhNSnRKazNOR0l1dE02YWE2WHo4bjM5eDRBTmJlRHZTaFhJVTEzSURHQ19sUXdtVFZ6M0s0YUFXQzhXckhOcEttRzZn?oc=5",
+   "organization": "Allo Bank",
+   "person": "",
+   "region": "Nasional",
+   "sentiment": "Neutral",
+   "sentimentWeight": 1,
+   "source": "20detik",
+   "statement": "Video: Diskon Isi Bensin & Token Listrik Pakai Allo PayLater! 20detik",
+   "title": "Video: Diskon Isi Bensin & Token Listrik Pakai Allo PayLater! - 20detik",
+   "topic": "Bank Artha Graha Internasional"
+  },
+  {
+   "brand": "Allo Bank",
+   "channel": "Media Online",
+   "comparisonWeight": 1,
+   "date": "2026-12-17",
+   "emotion": "Trust",
+   "engagement": 0,
+   "hashtags": [
+    "#AlloBank"
+   ],
    "id": "m3a757054f82c",
    "keywords": [
     "allo bank",
@@ -1946,6 +1975,35 @@
    "topic": "Bank Artha Graha Internasional"
   },
   {
+   "brand": "Allo Bank",
+   "channel": "Media Online",
+   "comparisonWeight": 1,
+   "date": "2026-12-16",
+   "emotion": "Trust",
+   "engagement": 0,
+   "hashtags": [
+    "#AlloBank"
+   ],
+   "id": "m3dfc47744db3",
+   "keywords": [
+    "allo bank",
+    "video",
+    "belanja",
+    "jajan"
+   ],
+   "language": "Indonesia",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxON3dmdHpXYnlEYkhERmRqOU9mX281SUZVbkxLaFhFWDhsaDdjV29EbElWbUJYZlJSVVlDenJ2Z3hWRE5aYVBYb1Y5WkxiNU1qVE5VU1E2VEFpSk03dUNaSXVVRVZsLU5HYnlFZnRYVHlVNkJRMlFDU0ZTN0FzQlJjX3NoNVNzVncyemxWVDZYYUhaQ3ZEV0JlQzhRYXl0NmZyYUh6SEpIaXB2elZPaE5Sc0pzSVYwZw?oc=5",
+   "organization": "Allo Bank",
+   "person": "",
+   "region": "Nasional",
+   "sentiment": "Neutral",
+   "sentimentWeight": 1,
+   "source": "20detik",
+   "statement": "Video: Belanja dan Jajan Makin Hemat Pakai Diskon s.d. 50% Allo Paylater 20detik",
+   "title": "Video: Belanja dan Jajan Makin Hemat Pakai Diskon s.d. 50% Allo Paylater - 20detik",
+   "topic": "Bank Artha Graha Internasional"
+  },
+  {
    "brand": "Sea Bank",
    "channel": "Media Online",
    "comparisonWeight": 1,
@@ -1972,35 +2030,6 @@
    "source": "MetroTVNews.com",
    "statement": "Direktur Keuangan Seabank Lindawati Octaviani Raih Apresiasi di Swara Gayatri Nusantara 2026 MetroTVNews.com",
    "title": "Direktur Keuangan Seabank Lindawati Octaviani Raih Apresiasi di Swara Gayatri Nusantara 2026 - MetroTVNews.com",
-   "topic": "Bank Artha Graha Internasional"
-  },
-  {
-   "brand": "Allo Bank",
-   "channel": "Media Online",
-   "comparisonWeight": 1,
-   "date": "2026-12-16",
-   "emotion": "Trust",
-   "engagement": 0,
-   "hashtags": [
-    "#AlloBank"
-   ],
-   "id": "mf121e7ebd615",
-   "keywords": [
-    "allo bank",
-    "capai",
-    "triliun",
-    "bidik"
-   ],
-   "language": "Indonesia",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcTlSNVZHaWZVdlBIaWZGUGlwcXozWFVZY0l3ZkJoaHFXR29WUkpTd1psNm53YzloUzdhdkdfRkFrN0pMSExzcmlQcW9TejdqZGdCLWRzZXRHMlVHQ1ZMMGRXWDhUNWtLQlBzdGhOWVFRUW9ZS2JQNFRUY0NoNHNsQ2JzTXJlcktWSVlFNkpURlRCOVFadHpQZlVWVkpLcnhfLVhRbHhzQXIxRXpmR3lSbkNn0gGrAUFVX3lxTFA3clAyemFZN0laN3dHVFpMMkxXeG9QRTAtQ0NNbmN5QkxoODFRVDRPLVlVTmRiSlFqa2JydVp1V0w5bWNiUUN0dlhxbWx5UWgxS3gxd3Z3azhBbWlXc1E0bVYwLThKd2JxN3N6S0dNRXFYUDJKUVpqeVBjZDFYVVhsSGtxWWp6ZzA1eFBXTENqQUlMcmQ2b2NVQlV6ZUNsQi1OV0F1SFpUeGl4NA?oc=5",
-   "organization": "Allo Bank",
-   "person": "",
-   "region": "Nasional",
-   "sentiment": "Positive",
-   "sentimentWeight": 1,
-   "source": "kontan.co.id",
-   "statement": "CASA Capai Rp1,6 Triliun, Allo Bank Bidik Tabungan Ritel Tumbuh 20% di Awal 2027 kontan.co.id",
-   "title": "CASA Capai Rp1,6 Triliun, Allo Bank Bidik Tabungan Ritel Tumbuh 20% di Awal 2027 - kontan.co.id",
    "topic": "Bank Artha Graha Internasional"
   },
   {
@@ -2091,35 +2120,6 @@
    "topic": "Bank Artha Graha Internasional"
   },
   {
-   "brand": "Allo Bank",
-   "channel": "Media Online",
-   "comparisonWeight": 1,
-   "date": "2026-12-15",
-   "emotion": "Trust",
-   "engagement": 0,
-   "hashtags": [
-    "#AlloBank"
-   ],
-   "id": "mc6d838738c30",
-   "keywords": [
-    "allo bank",
-    "video",
-    "belanja",
-    "jajan"
-   ],
-   "language": "Indonesia",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZDZfelV6VFRER0phT3E1enJtamNsNV9HQkItUjQ4S0drOHdabThLcklOXzJCVGxHdEZRYUdVYW1RTmxHU083eEZ4V1lfVGdmVDViNnVCWnhzcktzVUFJczl2VWZ2bWhTVDBsbGhta3I4Y0U3aVhlVnA2WkhVZi1iMWhXaklsMmRHbWVUZF9hRGhmaW9PdzdONGpqVmpFSWxYc3FWdDI5QQ?oc=5",
-   "organization": "Allo Bank",
-   "person": "",
-   "region": "Nasional",
-   "sentiment": "Neutral",
-   "sentimentWeight": 1,
-   "source": "20detik",
-   "statement": "Video Belanja & Jajan Hemat s.d. 50% dengan Allo Bank PayLater 20detik",
-   "title": "Video Belanja & Jajan Hemat s.d. 50% dengan Allo Bank PayLater - 20detik",
-   "topic": "Bank Artha Graha Internasional"
-  },
-  {
    "brand": "Sea Bank",
    "channel": "Media Online",
    "comparisonWeight": 1,
@@ -2207,6 +2207,35 @@
    "topic": "Bank Artha Graha Internasional"
   },
   {
+   "brand": "Allo Bank",
+   "channel": "Media Online",
+   "comparisonWeight": 1,
+   "date": "2026-12-14",
+   "emotion": "Trust",
+   "engagement": 0,
+   "hashtags": [
+    "#AlloBank"
+   ],
+   "id": "m00c6556b45a8",
+   "keywords": [
+    "allo bank",
+    "video",
+    "diskon",
+    "bensin"
+   ],
+   "language": "Indonesia",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTmIzSTYtdmxhY0g3VENVaU0xNWZCa3pkRk1JQV9CaW5FY2NnaXhTUmJHU09sNDFhSXUtTDFJMlAzZk9EUmQwWmdVRTNEa3BsSG85LVpxdksxVmJVdk5jcG4tMWp4SjU4LU1EcXhkVHVYOXBrRWlta05rTmZNekp6VUtyTnhpRkwxM28yTzJNZXBqVjFXQy1vTmVzakhCb0d3SDB0YXNhQ21iUQ?oc=5",
+   "organization": "Allo Bank",
+   "person": "",
+   "region": "Nasional",
+   "sentiment": "Neutral",
+   "sentimentWeight": 1,
+   "source": "20detik",
+   "statement": "Video: Diskon 5% Isi Bensin & Token Listrik dengan Allo PayLater! 20detik",
+   "title": "Video: Diskon 5% Isi Bensin & Token Listrik dengan Allo PayLater! - 20detik",
+   "topic": "Bank Artha Graha Internasional"
+  },
+  {
    "brand": "Artha Graha",
    "channel": "Media Online",
    "comparisonWeight": 1,
@@ -2262,35 +2291,6 @@
    "source": "WALHI",
    "statement": "Brutal Eviction by PT Marketindo Selaras of the Artha Graha Group (Owned by Tomi Winata): Farmers’ Homes Burned, Residents Intimidated, Allegedly without HGU and Backed by Security Officers WALHI",
    "title": "Brutal Eviction by PT Marketindo Selaras of the Artha Graha Group (Owned by Tomi Winata): Farmers’ Homes Burned, Residents Intimidated, Allegedly without HGU and Backed by Security Officers - WALHI",
-   "topic": "Bank Artha Graha Internasional"
-  },
-  {
-   "brand": "Allo Bank",
-   "channel": "Media Online",
-   "comparisonWeight": 1,
-   "date": "2026-12-13",
-   "emotion": "Trust",
-   "engagement": 0,
-   "hashtags": [
-    "#AlloBank"
-   ],
-   "id": "m11b0560c5be7",
-   "keywords": [
-    "allo bank",
-    "pengguna",
-    "tembus",
-    "motor"
-   ],
-   "language": "Indonesia",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBxVDN5OFR3Vlk0eVhlbGNIT0NQODFmWnFrRWNmdjZhWS13QzdsQ3JmaG5FWWFtME9GYkVzNDJoYUQzeHF6VTRieUw4di1wTEZGR0c4dUVYSURkN3AwbHl3NUdSdTJiUQ?oc=5",
-   "organization": "Allo Bank",
-   "person": "",
-   "region": "Nasional",
-   "sentiment": "Positive",
-   "sentimentWeight": 1,
-   "source": "TradingView",
-   "statement": "Pengguna Allo Bank BNPL Tembus 2,3 Juta, Jadi Motor Pertumbuhan Kredit Ritel TradingView",
-   "title": "Pengguna Allo Bank BNPL Tembus 2,3 Juta, Jadi Motor Pertumbuhan Kredit Ritel - TradingView",
    "topic": "Bank Artha Graha Internasional"
   },
   {
@@ -2436,6 +2436,35 @@
    "source": "CNN Indonesia",
    "statement": "Diskon hingga 50% Tiap Hari, Hidup Lebih Seru Pakai Allo Bank PayLater CNN Indonesia",
    "title": "Diskon hingga 50% Tiap Hari, Hidup Lebih Seru Pakai Allo Bank PayLater - CNN Indonesia",
+   "topic": "Bank Artha Graha Internasional"
+  },
+  {
+   "brand": "Allo Bank",
+   "channel": "Media Online",
+   "comparisonWeight": 1,
+   "date": "2026-12-12",
+   "emotion": "Trust",
+   "engagement": 0,
+   "hashtags": [
+    "#AlloBank"
+   ],
+   "id": "ma89d14240f4d",
+   "keywords": [
+    "allo bank",
+    "belanja",
+    "alfamart",
+    "indomaret"
+   ],
+   "language": "Indonesia",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMzhTRzk1VU5ZbTBQS3pMYUVDS3VoZmk2OWs1RzBqQkRlUUdRUEVNOERKOWRWNlVKQ0JkZlBnaGliYy1GLXRTS09DWXRXNkZsODhSLXZ5TVUwTllnV2haTGRKSzA1T2otbzkxcGJHOWZjSmMtMmN4RFhUd3NTVWRlU2c2VlpMdjMya3kwQjdZbzUyMFBxdFpmb2hnN0ZFcWlfWnZUT0l6eHVmb1haOTk3ZVJR?oc=5",
+   "organization": "Allo Bank",
+   "person": "",
+   "region": "Nasional",
+   "sentiment": "Neutral",
+   "sentimentWeight": 1,
+   "source": "20detik",
+   "statement": "Belanja di Alfamart-Indomaret Lebih Murah Pakai Allo Bank Paylater! 20detik",
+   "title": "Belanja di Alfamart-Indomaret Lebih Murah Pakai Allo Bank Paylater! - 20detik",
    "topic": "Bank Artha Graha Internasional"
   },
   {
@@ -2651,7 +2680,7 @@
    "hashtags": [
     "#IBKBank"
    ],
-   "id": "m928a11520391",
+   "id": "m7056e4c07a61",
    "keywords": [
     "ibk bank",
     "soroti",
@@ -2659,7 +2688,7 @@
     "transaksi"
    ],
    "language": "Indonesia",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5LMWJwUDlxY2NGVHNQRk0tSTh2bldSSUxxR2FfbVNHNkc3LVNFcF9TWVNFMVhhbmxCRnJGeUYxWlBud0RMaVp6UE8weFliUUFNdnpsUk1wSFM4dkVrLWNaWW8yNGNVUQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB3M0hfaFdhTDZBd0NSak9xVmQ1RnJac3gtd2RhazZYSWlZX0Z3d3hHZTJnWW5PSklQMDk2M2hpU1ZKdHNkZFFTY3dRX3VJdVB2UE1Bc2dseU5jcTJuenF3Y1hVYzc4QQ?oc=5",
    "organization": "IBK Bank",
    "person": "",
    "region": "Nasional",
@@ -3599,6 +3628,35 @@
    "topic": "Bank Artha Graha Internasional"
   },
   {
+   "brand": "Allo Bank",
+   "channel": "Media Online",
+   "comparisonWeight": 1,
+   "date": "2026-12-02",
+   "emotion": "Trust",
+   "engagement": 0,
+   "hashtags": [
+    "#AlloBank"
+   ],
+   "id": "m46de39d43763",
+   "keywords": [
+    "allo bank",
+    "siapkan",
+    "buyback",
+    "saham"
+   ],
+   "language": "Indonesia",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObHlrSnM5eXBHNmE5RzBrQXRoZFplVXBISlFYRGVONEx2Q29oa3ZfZHRNVTEzZGNGb3d5Z2xjZXV5aDNYMVU2Y3JQRnhfYUFaVFNWRmlFWlY4cnpJZmhQOVo1YXNSZlBmS2daWDNla1BsN2JfdlF4RDFOYi0zcWhKYjB5ZTJWc3RjTWVqeTdhakVKdDRTUWxwVEoxVll0czVUN0dRWXRrdHdqcHBTdEhhY21Pdw?oc=5",
+   "organization": "Allo Bank",
+   "person": "",
+   "region": "Nasional",
+   "sentiment": "Neutral",
+   "sentimentWeight": 1,
+   "source": "Bisnis.com",
+   "statement": "Allo Bank (BBHI) Siapkan Buyback Saham hingga 2 Desember 2026 Bisnis.com",
+   "title": "Allo Bank (BBHI) Siapkan Buyback Saham hingga 2 Desember 2026 - Bisnis.com",
+   "topic": "Bank Artha Graha Internasional"
+  },
+  {
    "brand": "Sea Bank",
    "channel": "Media Online",
    "comparisonWeight": 1,
@@ -3973,35 +4031,6 @@
    "source": "Kaltimedia",
    "statement": "Kode Referral SeaBank Terbaru, Pakai 43V68B untuk Pengguna Baru - Kaltimedia",
    "title": "Kode Referral SeaBank Terbaru, Pakai 43V68B untuk Pengguna Baru - - Kaltimedia",
-   "topic": "Bank Artha Graha Internasional"
-  },
-  {
-   "brand": "Artha Graha",
-   "channel": "Media Online",
-   "comparisonWeight": 1,
-   "date": "2026-11-24",
-   "emotion": "Trust",
-   "engagement": 0,
-   "hashtags": [
-    "#BankArthaGraha"
-   ],
-   "id": "m92367602a998",
-   "keywords": [
-    "bank artha graha internasional",
-    "bank artha graha",
-    "artha graha",
-    "hotel"
-   ],
-   "language": "Indonesia",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNV3FvZlRMQnJVWnJvQ3VnM01Obm81TkVuY1FMbWZ1Z1dwY1BoVmFKa2V1SXhiYm9Pdkg4eEZ6dU1EYTQ0YTVILXJxZFZTMW15cC1QNjdSRjBldkNIQUI1TW1EdUFuR3FweTZXcXBCWHRpZVZPMTVuRUFna1lTSVIyNTJUVW9LTzBWdHhITVVZRWRlVHh0emNjLWZicEt6czZTSTZRMTJObk1iczNTVDZwQjBnV2R4bGtDaHQ5N0hmblluVVczR2UzYzJzekV1c03SAdQBQVVfeXFMUGZWWXVwbU9DSVVMVnhsY29pbHJGaWVJWHZ3QktpekdJRkdNN0VJOXBiTGVrTzBETnJiMTQzd05PTzNNeWxVYlhGeTJIdUFubDY4MVF1Z0R1bFRpU3JkYmFTV1l6bTNIbEUwVEFyT0E3N2pHN2U4ZnpiV1UxbEo1dEpOUlRrNmpRRzhldGJyM3MzQ2xVMmdXU0pSSUhXRHdmel9KZFM5OUg1emlFT0l6dEgxVzNsckxVMXRvcFVCLVhXcHZ0QXNKYTJiT0VpZTZDckJZcEo?oc=5",
-   "organization": "Bank Artha Graha Internasional",
-   "person": "",
-   "region": "Nasional",
-   "sentiment": "Neutral",
-   "sentimentWeight": 1,
-   "source": "CNN Indonesia",
-   "statement": "Hotel Borobudur Jakarta Siap Sambut Perayaan Natal dan Tahun Baru 2027 CNN Indonesia",
-   "title": "Hotel Borobudur Jakarta Siap Sambut Perayaan Natal dan Tahun Baru 2027 - CNN Indonesia",
    "topic": "Bank Artha Graha Internasional"
   }
  ]
