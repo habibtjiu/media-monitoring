@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-25T20:07:47.784160+00:00",
- "generated_at_wib": "26 Dec 2026, 03:07 WIB",
+ "generated_at": "2026-12-25T23:54:47.163326+00:00",
+ "generated_at_wib": "26 Dec 2026, 06:54 WIB",
  "items": [
   {
    "brand": "Bank Saqu",
@@ -505,7 +505,7 @@
    "hashtags": [
     "#AlloBank"
    ],
-   "id": "m3f7e3185edd9",
+   "id": "mf2abc2c60cf3",
    "keywords": [
     "allo bank",
     "bidik",
@@ -513,7 +513,7 @@
     "disiapkan"
    ],
    "language": "Indonesia",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9HRkU4S0wtR3VUcG1yQTJXVkd1eEl4cHRRZDhUSEFsZGdkVldsWlo4ZVIydzNEYXMtd0lUV2ZNSm85d3JhdFZERk42ZURHREZjT2hnT2lCX05PcjV4S1lDR0NZMXJ6QQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9GT3dBbENQZ0hBTHpncXhBeWlGV1Fhd3RfZ2xXRzViTlBvcG90TTZ0Y2dlQW9KRmFCdDg5djlHWlVnby0zQ3N1amZEVHh1ZUZ5NENIbUc4RTdIdkdTWkpwQm5mZlVUUQ?oc=5",
    "organization": "Allo Bank",
    "person": "",
    "region": "Nasional",
@@ -638,6 +638,35 @@
    "source": "JournalArta",
    "statement": "Tomy Winata menyoroti Saham Tomy Winata Meroket Saat IHSG Melemah, ECII ARA 35 Persen - JournalArta.",
    "title": "Saham Tomy Winata Meroket Saat IHSG Melemah, ECII ARA 35 Persen - JournalArta",
+   "topic": "Bank Artha Graha Internasional"
+  },
+  {
+   "brand": "Artha Graha",
+   "channel": "Media Online",
+   "comparisonWeight": 1,
+   "date": "2026-12-22",
+   "emotion": "Trust",
+   "engagement": 0,
+   "hashtags": [
+    "#BankArthaGraha"
+   ],
+   "id": "m675dff4697b4",
+   "keywords": [
+    "bank artha graha internasional",
+    "bank artha graha",
+    "artha graha",
+    "saham"
+   ],
+   "language": "Indonesia",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1zNTZkOWdWQmt6Ml84Tk51YTdaZVRQNFVlSTNsdGRFUXRDejBzLTVfX3hIWHdJQ0t5Nmh6ZmdZd2o1M1FEalZYY1FORm00empmQTVkNjRoZU9hdHozdFMzWk5OTDltZw?oc=5",
+   "organization": "Bank Artha Graha Internasional",
+   "person": "",
+   "region": "Nasional",
+   "sentiment": "Neutral",
+   "sentimentWeight": 1,
+   "source": "bsinews.id",
+   "statement": "Saham ECII dan INPC Menguat Saat IHSG Melemah bsinews.id",
+   "title": "Saham ECII dan INPC Menguat Saat IHSG Melemah - bsinews.id",
    "topic": "Bank Artha Graha Internasional"
   },
   {
@@ -1627,35 +1656,6 @@
    "topic": "Bank Artha Graha Internasional"
   },
   {
-   "brand": "Bank Saqu",
-   "channel": "Media Online",
-   "comparisonWeight": 1,
-   "date": "2026-12-20",
-   "emotion": "Sadness",
-   "engagement": 0,
-   "hashtags": [
-    "#BankSaqu"
-   ],
-   "id": "m0780d5fe5743",
-   "keywords": [
-    "bank saqu",
-    "sempat",
-    "gangguan",
-    "aplikasi"
-   ],
-   "language": "Indonesia",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNX2N4aU83Z2NoX3Fjd3lOd0Ruc09XdXhMc1NQZHlMZGluZldrYkhSSTUzdkxTU3lfSnJrUVlRYjFtanVnVGM3Z242UWpabVh2dF9iUTRiU0xySEFCdmt1b1pzLW9LRnhuSzBWNG4zMW00TUQ2VUpEVGxWbXBacVFvSlN6cHlDNU92UTV4YnhLdUZGVk5ENUpTZlg0X2U1R2dYeGc?oc=5",
-   "organization": "Bank Saqu",
-   "person": "",
-   "region": "Nasional",
-   "sentiment": "Negative",
-   "sentimentWeight": 1,
-   "source": "Bewara",
-   "statement": "Bank Saqu Sempat Gangguan, Aplikasi Bisa Diakses tetapi Transaksi Masih Dibatasi Bewara",
-   "title": "Bank Saqu Sempat Gangguan, Aplikasi Bisa Diakses tetapi Transaksi Masih Dibatasi - Bewara",
-   "topic": "Bank Artha Graha Internasional"
-  },
-  {
    "brand": "Allo Bank",
    "channel": "Media Online",
    "comparisonWeight": 1,
@@ -1682,6 +1682,35 @@
    "source": "kontan.co.id",
    "statement": "Bank Digital Menjaga Likuiditas Tanpa Perang Bunga kontan.co.id",
    "title": "Bank Digital Menjaga Likuiditas Tanpa Perang Bunga - kontan.co.id",
+   "topic": "Bank Artha Graha Internasional"
+  },
+  {
+   "brand": "Allo Bank",
+   "channel": "Media Online",
+   "comparisonWeight": 1,
+   "date": "2026-12-20",
+   "emotion": "Trust",
+   "engagement": 0,
+   "hashtags": [
+    "#AlloBank"
+   ],
+   "id": "m4ba9c9d992cf",
+   "keywords": [
+    "allo bank",
+    "promo",
+    "menarik",
+    "sepeda"
+   ],
+   "language": "Indonesia",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMlBrbE1mb0EycURfUW14ZTJqUjYwUE5QODFrVThIUE1OekJTOGt6TGlUM1NxSjhPVEJWV3ZsTVNncXdLM3F3dXNPWTN6WXMzVE96SjR2Yzc2UXpxY09VaHU0anJFaVRQVmlhcWZZOHp2VG9Cdm5tNXE2ZW5BTUt2TlBHb1F0UGFwT2JHck1yOW56REZlTnR2ZFNKTWI1M3ctWjlN0gGoAUFVX3lxTFBfbFlMa1lWeHlrNXdOQWlnVFlONlRrZjVPZTFlU0J5Yy1zUmVyMWpEY3hPNzBpZTJjRFJlV29xd1ZidWVGUThiWVJRRGlyb1RlWFVPQlk2MERHdEd0WDBEVVBHdGMwSFhWM1RadzlnTkpRbkxXel8xOTl5S2l4Tk5pX29HY2huWGJTQXptWXl6M0VrdW92Ym1qZGkzbUFKdGJaM0xFZnlrTw?oc=5",
+   "organization": "Allo Bank",
+   "person": "",
+   "region": "Nasional",
+   "sentiment": "Neutral",
+   "sentimentWeight": 1,
+   "source": "detikInet",
+   "statement": "Ada Promo Menarik Sepeda Listrik di Transmart Full Day Sale detikInet",
+   "title": "Ada Promo Menarik Sepeda Listrik di Transmart Full Day Sale - detikInet",
    "topic": "Bank Artha Graha Internasional"
   },
   {
@@ -2129,35 +2158,6 @@
    "hashtags": [
     "#AlloBank"
    ],
-   "id": "m3690b7d8a73a",
-   "keywords": [
-    "allo bank",
-    "video",
-    "diskon",
-    "bensin"
-   ],
-   "language": "Indonesia",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPV3MzWEV1Vy1tZWRMOXBBM2tUMklQVElzd2haWFZhLW0tdE9WWU1WSVJYd3l3V09Zc0hHeVktMWRzb0F0SVJ6cGhtbDJzUXE0X1NjWkZlTlJIMVZTVUo2RlF6TVhNSnRKazNOR0l1dE02YWE2WHo4bjM5eDRBTmJlRHZTaFhJVTEzSURHQ19sUXdtVFZ6M0s0YUFXQzhXckhOcEttRzZn?oc=5",
-   "organization": "Allo Bank",
-   "person": "",
-   "region": "Nasional",
-   "sentiment": "Neutral",
-   "sentimentWeight": 1,
-   "source": "20detik",
-   "statement": "Video: Diskon Isi Bensin & Token Listrik Pakai Allo PayLater! 20detik",
-   "title": "Video: Diskon Isi Bensin & Token Listrik Pakai Allo PayLater! - 20detik",
-   "topic": "Bank Artha Graha Internasional"
-  },
-  {
-   "brand": "Allo Bank",
-   "channel": "Media Online",
-   "comparisonWeight": 1,
-   "date": "2026-12-17",
-   "emotion": "Trust",
-   "engagement": 0,
-   "hashtags": [
-    "#AlloBank"
-   ],
    "id": "m3a757054f82c",
    "keywords": [
     "allo bank",
@@ -2468,6 +2468,35 @@
    "topic": "Bank Artha Graha Internasional"
   },
   {
+   "brand": "Allo Bank",
+   "channel": "Media Online",
+   "comparisonWeight": 1,
+   "date": "2026-12-14",
+   "emotion": "Trust",
+   "engagement": 0,
+   "hashtags": [
+    "#AlloBank"
+   ],
+   "id": "m00c6556b45a8",
+   "keywords": [
+    "allo bank",
+    "video",
+    "diskon",
+    "bensin"
+   ],
+   "language": "Indonesia",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTmIzSTYtdmxhY0g3VENVaU0xNWZCa3pkRk1JQV9CaW5FY2NnaXhTUmJHU09sNDFhSXUtTDFJMlAzZk9EUmQwWmdVRTNEa3BsSG85LVpxdksxVmJVdk5jcG4tMWp4SjU4LU1EcXhkVHVYOXBrRWlta05rTmZNekp6VUtyTnhpRkwxM28yTzJNZXBqVjFXQy1vTmVzakhCb0d3SDB0YXNhQ21iUQ?oc=5",
+   "organization": "Allo Bank",
+   "person": "",
+   "region": "Nasional",
+   "sentiment": "Neutral",
+   "sentimentWeight": 1,
+   "source": "20detik",
+   "statement": "Video: Diskon 5% Isi Bensin & Token Listrik dengan Allo PayLater! 20detik",
+   "title": "Video: Diskon 5% Isi Bensin & Token Listrik dengan Allo PayLater! - 20detik",
+   "topic": "Bank Artha Graha Internasional"
+  },
+  {
    "brand": "Artha Graha",
    "channel": "Media Online",
    "comparisonWeight": 1,
@@ -2610,35 +2639,6 @@
    "source": "Suarabogor.id",
    "statement": "SeaBank Dorong UMKM Bogor Jualan Online, Pedagang Pasar Tak Perlu Tinggalkan Lapak Suarabogor.id",
    "title": "SeaBank Dorong UMKM Bogor Jualan Online, Pedagang Pasar Tak Perlu Tinggalkan Lapak - Suarabogor.id",
-   "topic": "Bank Artha Graha Internasional"
-  },
-  {
-   "brand": "Allo Bank",
-   "channel": "Media Online",
-   "comparisonWeight": 1,
-   "date": "2026-12-12",
-   "emotion": "Trust",
-   "engagement": 0,
-   "hashtags": [
-    "#AlloBank"
-   ],
-   "id": "mf8455aab5290",
-   "keywords": [
-    "allo bank",
-    "makan",
-    "sampai",
-    "bensin"
-   ],
-   "language": "Indonesia",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUGFUTkdWTWdYR0tnMS1KbUFBeUlRbXB3YUtkTXFCY0xlUWxMUzIwUEEtRWk3aGl1ZnRUcnpDTlFmbnA1LTZZenFPc1FZNU9xT0lCWXRYOUd3UGNLRjMySE1HblV5Nk9sV1pnSUlLM3kyU1BwSHpBc3oyTWxVdU4xS3R5UTV4TFRKNk81TU4yYUFTbTlLRERsNlAzNnh1Y1BtZUdDcVNR?oc=5",
-   "organization": "Allo Bank",
-   "person": "",
-   "region": "Nasional",
-   "sentiment": "Neutral",
-   "sentimentWeight": 1,
-   "source": "20detik",
-   "statement": "Makan Sampai Isi Bensin, Diskon 5% Pakai Allo Bank Paylater 20detik",
-   "title": "Makan Sampai Isi Bensin, Diskon 5% Pakai Allo Bank Paylater - 20detik",
    "topic": "Bank Artha Graha Internasional"
   },
   {
@@ -3289,7 +3289,7 @@
    "hashtags": [
     "#BankArthaGraha"
    ],
-   "id": "m0fa30e38bd26",
+   "id": "m2d1253534100",
    "keywords": [
     "bank artha graha internasional",
     "bank artha graha",
@@ -3297,7 +3297,7 @@
     "salurkan"
    ],
    "language": "Indonesia",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBpSGZBR2QwcVk2ZERlY0dGd3lkdGs3WEFsVVVWZmdENVBlanhXWWVmTUd6cDZnWndJNmlsWXpqeF9XZjc1bnZkV0JPMUlQZnVoVjJDTFlLbHg3OWxP?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5IaGh4elhEQUE3anF6RmN0UDRidlBrVXpXVkdMVzctRjF2eGsxT1ZiQTBPRHZlMmZPbGlxTjJnZThOSDR1TURVTXhrMDYwTWd6WEM5WUdYQURlNkZ5VEg3dzJ0YlBLbW9Sb1RhMm9RMi1yV2NiRFlMcEh3?oc=5",
    "organization": "Bank Artha Graha Internasional",
    "person": "",
    "region": "Nasional",
@@ -3318,7 +3318,7 @@
    "hashtags": [
     "#BankArthaGraha"
    ],
-   "id": "m2d1253534100",
+   "id": "m0fa30e38bd26",
    "keywords": [
     "bank artha graha internasional",
     "bank artha graha",
@@ -3326,7 +3326,7 @@
     "salurkan"
    ],
    "language": "Indonesia",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5IaGh4elhEQUE3anF6RmN0UDRidlBrVXpXVkdMVzctRjF2eGsxT1ZiQTBPRHZlMmZPbGlxTjJnZThOSDR1TURVTXhrMDYwTWd6WEM5WUdYQURlNkZ5VEg3dzJ0YlBLbW9Sb1RhMm9RMi1yV2NiRFlMcEh3?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBpSGZBR2QwcVk2ZERlY0dGd3lkdGs3WEFsVVVWZmdENVBlanhXWWVmTUd6cDZnWndJNmlsWXpqeF9XZjc1bnZkV0JPMUlQZnVoVjJDTFlLbHg3OWxP?oc=5",
    "organization": "Bank Artha Graha Internasional",
    "person": "",
    "region": "Nasional",
@@ -3599,6 +3599,35 @@
    "topic": "Bank Artha Graha Internasional"
   },
   {
+   "brand": "IBK Bank",
+   "channel": "Media Online",
+   "comparisonWeight": 1,
+   "date": "2026-12-03",
+   "emotion": "Trust",
+   "engagement": 0,
+   "hashtags": [
+    "#IBKBank"
+   ],
+   "id": "m55ae7615c4d8",
+   "keywords": [
+    "ibk bank",
+    "kejar",
+    "float",
+    "persen"
+   ],
+   "language": "Indonesia",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9qT3MxZlFjVXlsMVF2TGNtckdPcGhJSjFydjR1YmpWdHN2anpYazlCblNuVF84MUp0YjlBZ0lFQ1Y1R2ZnWFJuZG1QQS1PTmRPYXl6LTRmQTBfRmtscDJ6dFhYc3Jzdw?oc=5",
+   "organization": "Bank Indonesia",
+   "person": "",
+   "region": "Nasional",
+   "sentiment": "Neutral",
+   "sentimentWeight": 1,
+   "source": "Demokratis.co.id",
+   "statement": "IBK Bank Indonesia Kejar Free Float 15 Persen hingga 2029 Demokratis.co.id",
+   "title": "IBK Bank Indonesia Kejar Free Float 15 Persen hingga 2029 - Demokratis.co.id",
+   "topic": "Bank Artha Graha Internasional"
+  },
+  {
    "brand": "Allo Bank",
    "channel": "Media Online",
    "comparisonWeight": 1,
@@ -3770,6 +3799,35 @@
    "source": "CNBC Indonesia",
    "statement": "Bank-Bank Mini Mulai Susun Strategi demi Naik Kelas ke KBMI 2 CNBC Indonesia",
    "title": "Bank-Bank Mini Mulai Susun Strategi demi Naik Kelas ke KBMI 2 - CNBC Indonesia",
+   "topic": "Bank Artha Graha Internasional"
+  },
+  {
+   "brand": "IBK Bank",
+   "channel": "Media Online",
+   "comparisonWeight": 1,
+   "date": "2026-12-02",
+   "emotion": "Trust",
+   "engagement": 0,
+   "hashtags": [
+    "#IBKBank"
+   ],
+   "id": "m53f83a649b85",
+   "keywords": [
+    "ibk bank",
+    "mengubah",
+    "susunan",
+    "direksi"
+   ],
+   "language": "Indonesia",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOLXR5My1saEQ4T19TTHJ5MkRORWY3T3k5Q3BrN2dkTFJqMUdGb3djbzNjbmFDNmxkLTluNmpKUFVNYVFxdUljQWhzQlU3MFRhaVo0cTZaRWE1RUpVQ2R6d2VZSXdnZTNmQzZhZmJJWHlndHd0YUg0NVVKWlFBVVRzdnpuc9IBiAFBVV95cUxNMGVuZ0FsMFE4ZXdnbGJNSWdwSlRqb3VsM2djd1VwNFJhT2luS3F2WjZKamh2NGZaY3FxZnpOcXZ6bFFaYVdBbXZJakNkQ1hFdlJ0VVQxeWRDcWRiR2Q5RDVQZ0cwWjlVNU55eUdwZE05NDlnZ2NNZzBYUnJEZ0JzcU5QcjZ0Mm4w?oc=5",
+   "organization": "IBK Bank",
+   "person": "",
+   "region": "Nasional",
+   "sentiment": "Neutral",
+   "sentimentWeight": 1,
+   "source": "Beritaind",
+   "statement": "Bank IBK Indonesia Mengubah Susunan Direksi Beritaind",
+   "title": "Bank IBK Indonesia Mengubah Susunan Direksi - Beritaind",
    "topic": "Bank Artha Graha Internasional"
   },
   {
