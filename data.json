@@ -1,7 +1,36 @@
 {
- "generated_at": "2026-12-25T00:47:56.617544+00:00",
- "generated_at_wib": "25 Dec 2026, 07:47 WIB",
+ "generated_at": "2026-12-25T07:09:22.081565+00:00",
+ "generated_at_wib": "25 Dec 2026, 14:09 WIB",
  "items": [
+  {
+   "brand": "Bank Saqu",
+   "channel": "Media Online",
+   "comparisonWeight": 1,
+   "date": "2026-12-25",
+   "emotion": "Trust",
+   "engagement": 0,
+   "hashtags": [
+    "#BankSaqu"
+   ],
+   "id": "mee4396de16d6",
+   "keywords": [
+    "bank saqu",
+    "pangkas",
+    "limit",
+    "transfer"
+   ],
+   "language": "Indonesia",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdXcwU180cjFrb0tFaFpVbG43dGV6WW9HM2FTQkxuT2ZFQ3dMcnlNX3RDdm1xeE9RUVRpQ24tUnZvb0RRODRMa2t2elo2Nkc5V1d6NnNFcDlDeXNUTGRReWV2MGtfRVc2SmVRY2lEMExRR3QyLUdFY1hVVUhnUFhqaTVCd2M0N1UxNF90MHRDdTE?oc=5",
+   "organization": "Bank Saqu",
+   "person": "",
+   "region": "Nasional",
+   "sentiment": "Neutral",
+   "sentimentWeight": 1,
+   "source": "prudensi",
+   "statement": "OCBC, BCA, dan Bank Saqu Pangkas Limit Transfer Selama Libur Nataru prudensi",
+   "title": "OCBC, BCA, dan Bank Saqu Pangkas Limit Transfer Selama Libur Nataru - prudensi",
+   "topic": "Bank Artha Graha Internasional"
+  },
   {
    "brand": "Allo Bank",
    "channel": "Media Online",
@@ -99,7 +128,7 @@
    "hashtags": [
     "#BankSaqu"
    ],
-   "id": "m5d699e0093aa",
+   "id": "mc5b9522a5870",
    "keywords": [
     "bank saqu",
     "waspada",
@@ -107,7 +136,7 @@
     "siber"
    ],
    "language": "Indonesia",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1VNGJBMGh3Z1BqUDdCSmxEMS0zcHlSSjFzcEhUMDkzV1FTb2FJQjRWTkhUa0g5ODFJdlZlWFFkZWluei1HRHlzVjVwVUJaM0RKcEdnOVMzbmFyQm1PcUh3T2dTTVpaQQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1XRFVUd05ISTFBbnRyWVE4UnpjdTlJS2NPNmVmNjAtTnF6RDM0WVJDRUwtUGFwNHdQX2R6ckFrcEZaSk5ncFc2WDU0QkpEeEV4alZwMmN6dkVzYVFBUlh2RVBWckdEZw?oc=5",
    "organization": "Bank Saqu",
    "person": "",
    "region": "Nasional",
