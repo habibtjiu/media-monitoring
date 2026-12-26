@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-26T16:38:38.319568+00:00",
- "generated_at_wib": "26 Dec 2026, 23:38 WIB",
+ "generated_at": "2026-12-26T20:25:59.104029+00:00",
+ "generated_at_wib": "27 Dec 2026, 03:25 WIB",
  "items": [
   {
    "brand": "Allo Bank",
@@ -2294,35 +2294,6 @@
    "topic": "Bank Artha Graha Internasional"
   },
   {
-   "brand": "Allo Bank",
-   "channel": "Media Online",
-   "comparisonWeight": 1,
-   "date": "2026-12-16",
-   "emotion": "Trust",
-   "engagement": 0,
-   "hashtags": [
-    "#AlloBank"
-   ],
-   "id": "m49e93df9a00b",
-   "keywords": [
-    "allo bank",
-    "antisipasi",
-    "outflow",
-    "nataru"
-   ],
-   "language": "Indonesia",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8taGJQOXpWdFp3UmpndktWWGVnRGVRajllRDhZLXgwNE1JNm91cFJza09qbmpMMFFlbnRCNDh1V2F2dExQUWRLZWRuX3VHN0lnX1R0TDVIcEl2NExrd3JSWWZ3ZlNJdkk?oc=5",
-   "organization": "Allo Bank",
-   "person": "",
-   "region": "Nasional",
-   "sentiment": "Neutral",
-   "sentimentWeight": 1,
-   "source": "TradingView",
-   "statement": "Antisipasi Outflow Nataru, Allo Bank Andalkan Ekosistem dan Bunga Deposito hingga 9% TradingView",
-   "title": "Antisipasi Outflow Nataru, Allo Bank Andalkan Ekosistem dan Bunga Deposito hingga 9% - TradingView",
-   "topic": "Bank Artha Graha Internasional"
-  },
-  {
    "brand": "Sea Bank",
    "channel": "Media Online",
    "comparisonWeight": 1,
@@ -4147,35 +4118,6 @@
    "source": "kontan.co.id",
    "statement": "Allo Bank (BBHI) Telah Buyback Saham Rp 293 Miliar, Segini Dana yang Tersisa kontan.co.id",
    "title": "Allo Bank (BBHI) Telah Buyback Saham Rp 293 Miliar, Segini Dana yang Tersisa - kontan.co.id",
-   "topic": "Bank Artha Graha Internasional"
-  },
-  {
-   "brand": "Sea Bank",
-   "channel": "Media Online",
-   "comparisonWeight": 1,
-   "date": "2026-11-26",
-   "emotion": "Trust",
-   "engagement": 0,
-   "hashtags": [
-    "#SeaBank"
-   ],
-   "id": "m8b6a2ff2e9cc",
-   "keywords": [
-    "sea bank",
-    "seabank",
-    "officially",
-    "appoints"
-   ],
-   "language": "Indonesia",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbXRlbGJNYVlfRlZCUjl0N2FEXzQ5b1hvY19zUnhqWEFOQVZFRGdwM285eV9JSHVWWHJvVlBHWmVKblZXejRSYks4ODUxcUVkcDExeXhvYkc4N1pQQVNXRVg3Z0ZZUTJ6T2d5QTBLREFneDdsQzY0U0wxSlpjbjY3UGV4TW0yd3VxUlVCSFhfbWJEeTBkeXhJVHpmNEU?oc=5",
-   "organization": "Sea Bank",
-   "person": "Standing Deputy",
-   "region": "Nasional",
-   "sentiment": "Neutral",
-   "sentimentWeight": 1,
-   "source": "wahanariau.com",
-   "statement": "Standing Deputy menyoroti SeABank officially appoints CEO and Standing Deputy CEO - wahanariau.com.",
-   "title": "SeABank officially appoints CEO and Standing Deputy CEO - wahanariau.com",
    "topic": "Bank Artha Graha Internasional"
   }
  ]
