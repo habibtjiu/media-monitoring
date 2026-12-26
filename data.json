@@ -1,7 +1,65 @@
 {
- "generated_at": "2026-12-25T23:54:47.163326+00:00",
- "generated_at_wib": "26 Dec 2026, 06:54 WIB",
+ "generated_at": "2026-12-26T03:31:36.120989+00:00",
+ "generated_at_wib": "26 Dec 2026, 10:31 WIB",
  "items": [
+  {
+   "brand": "Allo Bank",
+   "channel": "Media Online",
+   "comparisonWeight": 1,
+   "date": "2026-12-26",
+   "emotion": "Trust",
+   "engagement": 0,
+   "hashtags": [
+    "#AlloBank"
+   ],
+   "id": "md05bbc4adc48",
+   "keywords": [
+    "allo bank",
+    "belanja",
+    "alfamart",
+    "indomaret"
+   ],
+   "language": "Indonesia",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMkdOSktmdzVISG9QekF2bVI2Y1RQeWxUaWpjNllSbDFyV05LMlVUUVdGdVF2aUNuUjBWajhSVkFTX0dQQmc0b3hWZ0kxd1k0SWVtNHRPMVFpRWdJVXNreWh3cmRmZTB0NHNNSVFrb3dvTlphZTNlbFpXc0lmdFBxbUZ6RHBtM19Md3lrdnV0RTJRZ0RsZEdSdXFyOTlNR1JOT2U2TERiNWRGVllqR1JmV3B0eThFNDg?oc=5",
+   "organization": "Allo Bank",
+   "person": "",
+   "region": "Nasional",
+   "sentiment": "Neutral",
+   "sentimentWeight": 1,
+   "source": "20detik",
+   "statement": "Yuk Belanja di Alfamart-Indomaret Lebih Murah Pakai Allo Bank Paylater! 20detik",
+   "title": "Yuk Belanja di Alfamart-Indomaret Lebih Murah Pakai Allo Bank Paylater! - 20detik",
+   "topic": "Bank Artha Graha Internasional"
+  },
+  {
+   "brand": "Allo Bank",
+   "channel": "Media Online",
+   "comparisonWeight": 1,
+   "date": "2026-12-26",
+   "emotion": "Trust",
+   "engagement": 0,
+   "hashtags": [
+    "#AlloBank"
+   ],
+   "id": "mf4014c65a31f",
+   "keywords": [
+    "allo bank",
+    "momen",
+    "libur",
+    "panjang"
+   ],
+   "language": "Indonesia",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdnVvSE83alJJY2NNdFBBejVMV2FMUEJfazFNVVRNVEhjbl9fMHR3ZGVKN0oybGhwQ2ViQkUwX1YtYktaWVBlYVR0eHZWTVk3bVh6SFA0OWJKM3R1Y2lFdmNub3o2WjgzZnR0M1JhbWtJV1o4eXE2V05rWVFhVDlTU0t5cTB5S21QNElHbkwxTmRaMVg3VGVqQ0ZaSE10TjBSRnhsTnFMZFdHVUdZNXFpWmFrZ3RDZmFjQm5BaTNn?oc=5",
+   "organization": "Allo Bank",
+   "person": "",
+   "region": "Nasional",
+   "sentiment": "Neutral",
+   "sentimentWeight": 1,
+   "source": "20detik",
+   "statement": "Pas Momen Libur Panjang Nih, Jajan Jadi Lebih Murah Pakai Allo Bank Paylater 20detik",
+   "title": "Pas Momen Libur Panjang Nih, Jajan Jadi Lebih Murah Pakai Allo Bank Paylater - 20detik",
+   "topic": "Bank Artha Graha Internasional"
+  },
   {
    "brand": "Bank Saqu",
    "channel": "Media Online",
@@ -360,35 +418,6 @@
    "hashtags": [
     "#AlloBank"
    ],
-   "id": "mdef247945293",
-   "keywords": [
-    "allo bank",
-    "makin",
-    "banyak",
-    "mengapa"
-   ],
-   "language": "Indonesia",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPY3F1V1BYLVdGckxlNkZiempDT0dnUEpXdWhOSHdhSVNGMHk1ZGw2ZHp0bEdDRDNuOU9VVGY0NjR0Vm1TRXhpX25oQXJCNk96ZnRkSmtHUURrNzc3UnBTQXRzVGdlbkp4SC1BM0NieWF2anFTOU90SXFQemV1NmpQMFFXMEJKbS0xMUFtWkpwZFQ0a3JXaWF3b0NFVWNGVXljN0HSAZsBQVVfeXFMUDZfelUwUGVnVGNDdl9ZQ05EMC1zQ3V6X1RHbzJ2RXU2V3JDeTBkQmUtVy1UclJ1OF9kSjdJcVI1clVUWExwRVA5VEZHanRYUUVxbkFuX3FxRVlDQTlNcVFKbGg1OVNFWi1LTm8ycjBXYU1kcUt2Wm04c0RYVmo0WFNTUFdTTUFuaGgwYTZ0WUhlN1ZEQXhDcWx6T28?oc=5",
-   "organization": "Allo Bank",
-   "person": "",
-   "region": "Nasional",
-   "sentiment": "Neutral",
-   "sentimentWeight": 1,
-   "source": "kontan.co.id",
-   "statement": "Nasabah Bank Digital Makin Banyak, Mengapa Rasio CASA Masih Rendah? kontan.co.id",
-   "title": "Nasabah Bank Digital Makin Banyak, Mengapa Rasio CASA Masih Rendah? - kontan.co.id",
-   "topic": "Bank Artha Graha Internasional"
-  },
-  {
-   "brand": "Allo Bank",
-   "channel": "Media Online",
-   "comparisonWeight": 1,
-   "date": "2026-12-23",
-   "emotion": "Trust",
-   "engagement": 0,
-   "hashtags": [
-    "#AlloBank"
-   ],
    "id": "m488d06d2dbb8",
    "keywords": [
     "allo bank",
@@ -667,35 +696,6 @@
    "source": "bsinews.id",
    "statement": "Saham ECII dan INPC Menguat Saat IHSG Melemah bsinews.id",
    "title": "Saham ECII dan INPC Menguat Saat IHSG Melemah - bsinews.id",
-   "topic": "Bank Artha Graha Internasional"
-  },
-  {
-   "brand": "Artha Graha",
-   "channel": "Media Online",
-   "comparisonWeight": 1,
-   "date": "2026-12-22",
-   "emotion": "Trust",
-   "engagement": 0,
-   "hashtags": [
-    "#BankArthaGraha"
-   ],
-   "id": "me29d2f4b2cc6",
-   "keywords": [
-    "bank artha graha internasional",
-    "bank artha graha",
-    "artha graha",
-    "saham"
-   ],
-   "language": "Indonesia",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPc0Vka1h0dkVmRkw5UWFqZjFLbnRUQ0FOTlRTcFVCNTNoXzRTSmk4NFFaR0ZXcF9pNkl0SzZ1RmdzdFMwaWZTRUtUMmhNTzQ0SEdzQWs2WGQyNzBVMXl1dE1KcnlfVDBpTnQyLVVBSHZSalB4WFM2TElnZnFxenRadnBEREhHUk0?oc=5",
-   "organization": "Bank Artha Graha Internasional",
-   "person": "",
-   "region": "Nasional",
-   "sentiment": "Neutral",
-   "sentimentWeight": 1,
-   "source": "viv.co.id",
-   "statement": "Saham ECII dan INPC Melonjak Saat IHSG Melemah viv.co.id",
-   "title": "Saham ECII dan INPC Melonjak Saat IHSG Melemah - viv.co.id",
    "topic": "Bank Artha Graha Internasional"
   },
   {
@@ -1665,35 +1665,6 @@
    "hashtags": [
     "#AlloBank"
    ],
-   "id": "m57e786331f23",
-   "keywords": [
-    "allo bank",
-    "menjaga",
-    "likuiditas",
-    "tanpa"
-   ],
-   "language": "Indonesia",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYzlTRWt1N2VOQ1A4Q0hvQ0dEYjZuT2UwUHBzaEdZSDQ1S3RYeGdER2xELVY5TExacVNUcVYteGlYOW5KT25ITWc1aGRBSHFWVVp4WjZCTTZjdUtxdll6R3UtTXNwbG8zZ2gyaVJVTkI1bFJIWjJ2Mm5RZWxET0hraGlzTXhxcWNiTjJQWlZn0gGHAUFVX3lxTFBzUHZFc1Q3dGZkdHRzN2g0V1JvY2swREIwaGV6Q1pnZXV5NWMzSHd6cThpcUNaS3puSDV6VGFpTHNmM3RUTktQa1JaaVdmNXlZSXJGRWJER3I1ci1NUEdCdGZGQnZaazAxZDJhQzFfc1NOMm9ndk5MaUhBT2YteWVOeVA5NmRTbw?oc=5",
-   "organization": "Allo Bank",
-   "person": "",
-   "region": "Nasional",
-   "sentiment": "Neutral",
-   "sentimentWeight": 1,
-   "source": "kontan.co.id",
-   "statement": "Bank Digital Menjaga Likuiditas Tanpa Perang Bunga kontan.co.id",
-   "title": "Bank Digital Menjaga Likuiditas Tanpa Perang Bunga - kontan.co.id",
-   "topic": "Bank Artha Graha Internasional"
-  },
-  {
-   "brand": "Allo Bank",
-   "channel": "Media Online",
-   "comparisonWeight": 1,
-   "date": "2026-12-20",
-   "emotion": "Trust",
-   "engagement": 0,
-   "hashtags": [
-    "#AlloBank"
-   ],
    "id": "m4ba9c9d992cf",
    "keywords": [
     "allo bank",
@@ -2216,35 +2187,6 @@
    "hashtags": [
     "#AlloBank"
    ],
-   "id": "m61cc4654e3f6",
-   "keywords": [
-    "allo bank",
-    "belanja",
-    "alfamart",
-    "indomaret"
-   ],
-   "language": "Indonesia",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdVNyZzA2WlpScXZLQ3MzNEtQcFRudk5VRlZjck9tb2duY3dGbFRKRHVHb1QyMzl4UzNyUDlEaDlJTXJxa0gyMzE1RTFwN3ZOVWhnbHFZX1FHbjlUdlRkZWg2T3Zyd3BHNHFqVHQtNHhGWUZzU3BsLWZnUGNrZUhLZG10M3J6aWlSbWc0T2szUmZndHRiUERrZkpmdC1VRjBfWnBqTEV4aUNtY1VnZ0daSFcyVzM2Tk0?oc=5",
-   "organization": "Allo Bank",
-   "person": "",
-   "region": "Nasional",
-   "sentiment": "Neutral",
-   "sentimentWeight": 1,
-   "source": "20detik",
-   "statement": "Yuk Belanja di Alfamart-Indomaret Lebih Murah Pakai Allo Bank Paylater! 20detik",
-   "title": "Yuk Belanja di Alfamart-Indomaret Lebih Murah Pakai Allo Bank Paylater! - 20detik",
-   "topic": "Bank Artha Graha Internasional"
-  },
-  {
-   "brand": "Allo Bank",
-   "channel": "Media Online",
-   "comparisonWeight": 1,
-   "date": "2026-12-16",
-   "emotion": "Trust",
-   "engagement": 0,
-   "hashtags": [
-    "#AlloBank"
-   ],
    "id": "m3dfc47744db3",
    "keywords": [
     "allo bank",
@@ -2349,35 +2291,6 @@
    "source": "kontan.co.id",
    "statement": "Antisipasi Outflow Nataru, Allo Bank Andalkan Ekosistem dan Bunga Deposito hingga 9% kontan.co.id",
    "title": "Antisipasi Outflow Nataru, Allo Bank Andalkan Ekosistem dan Bunga Deposito hingga 9% - kontan.co.id",
-   "topic": "Bank Artha Graha Internasional"
-  },
-  {
-   "brand": "Allo Bank",
-   "channel": "Media Online",
-   "comparisonWeight": 1,
-   "date": "2026-12-16",
-   "emotion": "Trust",
-   "engagement": 0,
-   "hashtags": [
-    "#AlloBank"
-   ],
-   "id": "m49e93df9a00b",
-   "keywords": [
-    "allo bank",
-    "antisipasi",
-    "outflow",
-    "nataru"
-   ],
-   "language": "Indonesia",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8taGJQOXpWdFp3UmpndktWWGVnRGVRajllRDhZLXgwNE1JNm91cFJza09qbmpMMFFlbnRCNDh1V2F2dExQUWRLZWRuX3VHN0lnX1R0TDVIcEl2NExrd3JSWWZ3ZlNJdkk?oc=5",
-   "organization": "Allo Bank",
-   "person": "",
-   "region": "Nasional",
-   "sentiment": "Neutral",
-   "sentimentWeight": 1,
-   "source": "TradingView",
-   "statement": "Antisipasi Outflow Nataru, Allo Bank Andalkan Ekosistem dan Bunga Deposito hingga 9% TradingView",
-   "title": "Antisipasi Outflow Nataru, Allo Bank Andalkan Ekosistem dan Bunga Deposito hingga 9% - TradingView",
    "topic": "Bank Artha Graha Internasional"
   },
   {
@@ -3599,35 +3512,6 @@
    "topic": "Bank Artha Graha Internasional"
   },
   {
-   "brand": "IBK Bank",
-   "channel": "Media Online",
-   "comparisonWeight": 1,
-   "date": "2026-12-03",
-   "emotion": "Trust",
-   "engagement": 0,
-   "hashtags": [
-    "#IBKBank"
-   ],
-   "id": "m55ae7615c4d8",
-   "keywords": [
-    "ibk bank",
-    "kejar",
-    "float",
-    "persen"
-   ],
-   "language": "Indonesia",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9qT3MxZlFjVXlsMVF2TGNtckdPcGhJSjFydjR1YmpWdHN2anpYazlCblNuVF84MUp0YjlBZ0lFQ1Y1R2ZnWFJuZG1QQS1PTmRPYXl6LTRmQTBfRmtscDJ6dFhYc3Jzdw?oc=5",
-   "organization": "Bank Indonesia",
-   "person": "",
-   "region": "Nasional",
-   "sentiment": "Neutral",
-   "sentimentWeight": 1,
-   "source": "Demokratis.co.id",
-   "statement": "IBK Bank Indonesia Kejar Free Float 15 Persen hingga 2029 Demokratis.co.id",
-   "title": "IBK Bank Indonesia Kejar Free Float 15 Persen hingga 2029 - Demokratis.co.id",
-   "topic": "Bank Artha Graha Internasional"
-  },
-  {
    "brand": "Allo Bank",
    "channel": "Media Online",
    "comparisonWeight": 1,
@@ -4067,35 +3951,6 @@
    "channel": "Media Online",
    "comparisonWeight": 1,
    "date": "2026-11-30",
-   "emotion": "Anticipation",
-   "engagement": 0,
-   "hashtags": [
-    "#BankArthaGraha"
-   ],
-   "id": "m3aaee5583699",
-   "keywords": [
-    "bank artha graha internasional",
-    "bank artha graha",
-    "artha graha",
-    "polri"
-   ],
-   "language": "Indonesia",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5CY0o5R2FzenZwazRQMlRoRGJuZ3FWNkUyNkJiMEtuREhJWll0a3RNZTdSLXhyeVdSWHBhOElmUVRVcC1zRzhEN2UtY2VsNXRFQjJPYk1EdHJJaDRtbUtOQWpuVWRBZw?oc=5",
-   "organization": "Bank Artha Graha Internasional",
-   "person": "",
-   "region": "Nasional",
-   "sentiment": "Positive",
-   "sentimentWeight": 1,
-   "source": "cwibc.co.id",
-   "statement": "Polri Luncurkan Blue Policing untuk Lindungi Pesisir Rempang cwibc.co.id",
-   "title": "Polri Luncurkan Blue Policing untuk Lindungi Pesisir Rempang - cwibc.co.id",
-   "topic": "(CSSR) Artha Graha Peduli - BAGI"
-  },
-  {
-   "brand": "Artha Graha",
-   "channel": "Media Online",
-   "comparisonWeight": 1,
-   "date": "2026-11-30",
    "emotion": "Trust",
    "engagement": 0,
    "hashtags": [
@@ -4119,35 +3974,6 @@
    "statement": "Bawa Semangat Kuta Kita, Berawa Sunset Market Hadir di Canggu CNN Indonesia",
    "title": "Bawa Semangat Kuta Kita, Berawa Sunset Market Hadir di Canggu - CNN Indonesia",
    "topic": "Bank Artha Graha Internasional"
-  },
-  {
-   "brand": "Artha Graha",
-   "channel": "Media Online",
-   "comparisonWeight": 1,
-   "date": "2026-11-29",
-   "emotion": "Anticipation",
-   "engagement": 0,
-   "hashtags": [
-    "#BankArthaGraha"
-   ],
-   "id": "md2f9ac2ca560",
-   "keywords": [
-    "bank artha graha internasional",
-    "bank artha graha",
-    "artha graha",
-    "polri"
-   ],
-   "language": "Indonesia",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOd3NZWVJiTS1PTE1CQkdmSk91Z0xyWXBtc25NamlFT2gtSjlMemo1dEZTMlhZM1JLaHRpY0hJcmVScWlkdVF0cS1uOHZjR0dRcE1aNklXeDRzSFZsR2dzLUQ2Y2VMSU83YmU3aFVHd3lyMGxobk50Z0JsaEpDXzJrUTlqVFhlZ3lTN1d0dUhSVkVUQkRkZmdKaHB2Nl9YLWRDS0swS0pTN3YxaXprYXVR?oc=5",
-   "organization": "Bank Artha Graha Internasional",
-   "person": "",
-   "region": "Nasional",
-   "sentiment": "Positive",
-   "sentimentWeight": 1,
-   "source": "RM.ID",
-   "statement": "Polri Luncurkan Blue Policing di Rempang, Siapkan 2.000 Lapangan Kerja RM.ID",
-   "title": "Polri Luncurkan Blue Policing di Rempang, Siapkan 2.000 Lapangan Kerja - RM.ID",
-   "topic": "(CSSR) Artha Graha Peduli - BAGI"
   },
   {
    "brand": "Allo Bank",
@@ -4234,7 +4060,7 @@
    "source": "detikNews",
    "statement": "Artha Graha-Makmur Elok Graha Dukung Lingkungan & Ekonomi Pesisir Batam detikNews",
    "title": "Artha Graha-Makmur Elok Graha Dukung Lingkungan & Ekonomi Pesisir Batam - detikNews",
-   "topic": "(CSSR) Artha Graha Peduli - BAGI"
+   "topic": "Bank Artha Graha Internasional"
   },
   {
    "brand": "Allo Bank",
