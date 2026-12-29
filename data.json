@@ -1,7 +1,94 @@
 {
- "generated_at": "2026-12-28T17:58:21.733328+00:00",
- "generated_at_wib": "29 Dec 2026, 00:58 WIB",
+ "generated_at": "2026-12-29T01:26:59.239543+00:00",
+ "generated_at_wib": "29 Dec 2026, 08:26 WIB",
  "items": [
+  {
+   "brand": "Allo Bank",
+   "channel": "Media Online",
+   "comparisonWeight": 1,
+   "date": "2026-12-29",
+   "emotion": "Trust",
+   "engagement": 0,
+   "hashtags": [
+    "#AlloBank"
+   ],
+   "id": "mc25a65688002",
+   "keywords": [
+    "allo bank",
+    "liburan",
+    "pakai",
+    "paylater"
+   ],
+   "language": "Indonesia",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTHpfLTVCdEF3ZmkzampyZmhwVFJxMllteVVTR19fdnZzTnhndmhCbGVOa1lxZWlJdDgwMTRsdzIxeUtERlllV25vS01WRkNIWk1Lc1oyaXhMYmJBOWdTbmpqeWNRdGZrb2dwalNYWnZRQlVxRDNBUks4M3VWbnNhVktFVjgydWZrZTFuRm0wNEFkUldaUHc2eDJVU3h6VWpKRUJXNnhIRXNkcVBucjRDVkFUVUtwdw?oc=5",
+   "organization": "Allo Bank",
+   "person": "",
+   "region": "Nasional",
+   "sentiment": "Neutral",
+   "sentimentWeight": 1,
+   "source": "20detik",
+   "statement": "Liburan Pakai Pakai Allo Bank Paylater Udah Pasti Dapat Banyak Diskon! 20detik",
+   "title": "Liburan Pakai Pakai Allo Bank Paylater Udah Pasti Dapat Banyak Diskon! - 20detik",
+   "topic": "Bank Artha Graha Internasional"
+  },
+  {
+   "brand": "Allo Bank",
+   "channel": "Media Online",
+   "comparisonWeight": 1,
+   "date": "2026-12-29",
+   "emotion": "Trust",
+   "engagement": 0,
+   "hashtags": [
+    "#AlloBank"
+   ],
+   "id": "ma63748fe5f34",
+   "keywords": [
+    "allo bank",
+    "biaya",
+    "makin",
+    "mahal"
+   ],
+   "language": "Indonesia",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSFkxYTg4NzNzaFZOUXF4WWVVM0I2TFFLNFh2RDNncTgydGl4dzc2SUF6MmJqZ3NGSFpHdkRGWUJMNDRyRFdmMXFvQ05RSUxCVW5MMW51NHFaSWVETkd3ZndZaWRPRXVSTDh6RTNDRE5fMVBKbWRiaE5TRktoM3I5SjkwWXNvTS1vNE4tQmVEMUU0a3BGeWcycG5qODdBUHlJeElsaVVCTEzSAaIBQVVfeXFMUG81dkFEQWZ3MWlYZThOU09rdmJCaFltUF9BR2Fib0lDU1F4RFNCaXNleDBnaThvM1ZxdXhKUWxWYkZ5dkZ0ZVpubE1YdDR3eF9jVWtMdEx5WThveXdCSUZ2cENuSW9sa3kybnFiVEVRWFVOemUxbmpnNGstYnJxaDA1cFZHdXBIZEwxRFdyY2JmN3pGdjROa0pDYWFld201LVpB?oc=5",
+   "organization": "Allo Bank",
+   "person": "",
+   "region": "Nasional",
+   "sentiment": "Neutral",
+   "sentimentWeight": 1,
+   "source": "kontan.co.id",
+   "statement": "Biaya Dana Makin Mahal, Bank Digital Siapkan Strategi Jaga Margin Bunga kontan.co.id",
+   "title": "Biaya Dana Makin Mahal, Bank Digital Siapkan Strategi Jaga Margin Bunga - kontan.co.id",
+   "topic": "Bank Artha Graha Internasional"
+  },
+  {
+   "brand": "Allo Bank",
+   "channel": "Media Online",
+   "comparisonWeight": 1,
+   "date": "2026-12-29",
+   "emotion": "Trust",
+   "engagement": 0,
+   "hashtags": [
+    "#AlloBank"
+   ],
+   "id": "mc382eb85b85f",
+   "keywords": [
+    "allo bank",
+    "belanja",
+    "pakai",
+    "paylater"
+   ],
+   "language": "Indonesia",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTTUtZHJSLWZsTVhlMGtoNXBicHZ2MmdLS1lpZ3NZYkV5MVV0UHM5NXRVQWpqdnVnclRucGtCWUNQUm5KMTlJSjVLdEoxYlhnSF9LOUVoN2NBM3NyV3dpX1ZYMGpWTmZ6elNZMDV5TkU1UUd5NDAxSVgtbVYwWWw2Mk5tcXc1WU1fR2xrSG0yM1Qwbi1vYVBNSXRzUFRFUEJvMXc?oc=5",
+   "organization": "Allo Bank",
+   "person": "",
+   "region": "Nasional",
+   "sentiment": "Neutral",
+   "sentimentWeight": 1,
+   "source": "20detik",
+   "statement": "Belanja Pakai Allo Bank Paylater Diskon 50% Tanpa Batas! 20detik",
+   "title": "Belanja Pakai Allo Bank Paylater Diskon 50% Tanpa Batas! - 20detik",
+   "topic": "Bank Artha Graha Internasional"
+  },
   {
    "brand": "Allo Bank",
    "channel": "Media Online",
@@ -32,35 +119,6 @@
    "topic": "Bank Artha Graha Internasional"
   },
   {
-   "brand": "Allo Bank",
-   "channel": "Media Online",
-   "comparisonWeight": 1,
-   "date": "2026-12-28",
-   "emotion": "Trust",
-   "engagement": 0,
-   "hashtags": [
-    "#AlloBank"
-   ],
-   "id": "ma39883ebf497",
-   "keywords": [
-    "allo bank",
-    "hemat",
-    "belanja",
-    "walau"
-   ],
-   "language": "Indonesia",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZ0t3VXdBbzNXbWRUT1JMUUcxbTRWcVExdl9DQkRfQ1kxRURvQWplLS13UVctdWNkajRtX2VhN3NhS3hTeDRNWEthNEwxVWRQWGU5OHp5NE9qVi1MOEo1M3JhLWlHNXRqYzFWMGRwTW1DTGRSbV9RMXdRT3NHQjdEcHB0NnRDaFlEVElkMDhFQ1F1Y1IyQk56Y0dNRGZzRGRBaVd0T1E5QlBlM2E4TFZJ?oc=5",
-   "organization": "Allo Bank",
-   "person": "",
-   "region": "Nasional",
-   "sentiment": "Neutral",
-   "sentimentWeight": 1,
-   "source": "20detik",
-   "statement": "Mau Hemat Pas Belanja Walau Udah Gajian? Bisa Pakai Allo PayLater! 20detik",
-   "title": "Mau Hemat Pas Belanja Walau Udah Gajian? Bisa Pakai Allo PayLater! - 20detik",
-   "topic": "Bank Artha Graha Internasional"
-  },
-  {
    "brand": "Artha Graha",
    "channel": "Media Online",
    "comparisonWeight": 1,
@@ -87,6 +145,35 @@
    "source": "StockWatch.id",
    "statement": "BEI Soroti Pergerakan Saham INPC, Ini Jawaban Bank Artha Graha StockWatch.id",
    "title": "BEI Soroti Pergerakan Saham INPC, Ini Jawaban Bank Artha Graha - StockWatch.id",
+   "topic": "Bank Artha Graha Internasional"
+  },
+  {
+   "brand": "Allo Bank",
+   "channel": "Media Online",
+   "comparisonWeight": 1,
+   "date": "2026-12-27",
+   "emotion": "Trust",
+   "engagement": 0,
+   "hashtags": [
+    "#AlloBank"
+   ],
+   "id": "mcb50a760ccd0",
+   "keywords": [
+    "allo bank",
+    "diskon",
+    "hingga",
+    "pakai"
+   ],
+   "language": "Indonesia",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNX0JWbTVjeThjLWV3dGVzVWwtdFFyOWJHYUplT0ZGWTMyRW1OR0tRVzZudUVHYlRzRGxLblZFMmdZdmVlejAtVGtXank1S3ZvZkRfNFN6bVJ4RUVEbkxpN0dMUFR4NG1yeTVialhaQVdPRXJKSGJiakpJSjVSMERKMFBKaFZ0ZkcyRnlOZGxxWWFBWkdHV0QybEpzbmdZWHFrZTNBTEpIYw?oc=5",
+   "organization": "Allo Bank",
+   "person": "",
+   "region": "Nasional",
+   "sentiment": "Neutral",
+   "sentimentWeight": 1,
+   "source": "20detik",
+   "statement": "Mau Beli Apa Aja Diskon hingga 50% Pakai Allo Bank Paylater! 20detik",
+   "title": "Mau Beli Apa Aja Diskon hingga 50% Pakai Allo Bank Paylater! - 20detik",
    "topic": "Bank Artha Graha Internasional"
   },
   {
@@ -1543,35 +1630,6 @@
    "brand": "Allo Bank",
    "channel": "Media Online",
    "comparisonWeight": 1,
-   "date": "2026-12-20",
-   "emotion": "Trust",
-   "engagement": 0,
-   "hashtags": [
-    "#AlloBank"
-   ],
-   "id": "m4ba9c9d992cf",
-   "keywords": [
-    "allo bank",
-    "promo",
-    "menarik",
-    "sepeda"
-   ],
-   "language": "Indonesia",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMlBrbE1mb0EycURfUW14ZTJqUjYwUE5QODFrVThIUE1OekJTOGt6TGlUM1NxSjhPVEJWV3ZsTVNncXdLM3F3dXNPWTN6WXMzVE96SjR2Yzc2UXpxY09VaHU0anJFaVRQVmlhcWZZOHp2VG9Cdm5tNXE2ZW5BTUt2TlBHb1F0UGFwT2JHck1yOW56REZlTnR2ZFNKTWI1M3ctWjlN0gGoAUFVX3lxTFBfbFlMa1lWeHlrNXdOQWlnVFlONlRrZjVPZTFlU0J5Yy1zUmVyMWpEY3hPNzBpZTJjRFJlV29xd1ZidWVGUThiWVJRRGlyb1RlWFVPQlk2MERHdEd0WDBEVVBHdGMwSFhWM1RadzlnTkpRbkxXel8xOTl5S2l4Tk5pX29HY2huWGJTQXptWXl6M0VrdW92Ym1qZGkzbUFKdGJaM0xFZnlrTw?oc=5",
-   "organization": "Allo Bank",
-   "person": "",
-   "region": "Nasional",
-   "sentiment": "Neutral",
-   "sentimentWeight": 1,
-   "source": "detikInet",
-   "statement": "Ada Promo Menarik Sepeda Listrik di Transmart Full Day Sale detikInet",
-   "title": "Ada Promo Menarik Sepeda Listrik di Transmart Full Day Sale - detikInet",
-   "topic": "Bank Artha Graha Internasional"
-  },
-  {
-   "brand": "Allo Bank",
-   "channel": "Media Online",
-   "comparisonWeight": 1,
    "date": "2026-12-19",
    "emotion": "Trust",
    "engagement": 0,
@@ -1906,6 +1964,35 @@
    ],
    "language": "Indonesia",
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9SWjNlSk9rTWtDZEo0a2kweUJHM3htY1ktbVZTa3lZbTR3enNnYkJyQ3FXcjJxdkNoSDVEX191WTczMDMxaTkzNHV2Ui03blJXNmk3U2F3S2xMbTJuV1A0MmFPdnhTRUE?oc=5",
+   "organization": "Allo Bank",
+   "person": "",
+   "region": "Nasional",
+   "sentiment": "Positive",
+   "sentimentWeight": 1,
+   "source": "TradingView",
+   "statement": "Allo Bank Bidik Transaksi Digital Tumbuh 20%-30% Selama Nataru TradingView",
+   "title": "Allo Bank Bidik Transaksi Digital Tumbuh 20%-30% Selama Nataru - TradingView",
+   "topic": "Bank Artha Graha Internasional"
+  },
+  {
+   "brand": "Allo Bank",
+   "channel": "Media Online",
+   "comparisonWeight": 1,
+   "date": "2026-12-18",
+   "emotion": "Trust",
+   "engagement": 0,
+   "hashtags": [
+    "#AlloBank"
+   ],
+   "id": "m2c211446eefb",
+   "keywords": [
+    "allo bank",
+    "bidik",
+    "transaksi",
+    "tumbuh"
+   ],
+   "language": "Indonesia",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9Zd1NGRjYyQS1CcGQwNml1QmdHVnpmcEI2NVpvVUtSYWx2cHBvWlZIYzlpYmF0anpKVnRtYjAxYzN6NUpUNUctcm54eGd0Z1l1dFFjUm9zSzQ1bGFPZ2Excmtuc042alJFd196UVRkRU5adEw1WHlIam9nallSQjg?oc=5",
    "organization": "Allo Bank",
    "person": "",
    "region": "Nasional",
