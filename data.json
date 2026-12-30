@@ -1,34 +1,34 @@
 {
- "generated_at": "2026-12-30T10:00:17.410884+00:00",
- "generated_at_wib": "30 Dec 2026, 17:00 WIB",
+ "generated_at": "2026-12-30T17:28:39.590887+00:00",
+ "generated_at_wib": "31 Dec 2026, 00:28 WIB",
  "items": [
   {
-   "brand": "Bank Saqu",
+   "brand": "IBK Bank",
    "channel": "Media Online",
    "comparisonWeight": 1,
    "date": "2026-12-30",
    "emotion": "Trust",
    "engagement": 0,
    "hashtags": [
-    "#BankSaqu"
+    "#IBKBank"
    ],
-   "id": "mee4396de16d6",
+   "id": "mdeb09845b3cb",
    "keywords": [
-    "bank saqu",
-    "pangkas",
-    "limit",
-    "transfer"
+    "ibk bank",
+    "modal",
+    "likuiditas",
+    "namun"
    ],
    "language": "Indonesia",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdXcwU180cjFrb0tFaFpVbG43dGV6WW9HM2FTQkxuT2ZFQ3dMcnlNX3RDdm1xeE9RUVRpQ24tUnZvb0RRODRMa2t2elo2Nkc5V1d6NnNFcDlDeXNUTGRReWV2MGtfRVc2SmVRY2lEMExRR3QyLUdFY1hVVUhnUFhqaTVCd2M0N1UxNF90MHRDdTE?oc=5",
-   "organization": "Bank Saqu",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTVdCSVVPU2dCQUNzOThleGhQakFfOFVVaU9Ob1RWQ3hVOWZWemx0bThVVTh0NnBjRV85YVFoTGNzem1CaWQ2dER6WXViVi1GMWJVLXZkU0tENElJUmpCcE5qeUFUVU95S2dLLV84NktZV3RpOUpmVjRfYk91eUp3M1ZZUEt3V1VDS0xVaUhaN2J5MDV4cVpORDBNQUJRZw?oc=5",
+   "organization": "IBK Bank",
    "person": "",
    "region": "Nasional",
-   "sentiment": "Neutral",
+   "sentiment": "Positive",
    "sentimentWeight": 1,
-   "source": "prudensi",
-   "statement": "OCBC, BCA, dan Bank Saqu Pangkas Limit Transfer Selama Libur Nataru prudensi",
-   "title": "OCBC, BCA, dan Bank Saqu Pangkas Limit Transfer Selama Libur Nataru - prudensi",
+   "source": "Emitennews.com",
+   "statement": "Modal dan Likuiditas Kuat, Namun Profitabilitas AGRS Masih Moderat Emitennews.com",
+   "title": "Modal dan Likuiditas Kuat, Namun Profitabilitas AGRS Masih Moderat - Emitennews.com",
    "topic": "Bank Artha Graha Internasional"
   },
   {
@@ -438,6 +438,35 @@
    "topic": "Bank Artha Graha Internasional"
   },
   {
+   "brand": "Bank Saqu",
+   "channel": "Media Online",
+   "comparisonWeight": 1,
+   "date": "2026-12-25",
+   "emotion": "Trust",
+   "engagement": 0,
+   "hashtags": [
+    "#BankSaqu"
+   ],
+   "id": "mee4396de16d6",
+   "keywords": [
+    "bank saqu",
+    "pangkas",
+    "limit",
+    "transfer"
+   ],
+   "language": "Indonesia",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdXcwU180cjFrb0tFaFpVbG43dGV6WW9HM2FTQkxuT2ZFQ3dMcnlNX3RDdm1xeE9RUVRpQ24tUnZvb0RRODRMa2t2elo2Nkc5V1d6NnNFcDlDeXNUTGRReWV2MGtfRVc2SmVRY2lEMExRR3QyLUdFY1hVVUhnUFhqaTVCd2M0N1UxNF90MHRDdTE?oc=5",
+   "organization": "Bank Saqu",
+   "person": "",
+   "region": "Nasional",
+   "sentiment": "Neutral",
+   "sentimentWeight": 1,
+   "source": "prudensi",
+   "statement": "OCBC, BCA, dan Bank Saqu Pangkas Limit Transfer Selama Libur Nataru prudensi",
+   "title": "OCBC, BCA, dan Bank Saqu Pangkas Limit Transfer Selama Libur Nataru - prudensi",
+   "topic": "Bank Artha Graha Internasional"
+  },
+  {
    "brand": "Allo Bank",
    "channel": "Media Online",
    "comparisonWeight": 1,
@@ -534,7 +563,7 @@
    "hashtags": [
     "#BankSaqu"
    ],
-   "id": "mc5b9522a5870",
+   "id": "m5d699e0093aa",
    "keywords": [
     "bank saqu",
     "waspada",
@@ -542,7 +571,7 @@
     "siber"
    ],
    "language": "Indonesia",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1XRFVUd05ISTFBbnRyWVE4UnpjdTlJS2NPNmVmNjAtTnF6RDM0WVJDRUwtUGFwNHdQX2R6ckFrcEZaSk5ncFc2WDU0QkpEeEV4alZwMmN6dkVzYVFBUlh2RVBWckdEZw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1VNGJBMGh3Z1BqUDdCSmxEMS0zcHlSSjFzcEhUMDkzV1FTb2FJQjRWTkhUa0g5ODFJdlZlWFFkZWluei1HRHlzVjVwVUJaM0RKcEdnOVMzbmFyQm1PcUh3T2dTTVpaQQ?oc=5",
    "organization": "Bank Saqu",
    "person": "",
    "region": "Nasional",
@@ -812,35 +841,6 @@
    "source": "JournalArta",
    "statement": "Tomy Winata menyoroti Saham Tomy Winata Meroket Saat IHSG Melemah, ECII ARA 35 Persen - JournalArta.",
    "title": "Saham Tomy Winata Meroket Saat IHSG Melemah, ECII ARA 35 Persen - JournalArta",
-   "topic": "Bank Artha Graha Internasional"
-  },
-  {
-   "brand": "Artha Graha",
-   "channel": "Media Online",
-   "comparisonWeight": 1,
-   "date": "2026-12-22",
-   "emotion": "Trust",
-   "engagement": 0,
-   "hashtags": [
-    "#BankArthaGraha"
-   ],
-   "id": "m077fa197c343",
-   "keywords": [
-    "bank artha graha internasional",
-    "bank artha graha",
-    "artha graha",
-    "saham"
-   ],
-   "language": "Indonesia",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1laUI3blEyeXl2dVJ5MGFsNEUxaW01V2drUmJTZFVuaXotZnhZNTRnZmxHMVliRm9ycmVqS0JTa3o2Vl9UUHZ0aHk3Qm9zSExhY3dPNG9lWWR2dl9sUUJn?oc=5",
-   "organization": "Bank Artha Graha Internasional",
-   "person": "",
-   "region": "Nasional",
-   "sentiment": "Neutral",
-   "sentimentWeight": 1,
-   "source": "Peradaban.id",
-   "statement": "Saham ECII dan INPC Melonjak Saat IHSG Melemah Peradaban.id",
-   "title": "Saham ECII dan INPC Melonjak Saat IHSG Melemah - Peradaban.id",
    "topic": "Bank Artha Graha Internasional"
   },
   {
@@ -2158,35 +2158,6 @@
    "hashtags": [
     "#AlloBank"
    ],
-   "id": "mf8455aab5290",
-   "keywords": [
-    "allo bank",
-    "makan",
-    "sampai",
-    "bensin"
-   ],
-   "language": "Indonesia",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUGFUTkdWTWdYR0tnMS1KbUFBeUlRbXB3YUtkTXFCY0xlUWxMUzIwUEEtRWk3aGl1ZnRUcnpDTlFmbnA1LTZZenFPc1FZNU9xT0lCWXRYOUd3UGNLRjMySE1HblV5Nk9sV1pnSUlLM3kyU1BwSHpBc3oyTWxVdU4xS3R5UTV4TFRKNk81TU4yYUFTbTlLRERsNlAzNnh1Y1BtZUdDcVNR?oc=5",
-   "organization": "Allo Bank",
-   "person": "",
-   "region": "Nasional",
-   "sentiment": "Neutral",
-   "sentimentWeight": 1,
-   "source": "20detik",
-   "statement": "Makan Sampai Isi Bensin, Diskon 5% Pakai Allo Bank Paylater 20detik",
-   "title": "Makan Sampai Isi Bensin, Diskon 5% Pakai Allo Bank Paylater - 20detik",
-   "topic": "Bank Artha Graha Internasional"
-  },
-  {
-   "brand": "Allo Bank",
-   "channel": "Media Online",
-   "comparisonWeight": 1,
-   "date": "2026-12-12",
-   "emotion": "Trust",
-   "engagement": 0,
-   "hashtags": [
-    "#AlloBank"
-   ],
    "id": "m030200a6899a",
    "keywords": [
     "allo bank",
@@ -2321,6 +2292,35 @@
    "statement": "Tebar Bunga Deposito hingga 9%, DPK Allo Bank Melonjak Rp 2,8 Triliun TradingView",
    "title": "Tebar Bunga Deposito hingga 9%, DPK Allo Bank Melonjak Rp 2,8 Triliun - TradingView",
    "topic": "Bank Artha Graha Internasional"
+  },
+  {
+   "brand": "Bank Saqu",
+   "channel": "Media Online",
+   "comparisonWeight": 1,
+   "date": "2026-12-09",
+   "emotion": "Trust",
+   "engagement": 0,
+   "hashtags": [
+    "#BankSaqu"
+   ],
+   "id": "m305898da4a05",
+   "keywords": [
+    "bank saqu",
+    "jakarta",
+    "genjot",
+    "digitalisasi"
+   ],
+   "language": "Indonesia",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVGxlVGZxdDQ3ZkNNeElqX2hNZmd3QVhRTTJIeUUwZzBBMjNDSWpvLVlrOVh6ZzJQU2FBb2haNEI1OGFUVElSX1Jjem04MFZ1cXplenhpRzVQc1Q1RUFVVWNQZ0xsRzl0SndRb3pYYW5UbHBqeU5IdkxBcUtYekxhZjUtS1FEdGUtczlSRHZ0N2NkV3JwY0lLZnNCcF9JaXZiQjhuaGJBYWJtMzhZV041RlZBdm1xcUlpd2Y2Rg?oc=5",
+   "organization": "Bank Saqu",
+   "person": "",
+   "region": "Nasional",
+   "sentiment": "Positive",
+   "sentimentWeight": 1,
+   "source": "SWA.co.id",
+   "statement": "Bank Jakarta Genjot Digitalisasi Pembayaran Pajak Kendaraan, Transaksi Tembus Rp8,81 Triliun SWA.co.id",
+   "title": "Bank Jakarta Genjot Digitalisasi Pembayaran Pajak Kendaraan, Transaksi Tembus Rp8,81 Triliun - SWA.co.id",
+   "topic": "Program Digital Banking"
   },
   {
    "brand": "IBK Bank",
@@ -2813,35 +2813,6 @@
    "source": "cwibc.co.id",
    "statement": "Bank Artha Graha Salurkan Kredit UMKM Rp400 Miliar cwibc.co.id",
    "title": "Bank Artha Graha Salurkan Kredit UMKM Rp400 Miliar - cwibc.co.id",
-   "topic": "Bank Artha Graha Internasional"
-  },
-  {
-   "brand": "Artha Graha",
-   "channel": "Media Online",
-   "comparisonWeight": 1,
-   "date": "2026-12-05",
-   "emotion": "Trust",
-   "engagement": 0,
-   "hashtags": [
-    "#BankArthaGraha"
-   ],
-   "id": "ma3b773276d9b",
-   "keywords": [
-    "bank artha graha internasional",
-    "bank artha graha",
-    "artha graha",
-    "salurkan"
-   ],
-   "language": "Indonesia",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZ0tBMkJJYzV6WXZzUGZxMHdvNWV5cmxvcUFkZS0xUDllLXNVS1ZDaEpMUk1lN3JzOTFwQkdBOWxnMnR1T2lYdVd6WFFHUHBzdzRpUEEtYWJpR2ZJY3N2SzFuX1hQYzBMenRZaDdkNVdwd3ZnRTQydmMxbG5kem5JTQ?oc=5",
-   "organization": "Bank Artha Graha Internasional",
-   "person": "",
-   "region": "Nasional",
-   "sentiment": "Neutral",
-   "sentimentWeight": 1,
-   "source": "Lensa Hukum",
-   "statement": "Bank Artha Graha Salurkan Kredit UMKM Rp400 Miliar Lensa Hukum",
-   "title": "Bank Artha Graha Salurkan Kredit UMKM Rp400 Miliar - Lensa Hukum",
    "topic": "Bank Artha Graha Internasional"
   },
   {
@@ -3538,64 +3509,6 @@
    "source": "Media Asuransi News",
    "statement": "Bank IBK Indonesia Targetkan CASA 25% dan Masuk KBMI 2 di 2027 Media Asuransi News",
    "title": "Bank IBK Indonesia Targetkan CASA 25% dan Masuk KBMI 2 di 2027 - Media Asuransi News",
-   "topic": "Bank Artha Graha Internasional"
-  },
-  {
-   "brand": "Artha Graha",
-   "channel": "Media Online",
-   "comparisonWeight": 1,
-   "date": "2026-11-30",
-   "emotion": "Anticipation",
-   "engagement": 0,
-   "hashtags": [
-    "#BankArthaGraha"
-   ],
-   "id": "m3aaee5583699",
-   "keywords": [
-    "bank artha graha internasional",
-    "bank artha graha",
-    "artha graha",
-    "polri"
-   ],
-   "language": "Indonesia",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5CY0o5R2FzenZwazRQMlRoRGJuZ3FWNkUyNkJiMEtuREhJWll0a3RNZTdSLXhyeVdSWHBhOElmUVRVcC1zRzhEN2UtY2VsNXRFQjJPYk1EdHJJaDRtbUtOQWpuVWRBZw?oc=5",
-   "organization": "Bank Artha Graha Internasional",
-   "person": "",
-   "region": "Nasional",
-   "sentiment": "Positive",
-   "sentimentWeight": 1,
-   "source": "cwibc.co.id",
-   "statement": "Polri Luncurkan Blue Policing untuk Lindungi Pesisir Rempang cwibc.co.id",
-   "title": "Polri Luncurkan Blue Policing untuk Lindungi Pesisir Rempang - cwibc.co.id",
-   "topic": "(CSSR) Artha Graha Peduli - BAGI"
-  },
-  {
-   "brand": "Artha Graha",
-   "channel": "Media Online",
-   "comparisonWeight": 1,
-   "date": "2026-11-30",
-   "emotion": "Trust",
-   "engagement": 0,
-   "hashtags": [
-    "#BankArthaGraha"
-   ],
-   "id": "m4cc06e662f65",
-   "keywords": [
-    "bank artha graha internasional",
-    "bank artha graha",
-    "artha graha",
-    "semangat"
-   ],
-   "language": "Indonesia",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMlhJYkZRWjRROGdrbWFrVmhRNXFyMVlxLUlVMm0tZWNVVUU0NzZTQmNBMWFlRTRhRWdhRUlxaHp6a3pMbFQtQkQ0UG1FakNCd3JaT01GMHR6bE5lTmpPOUlWN2xTTWZrWFhzZnM5TUthZjE1ejN6eXlsLXFHbGNqMmMyRThLWGljUU94dF9VVHRRSXF3SXJhOHFYeW1nc3MtdXBBbzRhbmI5djN1TDFCSFpmNXo1T2hvMjZMLVdRM0NyQdIBxwFBVV95cUxOdVFyWnhNbldxRDJlWVFld3VkbEh2emlRbDUyRGF3V3lfT2hsNGRzUmFEbjlZSF9hazg4dzlRVnFKYzZlS2syRl9UWG1Rd0g5M1ppZHlqVUZZdU1tNVRQakhlV1dSNlczZXVFdnc2S05BSHQzaFFWbzc3RmFUbDJiOWR4MktodGU3RWZleldOV2JZSTZSb0JId2JtVjZkV2JSZERRRjljdUtFa3l2LTFreVQteWRzcUFPSEpSRm1tWXBwUWtObW5N?oc=5",
-   "organization": "Bank Artha Graha Internasional",
-   "person": "",
-   "region": "Nasional",
-   "sentiment": "Neutral",
-   "sentimentWeight": 1,
-   "source": "CNN Indonesia",
-   "statement": "Bawa Semangat Kuta Kita, Berawa Sunset Market Hadir di Canggu CNN Indonesia",
-   "title": "Bawa Semangat Kuta Kita, Berawa Sunset Market Hadir di Canggu - CNN Indonesia",
    "topic": "Bank Artha Graha Internasional"
   }
  ]
