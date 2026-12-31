@@ -1,7 +1,65 @@
 {
- "generated_at": "2026-12-30T22:52:06.890408+00:00",
- "generated_at_wib": "31 Dec 2026, 05:51 WIB",
+ "generated_at": "2026-12-31T03:12:42.635651+00:00",
+ "generated_at_wib": "31 Dec 2026, 10:12 WIB",
  "items": [
+  {
+   "brand": "Allo Bank",
+   "channel": "Media Online",
+   "comparisonWeight": 1,
+   "date": "2026-12-31",
+   "emotion": "Trust",
+   "engagement": 0,
+   "hashtags": [
+    "#AlloBank"
+   ],
+   "id": "m6078a6f9f629",
+   "keywords": [
+    "allo bank",
+    "pasti",
+    "dapat",
+    "banyak"
+   ],
+   "language": "Indonesia",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNaG40bnRNTXd2UmdMdTBpWlpQN0k5VUwxRzRsU3puTFlzSW9wVkZTMlhrUGhZTVlaTjFIQTBuMmxJLXNid0o2Z2RaSWhtbGlCVUxYeC1TdUUtOU1PY25NZjdUekdCNWhkQVZueGxWc0NhR21VQ1J5ZTZBcWUtcURsSTVnMmV5NFlNNlBFTkVnWFdUTXktb1U0T2FWZG0zZGcyQ3N2Q1lIbENXRkx4Ui1ZeEJQV2JkaVhBV25vd09n?oc=5",
+   "organization": "Allo Bank",
+   "person": "",
+   "region": "Nasional",
+   "sentiment": "Neutral",
+   "sentimentWeight": 1,
+   "source": "20detik",
+   "statement": "Udah Pasti Dapat Banyak Diskon Kalau Liburan Pakai Pakai Allo Bank Paylater 20detik",
+   "title": "Udah Pasti Dapat Banyak Diskon Kalau Liburan Pakai Pakai Allo Bank Paylater - 20detik",
+   "topic": "Bank Artha Graha Internasional"
+  },
+  {
+   "brand": "Allo Bank",
+   "channel": "Media Online",
+   "comparisonWeight": 1,
+   "date": "2026-12-31",
+   "emotion": "Trust",
+   "engagement": 0,
+   "hashtags": [
+    "#AlloBank"
+   ],
+   "id": "m6a01921ea205",
+   "keywords": [
+    "allo bank",
+    "belanja",
+    "semua",
+    "kebutuhanmu"
+   ],
+   "language": "Indonesia",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSUI0WExWS0RBOFlrMzlhbnRaOXByaFlaWXRwTi1ucnFXR21iSmNXMjlmNzFBbndpQ2hTUTBIdFdNNzZmR0xGUW9jRmRLdGdUTkRTMXYzWnJuaEZPdDA3MnZPTndfWndORUdNNjl3MU90NHZ5VjhYUV9RelpIQWVvdzVYdi1iTmVTVExRejdCUHpzWGFTS3lGemI1SFloaVZmc2kxVXJ6N3hKUQ?oc=5",
+   "organization": "Allo Bank",
+   "person": "",
+   "region": "Nasional",
+   "sentiment": "Neutral",
+   "sentimentWeight": 1,
+   "source": "20detik",
+   "statement": "Belanja Semua Kebutuhanmu Pakai Allo Bank Paylater Diskon 50%! 20detik",
+   "title": "Belanja Semua Kebutuhanmu Pakai Allo Bank Paylater Diskon 50%! - 20detik",
+   "topic": "Bank Artha Graha Internasional"
+  },
   {
    "brand": "Allo Bank",
    "channel": "Media Online",
@@ -824,35 +882,6 @@
    "hashtags": [
     "#BankArthaGraha"
    ],
-   "id": "m077fa197c343",
-   "keywords": [
-    "bank artha graha internasional",
-    "bank artha graha",
-    "artha graha",
-    "saham"
-   ],
-   "language": "Indonesia",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1laUI3blEyeXl2dVJ5MGFsNEUxaW01V2drUmJTZFVuaXotZnhZNTRnZmxHMVliRm9ycmVqS0JTa3o2Vl9UUHZ0aHk3Qm9zSExhY3dPNG9lWWR2dl9sUUJn?oc=5",
-   "organization": "Bank Artha Graha Internasional",
-   "person": "",
-   "region": "Nasional",
-   "sentiment": "Neutral",
-   "sentimentWeight": 1,
-   "source": "Peradaban.id",
-   "statement": "Saham ECII dan INPC Melonjak Saat IHSG Melemah Peradaban.id",
-   "title": "Saham ECII dan INPC Melonjak Saat IHSG Melemah - Peradaban.id",
-   "topic": "Bank Artha Graha Internasional"
-  },
-  {
-   "brand": "Artha Graha",
-   "channel": "Media Online",
-   "comparisonWeight": 1,
-   "date": "2026-12-22",
-   "emotion": "Trust",
-   "engagement": 0,
-   "hashtags": [
-    "#BankArthaGraha"
-   ],
    "id": "m8848a9682215",
    "keywords": [
     "bank artha graha internasional",
@@ -957,6 +986,35 @@
    "source": "20detik",
    "statement": "Isi Bensin Lebih Irit Pake Allo Bank Paylater, Diskon 5% Tiap Hari! 20detik",
    "title": "Isi Bensin Lebih Irit Pake Allo Bank Paylater, Diskon 5% Tiap Hari! - 20detik",
+   "topic": "Bank Artha Graha Internasional"
+  },
+  {
+   "brand": "Artha Graha",
+   "channel": "Media Online",
+   "comparisonWeight": 1,
+   "date": "2026-12-22",
+   "emotion": "Trust",
+   "engagement": 0,
+   "hashtags": [
+    "#BankArthaGraha"
+   ],
+   "id": "m46f5838f1a4a",
+   "keywords": [
+    "bank artha graha internasional",
+    "bank artha graha",
+    "artha graha",
+    "melemah"
+   ],
+   "language": "Indonesia",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBqZmhJQTlmYnkxd0NYQzFXa1BSRktZM01mdmJsS0FnRjFVMmdBbUlQRXI2WVVRb1p0cGJ1M2pPVlZZSXVnV0tQNzF2cnF1cWZCSk9FSDNOVWlneWdNa2UzTXlsUXBSbHA5VkdwV2lR?oc=5",
+   "organization": "Bank Artha Graha Internasional",
+   "person": "",
+   "region": "Nasional",
+   "sentiment": "Neutral",
+   "sentimentWeight": 1,
+   "source": "Demokratis.co.id",
+   "statement": "IHSG Melemah 0,52 Persen Saat Saham ECII dan INPC Menguat Demokratis.co.id",
+   "title": "IHSG Melemah 0,52 Persen Saat Saham ECII dan INPC Menguat - Demokratis.co.id",
    "topic": "Bank Artha Graha Internasional"
   },
   {
@@ -1392,6 +1450,35 @@
    "source": "Bisnis.com",
    "statement": "Bank Saqu Turunkan Limit Transfer selama Nataru, Ini Penjelasan Manajemen Bisnis.com",
    "title": "Bank Saqu Turunkan Limit Transfer selama Nataru, Ini Penjelasan Manajemen - Bisnis.com",
+   "topic": "Bank Artha Graha Internasional"
+  },
+  {
+   "brand": "Bank Saqu",
+   "channel": "Media Online",
+   "comparisonWeight": 1,
+   "date": "2026-12-20",
+   "emotion": "Sadness",
+   "engagement": 0,
+   "hashtags": [
+    "#BankSaqu"
+   ],
+   "id": "m1c7b661be2b2",
+   "keywords": [
+    "bank saqu",
+    "sempat",
+    "gangguan",
+    "aplikasi"
+   ],
+   "language": "Indonesia",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPeHV1bjdpaDhSdkcxWTViWnktNFR0V1h3TVQ0dmJkamE5LS1kYjlWZUd0RUk4bVJ3QUhPcE5mOElYbkU4Y3JvUld1X3J4Vm5rOVlQSEpXZUNYNVdQWXd5RkR5dlZMMUk2RjFuNlJmVVU3QWlOLWNVRVE1ZmktcjZZX05nSEF6Y2FYZEV4YlNoOGlHdUxGWWRlN1FvTHpPa2ozYUE?oc=5",
+   "organization": "Bank Saqu",
+   "person": "",
+   "region": "Nasional",
+   "sentiment": "Negative",
+   "sentimentWeight": 1,
+   "source": "ourstory.id",
+   "statement": "Bank Saqu Sempat Gangguan, Aplikasi Bisa Diakses tetapi Transaksi Masih Dibatasi ourstory.id",
+   "title": "Bank Saqu Sempat Gangguan, Aplikasi Bisa Diakses tetapi Transaksi Masih Dibatasi - ourstory.id",
    "topic": "Bank Artha Graha Internasional"
   },
   {
@@ -2100,6 +2187,35 @@
    "hashtags": [
     "#AlloBank"
    ],
+   "id": "mf8455aab5290",
+   "keywords": [
+    "allo bank",
+    "makan",
+    "sampai",
+    "bensin"
+   ],
+   "language": "Indonesia",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUGFUTkdWTWdYR0tnMS1KbUFBeUlRbXB3YUtkTXFCY0xlUWxMUzIwUEEtRWk3aGl1ZnRUcnpDTlFmbnA1LTZZenFPc1FZNU9xT0lCWXRYOUd3UGNLRjMySE1HblV5Nk9sV1pnSUlLM3kyU1BwSHpBc3oyTWxVdU4xS3R5UTV4TFRKNk81TU4yYUFTbTlLRERsNlAzNnh1Y1BtZUdDcVNR?oc=5",
+   "organization": "Allo Bank",
+   "person": "",
+   "region": "Nasional",
+   "sentiment": "Neutral",
+   "sentimentWeight": 1,
+   "source": "20detik",
+   "statement": "Makan Sampai Isi Bensin, Diskon 5% Pakai Allo Bank Paylater 20detik",
+   "title": "Makan Sampai Isi Bensin, Diskon 5% Pakai Allo Bank Paylater - 20detik",
+   "topic": "Bank Artha Graha Internasional"
+  },
+  {
+   "brand": "Allo Bank",
+   "channel": "Media Online",
+   "comparisonWeight": 1,
+   "date": "2026-12-12",
+   "emotion": "Trust",
+   "engagement": 0,
+   "hashtags": [
+    "#AlloBank"
+   ],
    "id": "m030200a6899a",
    "keywords": [
     "allo bank",
@@ -2117,6 +2233,35 @@
    "source": "CNN Indonesia",
    "statement": "Diskon hingga 50% Tiap Hari, Hidup Lebih Seru Pakai Allo Bank PayLater CNN Indonesia",
    "title": "Diskon hingga 50% Tiap Hari, Hidup Lebih Seru Pakai Allo Bank PayLater - CNN Indonesia",
+   "topic": "Bank Artha Graha Internasional"
+  },
+  {
+   "brand": "Allo Bank",
+   "channel": "Media Online",
+   "comparisonWeight": 1,
+   "date": "2026-12-12",
+   "emotion": "Trust",
+   "engagement": 0,
+   "hashtags": [
+    "#AlloBank"
+   ],
+   "id": "ma89d14240f4d",
+   "keywords": [
+    "allo bank",
+    "belanja",
+    "alfamart",
+    "indomaret"
+   ],
+   "language": "Indonesia",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMzhTRzk1VU5ZbTBQS3pMYUVDS3VoZmk2OWs1RzBqQkRlUUdRUEVNOERKOWRWNlVKQ0JkZlBnaGliYy1GLXRTS09DWXRXNkZsODhSLXZ5TVUwTllnV2haTGRKSzA1T2otbzkxcGJHOWZjSmMtMmN4RFhUd3NTVWRlU2c2VlpMdjMya3kwQjdZbzUyMFBxdFpmb2hnN0ZFcWlfWnZUT0l6eHVmb1haOTk3ZVJR?oc=5",
+   "organization": "Allo Bank",
+   "person": "",
+   "region": "Nasional",
+   "sentiment": "Neutral",
+   "sentimentWeight": 1,
+   "source": "20detik",
+   "statement": "Belanja di Alfamart-Indomaret Lebih Murah Pakai Allo Bank Paylater! 20detik",
+   "title": "Belanja di Alfamart-Indomaret Lebih Murah Pakai Allo Bank Paylater! - 20detik",
    "topic": "Bank Artha Graha Internasional"
   },
   {
@@ -2233,6 +2378,35 @@
    "source": "TradingView",
    "statement": "Tebar Bunga Deposito hingga 9%, DPK Allo Bank Melonjak Rp 2,8 Triliun TradingView",
    "title": "Tebar Bunga Deposito hingga 9%, DPK Allo Bank Melonjak Rp 2,8 Triliun - TradingView",
+   "topic": "Bank Artha Graha Internasional"
+  },
+  {
+   "brand": "IBK Bank",
+   "channel": "Media Online",
+   "comparisonWeight": 1,
+   "date": "2026-12-09",
+   "emotion": "Trust",
+   "engagement": 0,
+   "hashtags": [
+    "#IBKBank"
+   ],
+   "id": "mf3f5ea094ee7",
+   "keywords": [
+    "ibk bank",
+    "klarifikasi",
+    "lonjakan",
+    "transaksi"
+   ],
+   "language": "Indonesia",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA5T2c2aDZUcWVrbUdmQldlSE9CLWJVUG1US2o3aHdpQW9oaHl5WmtTWkVPaHF1aEJPeXV2UXVkSkFBVU4wa2llcEpIS2ttR0Z4QXlVa0Y4ODRUQklQZ0tqaTFEbW5NZG85alZ5YjJjaFJwNGRS?oc=5",
+   "organization": "IBK Bank",
+   "person": "",
+   "region": "Nasional",
+   "sentiment": "Neutral",
+   "sentimentWeight": 1,
+   "source": "Demokratis.co.id",
+   "statement": "IBK Bank Klarifikasi Lonjakan Transaksi Saham AGRS Demokratis.co.id",
+   "title": "IBK Bank Klarifikasi Lonjakan Transaksi Saham AGRS - Demokratis.co.id",
    "topic": "Bank Artha Graha Internasional"
   },
   {
@@ -2668,6 +2842,35 @@
    "source": "Kompas.com",
    "statement": "[HOAKS] SeaBank Gelar Spesial Festival Akhir Tahun 2026, Berhadiah Umrah dan Emas Kompas.com",
    "title": "[HOAKS] SeaBank Gelar Spesial Festival Akhir Tahun 2026, Berhadiah Umrah dan Emas - Kompas.com",
+   "topic": "Bank Artha Graha Internasional"
+  },
+  {
+   "brand": "Sea Bank",
+   "channel": "Media Online",
+   "comparisonWeight": 1,
+   "date": "2026-12-05",
+   "emotion": "Trust",
+   "engagement": 0,
+   "hashtags": [
+    "#SeaBank"
+   ],
+   "id": "mf26a41b86834",
+   "keywords": [
+    "sea bank",
+    "hoaks",
+    "seabank",
+    "gelar"
+   ],
+   "language": "Indonesia",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNaFgzR2JGX3B5TnZySTAzVkNERVc3T3pDNVhfMThoUjlhX28wUno2d3ZTbUZXTDJqQ1JJcXU3MjBHeTlndEFhV21TVm9XNXRxbTBvTElISTZVYTdwemd2LUVFNWNSYWZyMlJDeDVjeHo0YUNpcThfQzItcGRvRXY5TG9oZkpUWjhxUnFxb2dyU2hDcEhXM2lQUHRtWkVDQzAyaGRtN2pZQ1ZaRlpkcFdhVVhqbktCM2YyTV9QTEdoQ3Q2MmUxaGJqNg?oc=5",
+   "organization": "Sea Bank",
+   "person": "",
+   "region": "Nasional",
+   "sentiment": "Neutral",
+   "sentimentWeight": 1,
+   "source": "Kompas.com",
+   "statement": "Foto : [HOAKS] SeaBank Gelar Spesial Festival Akhir Tahun 2026, Berhadiah Umrah dan Emas Kompas.com",
+   "title": "Foto : [HOAKS] SeaBank Gelar Spesial Festival Akhir Tahun 2026, Berhadiah Umrah dan Emas - Kompas.com",
    "topic": "Bank Artha Graha Internasional"
   },
   {
@@ -3338,35 +3541,6 @@
    "topic": "Bank Artha Graha Internasional"
   },
   {
-   "brand": "Allo Bank",
-   "channel": "Media Online",
-   "comparisonWeight": 1,
-   "date": "2026-12-02",
-   "emotion": "Trust",
-   "engagement": 0,
-   "hashtags": [
-    "#AlloBank"
-   ],
-   "id": "m46de39d43763",
-   "keywords": [
-    "allo bank",
-    "siapkan",
-    "buyback",
-    "saham"
-   ],
-   "language": "Indonesia",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObHlrSnM5eXBHNmE5RzBrQXRoZFplVXBISlFYRGVONEx2Q29oa3ZfZHRNVTEzZGNGb3d5Z2xjZXV5aDNYMVU2Y3JQRnhfYUFaVFNWRmlFWlY4cnpJZmhQOVo1YXNSZlBmS2daWDNla1BsN2JfdlF4RDFOYi0zcWhKYjB5ZTJWc3RjTWVqeTdhakVKdDRTUWxwVEoxVll0czVUN0dRWXRrdHdqcHBTdEhhY21Pdw?oc=5",
-   "organization": "Allo Bank",
-   "person": "",
-   "region": "Nasional",
-   "sentiment": "Neutral",
-   "sentimentWeight": 1,
-   "source": "Bisnis.com",
-   "statement": "Allo Bank (BBHI) Siapkan Buyback Saham hingga 2 Desember 2026 Bisnis.com",
-   "title": "Allo Bank (BBHI) Siapkan Buyback Saham hingga 2 Desember 2026 - Bisnis.com",
-   "topic": "Bank Artha Graha Internasional"
-  },
-  {
    "brand": "Sea Bank",
    "channel": "Media Online",
    "comparisonWeight": 1,
@@ -3422,35 +3596,6 @@
    "source": "JPNN.com",
    "statement": "Tak Perlu Andalkan Saldo, Bayar QRIS Bisa Pakai ShopeePay Integrasikan SPayLater hingga Kartu Kredit & Debit JPNN.com",
    "title": "Tak Perlu Andalkan Saldo, Bayar QRIS Bisa Pakai ShopeePay Integrasikan SPayLater hingga Kartu Kredit & Debit - JPNN.com",
-   "topic": "Bank Artha Graha Internasional"
-  },
-  {
-   "brand": "Sea Bank",
-   "channel": "Media Online",
-   "comparisonWeight": 1,
-   "date": "2026-12-01",
-   "emotion": "Trust",
-   "engagement": 0,
-   "hashtags": [
-    "#SeaBank"
-   ],
-   "id": "m8eb572e8d295",
-   "keywords": [
-    "sea bank",
-    "shopeepay",
-    "perluas",
-    "pilihan"
-   ],
-   "language": "Indonesia",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBuMUlXWDQtZUhEUEtVbHY4MmJrUUM3aXVKeGRGWUhxMWlTU1dHZHBIVFkwODN3eXVqX2lTekNad2p5aGxtcDRLVWx1S1Iyem10T0lOaGw2Z3Q1NWllZ1FOczducExtRUZ1X1E?oc=5",
-   "organization": "Sea Bank",
-   "person": "",
-   "region": "Nasional",
-   "sentiment": "Neutral",
-   "sentimentWeight": 1,
-   "source": "cwibc.co.id",
-   "statement": "ShopeePay Perluas Pilihan Dana untuk Pembayaran QRIS cwibc.co.id",
-   "title": "ShopeePay Perluas Pilihan Dana untuk Pembayaran QRIS - cwibc.co.id",
    "topic": "Bank Artha Graha Internasional"
   },
   {
@@ -3538,35 +3683,6 @@
    "source": "Marketing.co.id",
    "statement": "Promo Bank Saqu Desember 2026, Ada Cashback Kuliner hingga Rp500 Ribu untuk Furnitur Marketing.co.id",
    "title": "Promo Bank Saqu Desember 2026, Ada Cashback Kuliner hingga Rp500 Ribu untuk Furnitur - Marketing.co.id",
-   "topic": "Bank Artha Graha Internasional"
-  },
-  {
-   "brand": "Sea Bank",
-   "channel": "Media Online",
-   "comparisonWeight": 1,
-   "date": "2026-12-01",
-   "emotion": "Trust",
-   "engagement": 0,
-   "hashtags": [
-    "#SeaBank"
-   ],
-   "id": "m9dabb75199c6",
-   "keywords": [
-    "sea bank",
-    "permudah",
-    "transaksi",
-    "harian"
-   ],
-   "language": "Indonesia",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRWNsLXZDTGFIMzdhVDhUWXp0LU9oakwza2tmb3hkREw3OVBXQTZjbWFLcF91dHkwVU40X1FPQVVlWnUzSjhFbDczS005UlU1YkVmMUlmNnhELXM1enFUM0E2Qlc3TWlOY2JFN1drclNBTVoyY1hTemJwS3I3Y0xGc0JseDdhdnFTczl5cFFDT1RVMkNFSkNFMXVFR2tueUpkSjdnM3JJbzZpdlZUdHpOVWhBTFJqdW5OZkE?oc=5",
-   "organization": "Sea Bank",
-   "person": "",
-   "region": "Nasional",
-   "sentiment": "Neutral",
-   "sentimentWeight": 1,
-   "source": "Koma.id",
-   "statement": "Permudah Transaksi Harian, Aplikasi ShopeePay Hubungkan Kartu Debit, Kartu Kredit, dan SPayLater ke QRIS Koma.id",
-   "title": "Permudah Transaksi Harian, Aplikasi ShopeePay Hubungkan Kartu Debit, Kartu Kredit, dan SPayLater ke QRIS - Koma.id",
    "topic": "Bank Artha Graha Internasional"
   },
   {
