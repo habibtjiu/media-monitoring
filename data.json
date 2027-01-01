@@ -1,6 +1,6 @@
 {
- "generated_at": "2027-01-01T12:41:41.794894+00:00",
- "generated_at_wib": "01 Jan 2027, 19:41 WIB",
+ "generated_at": "2027-01-01T20:29:29.778755+00:00",
+ "generated_at_wib": "02 Jan 2027, 03:29 WIB",
  "items": [
   {
    "brand": "Allo Bank",
@@ -148,32 +148,32 @@
    "topic": "Bank Artha Graha Internasional"
   },
   {
-   "brand": "Allo Bank",
+   "brand": "IBK Bank",
    "channel": "Media Online",
    "comparisonWeight": 1,
    "date": "2026-12-30",
    "emotion": "Trust",
    "engagement": 0,
    "hashtags": [
-    "#AlloBank"
+    "#IBKBank"
    ],
-   "id": "m7c49f25c862e",
+   "id": "mefdefaf0b257",
    "keywords": [
-    "allo bank",
-    "promo",
-    "diskon",
-    "persen"
+    "ibk bank",
+    "modal",
+    "likuiditas",
+    "namun"
    ],
    "language": "Indonesia",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbWFhbGl5X0VzUzVKYzJJbmNaZWpnTjJfWlhxdE1Db1paUFE0dFpSREtTTmpFbDBDTUw5XzliYWhMTktPaXNEWTVwbVk2aEVqZ0MzMmFFNHpHSzZrSU50dzNKNHFXT0lSdF9kdXNab0pIeDB0WUg2N2E3dzlISGpVSDZPQzM0WjkyMHlnZE4yY3ZsSlI2OFVvNVZFcEljWDR5UWxrRHZJYVJZcmhYUjg1YTVtcDhuSHo0TnlIbUQxM1QxaWVj?oc=5",
-   "organization": "Allo Bank",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcS1VS05BRUxELVVHaXZjSndMV0pDRFhPeUpIN2ltUG0zMThqVzFTZ2E3YXYzd2NwZW5iMVBucXdQN0Q1RlRibEg3YUY0VGI4N3hOdzVnT196d0h5dVRMcU5Cd2ZOcklYa0pQNmxsclE3MVJEMTB6UThUTjNBMF9rSFZQZWMtbmx6QW1vV1d6eDEybl92NENnSQ?oc=5",
+   "organization": "IBK Bank",
    "person": "",
    "region": "Nasional",
-   "sentiment": "Neutral",
+   "sentiment": "Positive",
    "sentimentWeight": 1,
-   "source": "JournalArta",
-   "statement": "Promo Allo Bank Diskon 20 Persen di Trans Studio dan Trans Snow World s.d. 31 Des 2026 JournalArta",
-   "title": "Promo Allo Bank Diskon 20 Persen di Trans Studio dan Trans Snow World s.d. 31 Des 2026 - JournalArta",
+   "source": "Emitennews.com",
+   "statement": "Modal dan Likuiditas Kuat, Namun Profitabilitas AGRS Masih Moderat Emitennews.com",
+   "title": "Modal dan Likuiditas Kuat, Namun Profitabilitas AGRS Masih Moderat - Emitennews.com",
    "topic": "Bank Artha Graha Internasional"
   },
   {
@@ -301,6 +301,35 @@
    "hashtags": [
     "#AlloBank"
    ],
+   "id": "ma63748fe5f34",
+   "keywords": [
+    "allo bank",
+    "biaya",
+    "makin",
+    "mahal"
+   ],
+   "language": "Indonesia",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSFkxYTg4NzNzaFZOUXF4WWVVM0I2TFFLNFh2RDNncTgydGl4dzc2SUF6MmJqZ3NGSFpHdkRGWUJMNDRyRFdmMXFvQ05RSUxCVW5MMW51NHFaSWVETkd3ZndZaWRPRXVSTDh6RTNDRE5fMVBKbWRiaE5TRktoM3I5SjkwWXNvTS1vNE4tQmVEMUU0a3BGeWcycG5qODdBUHlJeElsaVVCTEzSAaIBQVVfeXFMUG81dkFEQWZ3MWlYZThOU09rdmJCaFltUF9BR2Fib0lDU1F4RFNCaXNleDBnaThvM1ZxdXhKUWxWYkZ5dkZ0ZVpubE1YdDR3eF9jVWtMdEx5WThveXdCSUZ2cENuSW9sa3kybnFiVEVRWFVOemUxbmpnNGstYnJxaDA1cFZHdXBIZEwxRFdyY2JmN3pGdjROa0pDYWFld201LVpB?oc=5",
+   "organization": "Allo Bank",
+   "person": "",
+   "region": "Nasional",
+   "sentiment": "Neutral",
+   "sentimentWeight": 1,
+   "source": "kontan.co.id",
+   "statement": "Biaya Dana Makin Mahal, Bank Digital Siapkan Strategi Jaga Margin Bunga kontan.co.id",
+   "title": "Biaya Dana Makin Mahal, Bank Digital Siapkan Strategi Jaga Margin Bunga - kontan.co.id",
+   "topic": "Bank Artha Graha Internasional"
+  },
+  {
+   "brand": "Allo Bank",
+   "channel": "Media Online",
+   "comparisonWeight": 1,
+   "date": "2026-12-29",
+   "emotion": "Trust",
+   "engagement": 0,
+   "hashtags": [
+    "#AlloBank"
+   ],
    "id": "mc382eb85b85f",
    "keywords": [
     "allo bank",
@@ -318,35 +347,6 @@
    "source": "20detik",
    "statement": "Belanja Pakai Allo Bank Paylater Diskon 50% Tanpa Batas! 20detik",
    "title": "Belanja Pakai Allo Bank Paylater Diskon 50% Tanpa Batas! - 20detik",
-   "topic": "Bank Artha Graha Internasional"
-  },
-  {
-   "brand": "Allo Bank",
-   "channel": "Media Online",
-   "comparisonWeight": 1,
-   "date": "2026-12-29",
-   "emotion": "Trust",
-   "engagement": 0,
-   "hashtags": [
-    "#AlloBank"
-   ],
-   "id": "m8ca5fa4d5b23",
-   "keywords": [
-    "allo bank",
-    "diskon",
-    "persen",
-    "antavaya"
-   ],
-   "language": "Indonesia",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPakRGRjhpRnhzRTJBSzJEeWl6eFcyajlDaDZpaFZxZ2VoNXc4S0ZSY2lOWkJUUm1DcmM2UmhhSU11V24tVzNRZUlnUXBlYW5vSUZYYUh1QnhkeHJOblVMbmN2R0g2dmJHOEowb3NrWUF0aUczUW1MUnA1eUttSnRZN3IxaVZTMXd3OXF3OXpGWUxtX251LV8ySHc5QXN5NDV2c2xaOA?oc=5",
-   "organization": "Allo Bank",
-   "person": "",
-   "region": "Nasional",
-   "sentiment": "Neutral",
-   "sentimentWeight": 1,
-   "source": "JournalArta",
-   "statement": "Allo Bank Beri Diskon 20 Persen di Antavaya Hingga Akhir 2026 JournalArta",
-   "title": "Allo Bank Beri Diskon 20 Persen di Antavaya Hingga Akhir 2026 - JournalArta",
    "topic": "Bank Artha Graha Internasional"
   },
   {
@@ -376,35 +376,6 @@
    "source": "detikTravel",
    "statement": "Staycation di Trans Hotel Group Bisa Diskon 20% Pakai Allo Bank PayLater detikTravel",
    "title": "Staycation di Trans Hotel Group Bisa Diskon 20% Pakai Allo Bank PayLater - detikTravel",
-   "topic": "Bank Artha Graha Internasional"
-  },
-  {
-   "brand": "IBK Bank",
-   "channel": "Media Online",
-   "comparisonWeight": 1,
-   "date": "2026-12-28",
-   "emotion": "Trust",
-   "engagement": 0,
-   "hashtags": [
-    "#IBKBank"
-   ],
-   "id": "mefdefaf0b257",
-   "keywords": [
-    "ibk bank",
-    "modal",
-    "likuiditas",
-    "namun"
-   ],
-   "language": "Indonesia",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcS1VS05BRUxELVVHaXZjSndMV0pDRFhPeUpIN2ltUG0zMThqVzFTZ2E3YXYzd2NwZW5iMVBucXdQN0Q1RlRibEg3YUY0VGI4N3hOdzVnT196d0h5dVRMcU5Cd2ZOcklYa0pQNmxsclE3MVJEMTB6UThUTjNBMF9rSFZQZWMtbmx6QW1vV1d6eDEybl92NENnSQ?oc=5",
-   "organization": "IBK Bank",
-   "person": "",
-   "region": "Nasional",
-   "sentiment": "Positive",
-   "sentimentWeight": 1,
-   "source": "Emitennews.com",
-   "statement": "Modal dan Likuiditas Kuat, Namun Profitabilitas AGRS Masih Moderat Emitennews.com",
-   "title": "Modal dan Likuiditas Kuat, Namun Profitabilitas AGRS Masih Moderat - Emitennews.com",
    "topic": "Bank Artha Graha Internasional"
   },
   {
@@ -794,35 +765,6 @@
    "hashtags": [
     "#AlloBank"
    ],
-   "id": "mc885ccc151eb",
-   "keywords": [
-    "allo bank",
-    "bidik",
-    "strategi",
-    "disiapkan"
-   ],
-   "language": "Indonesia",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMnBaa1JGWVhNNzBZSVl0VWpENFRzUFkwNVk2SkhWc0ludDlCdFVjQjdWX2lVajZEZE9xT1RybFh5U2loQnEtdFU2MXlkYnYtWDlRRGxBRUt5MEUyN18xUTRmMVRpOTlLS1VXVHhvNXBkWmtsa2h0NE55ZW90QXN6ZzZWV2VUVnZEWXFXUmwyY3I3d05YX3NpZVN2R01TQ3BGWnk40gGcAUFVX3lxTFBWdTVCcFhiZW9QdVNBOFBmN2J3emlLM0NTYzlHZHRjWlc1SUJ4MHA5S1F5LVJDdWdURnpjWE9EYXhtMl90d21BOGprV29JcWlPV3VFbE1QTkR2eVNXM1dEbjZva2k3UGRKdnNsRWVxbHhHeFh2eW03X1hwdTRtX1MtRGxBVDk4MmFMOEFma005RDdvN0ptRHpGcjc4WA?oc=5",
-   "organization": "Allo Bank",
-   "person": "",
-   "region": "Nasional",
-   "sentiment": "Neutral",
-   "sentimentWeight": 1,
-   "source": "kontan.co.id",
-   "statement": "Allo Bank (BBHI) Bidik CASA 30% pada 2027, Ini Strategi yang Disiapkan kontan.co.id",
-   "title": "Allo Bank (BBHI) Bidik CASA 30% pada 2027, Ini Strategi yang Disiapkan - kontan.co.id",
-   "topic": "Bank Artha Graha Internasional"
-  },
-  {
-   "brand": "Allo Bank",
-   "channel": "Media Online",
-   "comparisonWeight": 1,
-   "date": "2026-12-23",
-   "emotion": "Trust",
-   "engagement": 0,
-   "hashtags": [
-    "#AlloBank"
-   ],
    "id": "m3f7e3185edd9",
    "keywords": [
     "allo bank",
@@ -956,35 +898,6 @@
    "source": "BeritaJejaring.co.id",
    "statement": "Saham ECII dan INPC Melonjak Saat IHSG Melemah BeritaJejaring.co.id",
    "title": "Saham ECII dan INPC Melonjak Saat IHSG Melemah - BeritaJejaring.co.id",
-   "topic": "Bank Artha Graha Internasional"
-  },
-  {
-   "brand": "Allo Bank",
-   "channel": "Media Online",
-   "comparisonWeight": 1,
-   "date": "2026-12-22",
-   "emotion": "Trust",
-   "engagement": 0,
-   "hashtags": [
-    "#AlloBank"
-   ],
-   "id": "mebd99281fee0",
-   "keywords": [
-    "allo bank",
-    "promo",
-    "staycation",
-    "diskon"
-   ],
-   "language": "Indonesia",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOR0lNVndfdjV4QzQwWHVIVFhKT0dtQno3eHFUNTJsZkNFeFk5OGZxbm5NZkRrTUcwTTF1NGZVLTk1Mm1VaUxDTzdMOGRKTUVsaEJRTFlBR3JIREpCNnZYOW13X0hPQnllMWhBbVdFVlh1TkhDb21HNUI0dGJPd284NmxSWXdGdDlxdThvMXpNRDlPa0tCQXJ2WEhSZm4tOXBScFBv?oc=5",
-   "organization": "Allo Bank",
-   "person": "",
-   "region": "Nasional",
-   "sentiment": "Neutral",
-   "sentimentWeight": 1,
-   "source": "JournalArta",
-   "statement": "Promo Staycation Allo Bank Diskon 20% Trans Hotel Group JournalArta",
-   "title": "Promo Staycation Allo Bank Diskon 20% Trans Hotel Group - JournalArta",
    "topic": "Bank Artha Graha Internasional"
   },
   {
@@ -1122,35 +1035,6 @@
    ],
    "language": "Indonesia",
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9xdzNuRVB3aXo5TE5IVi1sd011T3lxVnN0ZkJxV0pWT3c5Y3NyNEFFSGFaMEw5MHJJUkRQcGMzWThlYldKMVhFb040clA1Y0JydGhyNUVndUpOamE0S0xKUG1ReFMxdw?oc=5",
-   "organization": "Bank Saqu",
-   "person": "",
-   "region": "Nasional",
-   "sentiment": "Neutral",
-   "sentimentWeight": 1,
-   "source": "TradingView",
-   "statement": "Bank Saqu Gandeng YesssCredit, Perluas Pembiayaan Lewat Skema Joint Financing TradingView",
-   "title": "Bank Saqu Gandeng YesssCredit, Perluas Pembiayaan Lewat Skema Joint Financing - TradingView",
-   "topic": "Bank Artha Graha Internasional"
-  },
-  {
-   "brand": "Bank Saqu",
-   "channel": "Media Online",
-   "comparisonWeight": 1,
-   "date": "2026-12-22",
-   "emotion": "Trust",
-   "engagement": 0,
-   "hashtags": [
-    "#BankSaqu"
-   ],
-   "id": "mb87714a59298",
-   "keywords": [
-    "bank saqu",
-    "gandeng",
-    "yessscredit",
-    "perluas"
-   ],
-   "language": "Indonesia",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1WYjVLcldnQmVTdWFQOXVqNVZrOUo0VF9yNjVqYjRLS3lhTzA1Z3ljVVNFTFFqbHJZVE5FSUxQT01xQWpFSjhqMjFwMkIzcVByUjVGOWxSN2xHRDFVeXBsY3RuU0Y3VzA?oc=5",
    "organization": "Bank Saqu",
    "person": "",
    "region": "Nasional",
@@ -1536,35 +1420,6 @@
    "source": "Bisnis.com",
    "statement": "Aplikasi Bank Saqu Mulai Pulih Usai Sempat Down, Ini Penjelasan Manajemen Bisnis.com",
    "title": "Aplikasi Bank Saqu Mulai Pulih Usai Sempat Down, Ini Penjelasan Manajemen - Bisnis.com",
-   "topic": "Bank Artha Graha Internasional"
-  },
-  {
-   "brand": "Allo Bank",
-   "channel": "Media Online",
-   "comparisonWeight": 1,
-   "date": "2026-12-19",
-   "emotion": "Trust",
-   "engagement": 0,
-   "hashtags": [
-    "#AlloBank"
-   ],
-   "id": "m936da8d40d46",
-   "keywords": [
-    "allo bank",
-    "rilis",
-    "cross",
-    "border"
-   ],
-   "language": "Indonesia",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMkRZQXk3c29OU21rZkQ5SHpDeWozQVVNYVRJUS11R1RlaWJsaXNmcFNEU0c5TndET1BhMmp3d21VemNPaFhVbTZQLXhfX3Jpc3lDWVNXaTc2emEwbVYwLXZaYlZlLUdVdlhLbkR6TGwzM3poQ1VPNjhCNERFekpReG5kLXlERG9EamVkV1dGODItUDR6THdtVHoyaw?oc=5",
-   "organization": "Allo Bank",
-   "person": "",
-   "region": "Nasional",
-   "sentiment": "Neutral",
-   "sentimentWeight": 1,
-   "source": "The Asian Post",
-   "statement": "Allo Bank Rilis QRIS Cross Border di China, Siap Jangkau Pasar Mancanegara The Asian Post",
-   "title": "Allo Bank Rilis QRIS Cross Border di China, Siap Jangkau Pasar Mancanegara - The Asian Post",
    "topic": "Bank Artha Graha Internasional"
   },
   {
@@ -2818,6 +2673,35 @@
    "brand": "Bank Saqu",
    "channel": "Media Online",
    "comparisonWeight": 1,
+   "date": "2026-12-04",
+   "emotion": "Trust",
+   "engagement": 0,
+   "hashtags": [
+    "#BankSaqu"
+   ],
+   "id": "mdc73d97a4573",
+   "keywords": [
+    "bank saqu",
+    "makan",
+    "akhir",
+    "tahun"
+   ],
+   "language": "Indonesia",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8yRTZocFctUzM3OGp5d1EycTc1NElnWmRsQ3l5d2duNVloZzVGNUg4dXUxVnVKWWlqdzFQa0VCWE5NWnVFUWZta2ZpMmJfeTNPQkNVSlJTUnhuYWFEckJ6T3h2NzV6UQ?oc=5",
+   "organization": "Bank Saqu",
+   "person": "",
+   "region": "Nasional",
+   "sentiment": "Neutral",
+   "sentimentWeight": 1,
+   "source": "TradingView",
+   "statement": "Makan Enak Akhir Tahun! Serbu Promo HokBen Cashback 50% Pakai Bank Saqu, yuk TradingView",
+   "title": "Makan Enak Akhir Tahun! Serbu Promo HokBen Cashback 50% Pakai Bank Saqu, yuk - TradingView",
+   "topic": "Bank Artha Graha Internasional"
+  },
+  {
+   "brand": "Bank Saqu",
+   "channel": "Media Online",
+   "comparisonWeight": 1,
    "date": "2026-12-03",
    "emotion": "Trust",
    "engagement": 0,
@@ -2957,151 +2841,6 @@
    "source": "kontan.co.id",
    "statement": "Allo Bank Bidik Pertumbuhan Kredit Hingga 20% pada 2027, Andalkan Direct Lending kontan.co.id",
    "title": "Allo Bank Bidik Pertumbuhan Kredit Hingga 20% pada 2027, Andalkan Direct Lending - kontan.co.id",
-   "topic": "Bank Artha Graha Internasional"
-  },
-  {
-   "brand": "IBK Bank",
-   "channel": "Media Online",
-   "comparisonWeight": 1,
-   "date": "2026-12-02",
-   "emotion": "Trust",
-   "engagement": 0,
-   "hashtags": [
-    "#IBKBank"
-   ],
-   "id": "mce2a2eeff2e0",
-   "keywords": [
-    "ibk bank",
-    "mulai",
-    "susun",
-    "strategi"
-   ],
-   "language": "Indonesia",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSDVSUE1SZFo3eVV3V0N2dFo0a2FTWF8tSnBpV3RtRkZWazFjanlocEhCZHBJRFVHaVZ3UGZuQlBkejNzMEVERTV5YUswUzdYSHRCOFpEX21lVHhWdVdsRU9NeFUzM0luQnhkdDhwQ3JlX1ZCNmlINGZ1V2N2dFBLMzdLTV9LNkgtQ3R2WGNBV1NqUjk5RzlpZ0hRTm1pbVdzRGhZS0JCbjQwLVdsQnhwY0p2M3NKZlZaYTlsaHExekTSAcYBQVVfeXFMTkk5VklCVkFKT0tPRVZ3NFFuS2tkV210QU5rYmw0NjBRWEJxcmVUZVVnTmR5MTVIMlF3TC1kTkV4eUJIZXM4a0c4bEZ4Wld3ZW1ReGlOWWVUV1ZiUFRydjRLNmR5R1hyVHI3aTB5MnpFb0VwR1VwUEZZS1NoTnhXZUZPMFk5OXZwUzkzdnBhcGxSR1ZrdXNwQ2RnckJmRnRURTktUENlSzlwYW5KMUVzNTVueUR1VXJEM29hNXp3VjRURXlIRm1R?oc=5",
-   "organization": "IBK Bank",
-   "person": "",
-   "region": "Nasional",
-   "sentiment": "Positive",
-   "sentimentWeight": 1,
-   "source": "CNBC Indonesia",
-   "statement": "Bank-Bank Mini Mulai Susun Strategi demi Naik Kelas ke KBMI 2 CNBC Indonesia",
-   "title": "Bank-Bank Mini Mulai Susun Strategi demi Naik Kelas ke KBMI 2 - CNBC Indonesia",
-   "topic": "Bank Artha Graha Internasional"
-  },
-  {
-   "brand": "IBK Bank",
-   "channel": "Media Online",
-   "comparisonWeight": 1,
-   "date": "2026-12-02",
-   "emotion": "Trust",
-   "engagement": 0,
-   "hashtags": [
-    "#IBKBank"
-   ],
-   "id": "m53f83a649b85",
-   "keywords": [
-    "ibk bank",
-    "mengubah",
-    "susunan",
-    "direksi"
-   ],
-   "language": "Indonesia",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOLXR5My1saEQ4T19TTHJ5MkRORWY3T3k5Q3BrN2dkTFJqMUdGb3djbzNjbmFDNmxkLTluNmpKUFVNYVFxdUljQWhzQlU3MFRhaVo0cTZaRWE1RUpVQ2R6d2VZSXdnZTNmQzZhZmJJWHlndHd0YUg0NVVKWlFBVVRzdnpuc9IBiAFBVV95cUxNMGVuZ0FsMFE4ZXdnbGJNSWdwSlRqb3VsM2djd1VwNFJhT2luS3F2WjZKamh2NGZaY3FxZnpOcXZ6bFFaYVdBbXZJakNkQ1hFdlJ0VVQxeWRDcWRiR2Q5RDVQZ0cwWjlVNU55eUdwZE05NDlnZ2NNZzBYUnJEZ0JzcU5QcjZ0Mm4w?oc=5",
-   "organization": "IBK Bank",
-   "person": "",
-   "region": "Nasional",
-   "sentiment": "Neutral",
-   "sentimentWeight": 1,
-   "source": "Beritaind",
-   "statement": "Bank IBK Indonesia Mengubah Susunan Direksi Beritaind",
-   "title": "Bank IBK Indonesia Mengubah Susunan Direksi - Beritaind",
-   "topic": "Bank Artha Graha Internasional"
-  },
-  {
-   "brand": "Allo Bank",
-   "channel": "Media Online",
-   "comparisonWeight": 1,
-   "date": "2026-12-02",
-   "emotion": "Trust",
-   "engagement": 0,
-   "hashtags": [
-    "#AlloBank"
-   ],
-   "id": "m910f3a702148",
-   "keywords": [
-    "allo bank",
-    "siapkan",
-    "strategi",
-    "penguatan"
-   ],
-   "language": "Indonesia",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE85R2JTc0drVmxRbzN2dDdtV2xmTEtHYUFJMkhuM3lyU1pQZm9NZFFLT2JRazhpeXdBREhqWjNPTERoOWg1c0dSLVY2RnlDSmJQbENoRnFMdFNuNDNuM2o5SlJ0UG1DUQ?oc=5",
-   "organization": "Allo Bank",
-   "person": "",
-   "region": "Nasional",
-   "sentiment": "Neutral",
-   "sentimentWeight": 1,
-   "source": "TradingView",
-   "statement": "Allo Bank Siapkan Strategi Penguatan Ketahanan Siber pada 2027 TradingView",
-   "title": "Allo Bank Siapkan Strategi Penguatan Ketahanan Siber pada 2027 - TradingView",
-   "topic": "Bank Artha Graha Internasional"
-  },
-  {
-   "brand": "Allo Bank",
-   "channel": "Media Online",
-   "comparisonWeight": 1,
-   "date": "2026-12-02",
-   "emotion": "Trust",
-   "engagement": 0,
-   "hashtags": [
-    "#AlloBank"
-   ],
-   "id": "ma36abf0afdf9",
-   "keywords": [
-    "allo bank",
-    "perkuat",
-    "keamanan",
-    "siber"
-   ],
-   "language": "Indonesia",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5TQ2J3a2lvaDZSbkZtWHVBT0ZDOWlBR2ZxYl8xT2V6VzN0Z3JiV1llMUpPQW54cWd2T2hYRkNnOWZ6Q0RCSWpMZ2ZsSXNRdHFTS25fUWxVTmNFMkcyZ1E?oc=5",
-   "organization": "Allo Bank",
-   "person": "",
-   "region": "Nasional",
-   "sentiment": "Positive",
-   "sentimentWeight": 1,
-   "source": "Demokratis.co.id",
-   "statement": "Allo Bank Perkuat Keamanan Siber Hadapi Lonjakan Transaksi Digital Demokratis.co.id",
-   "title": "Allo Bank Perkuat Keamanan Siber Hadapi Lonjakan Transaksi Digital - Demokratis.co.id",
-   "topic": "Bank Artha Graha Internasional"
-  },
-  {
-   "brand": "Allo Bank",
-   "channel": "Media Online",
-   "comparisonWeight": 1,
-   "date": "2026-12-02",
-   "emotion": "Trust",
-   "engagement": 0,
-   "hashtags": [
-    "#AlloBank"
-   ],
-   "id": "m46de39d43763",
-   "keywords": [
-    "allo bank",
-    "siapkan",
-    "buyback",
-    "saham"
-   ],
-   "language": "Indonesia",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObHlrSnM5eXBHNmE5RzBrQXRoZFplVXBISlFYRGVONEx2Q29oa3ZfZHRNVTEzZGNGb3d5Z2xjZXV5aDNYMVU2Y3JQRnhfYUFaVFNWRmlFWlY4cnpJZmhQOVo1YXNSZlBmS2daWDNla1BsN2JfdlF4RDFOYi0zcWhKYjB5ZTJWc3RjTWVqeTdhakVKdDRTUWxwVEoxVll0czVUN0dRWXRrdHdqcHBTdEhhY21Pdw?oc=5",
-   "organization": "Allo Bank",
-   "person": "",
-   "region": "Nasional",
-   "sentiment": "Neutral",
-   "sentimentWeight": 1,
-   "source": "Bisnis.com",
-   "statement": "Allo Bank (BBHI) Siapkan Buyback Saham hingga 2 Desember 2026 Bisnis.com",
-   "title": "Allo Bank (BBHI) Siapkan Buyback Saham hingga 2 Desember 2026 - Bisnis.com",
    "topic": "Bank Artha Graha Internasional"
   }
  ]
