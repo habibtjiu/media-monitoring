@@ -1,7 +1,36 @@
 {
- "generated_at": "2026-12-31T23:34:06.864128+00:00",
- "generated_at_wib": "01 Jan 2027, 06:34 WIB",
+ "generated_at": "2027-01-01T04:00:33.948662+00:00",
+ "generated_at_wib": "01 Jan 2027, 11:00 WIB",
  "items": [
+  {
+   "brand": "Allo Bank",
+   "channel": "Media Online",
+   "comparisonWeight": 1,
+   "date": "2027-01-01",
+   "emotion": "Trust",
+   "engagement": 0,
+   "hashtags": [
+    "#AlloBank"
+   ],
+   "id": "mfa6afa6fa3cb",
+   "keywords": [
+    "allo bank",
+    "belanja",
+    "pakai",
+    "paylater"
+   ],
+   "language": "Indonesia",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQekJES19rRl9YVHZndjZocFp1OGJDcWEzanVkR0VTekRNdlIzMDVJdnB3SE0zNzVyeWpvZVNHYkV3TTdnMHlOWXp3SUpKNVI5YmVRZXUycHdfZFZDUXFFU3ZGUnFHcV95eHBsUmkyUV9mT2RuX2RIZjNyZWtzbmd2TTkyMW10cGlwak5FNDQxc0tEaFYzQjBmTjhXX1pRNW9sN0NwOW42STlZYmM?oc=5",
+   "organization": "Allo Bank",
+   "person": "",
+   "region": "Nasional",
+   "sentiment": "Neutral",
+   "sentimentWeight": 1,
+   "source": "20detik",
+   "statement": "Belanja Pakai Allo Bank Paylater Diskon hingga 50% Tanpa Batas! 20detik",
+   "title": "Belanja Pakai Allo Bank Paylater Diskon hingga 50% Tanpa Batas! - 20detik",
+   "topic": "Bank Artha Graha Internasional"
+  },
   {
    "brand": "Allo Bank",
    "channel": "Media Online",
@@ -237,6 +266,35 @@
    "brand": "Allo Bank",
    "channel": "Media Online",
    "comparisonWeight": 1,
+   "date": "2026-12-29",
+   "emotion": "Trust",
+   "engagement": 0,
+   "hashtags": [
+    "#AlloBank"
+   ],
+   "id": "mc382eb85b85f",
+   "keywords": [
+    "allo bank",
+    "belanja",
+    "pakai",
+    "paylater"
+   ],
+   "language": "Indonesia",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTTUtZHJSLWZsTVhlMGtoNXBicHZ2MmdLS1lpZ3NZYkV5MVV0UHM5NXRVQWpqdnVnclRucGtCWUNQUm5KMTlJSjVLdEoxYlhnSF9LOUVoN2NBM3NyV3dpX1ZYMGpWTmZ6elNZMDV5TkU1UUd5NDAxSVgtbVYwWWw2Mk5tcXc1WU1fR2xrSG0yM1Qwbi1vYVBNSXRzUFRFUEJvMXc?oc=5",
+   "organization": "Allo Bank",
+   "person": "",
+   "region": "Nasional",
+   "sentiment": "Neutral",
+   "sentimentWeight": 1,
+   "source": "20detik",
+   "statement": "Belanja Pakai Allo Bank Paylater Diskon 50% Tanpa Batas! 20detik",
+   "title": "Belanja Pakai Allo Bank Paylater Diskon 50% Tanpa Batas! - 20detik",
+   "topic": "Bank Artha Graha Internasional"
+  },
+  {
+   "brand": "Allo Bank",
+   "channel": "Media Online",
+   "comparisonWeight": 1,
    "date": "2026-12-28",
    "emotion": "Trust",
    "engagement": 0,
@@ -289,6 +347,35 @@
    "source": "Emitennews.com",
    "statement": "Modal dan Likuiditas Kuat, Namun Profitabilitas AGRS Masih Moderat Emitennews.com",
    "title": "Modal dan Likuiditas Kuat, Namun Profitabilitas AGRS Masih Moderat - Emitennews.com",
+   "topic": "Bank Artha Graha Internasional"
+  },
+  {
+   "brand": "Allo Bank",
+   "channel": "Media Online",
+   "comparisonWeight": 1,
+   "date": "2026-12-28",
+   "emotion": "Trust",
+   "engagement": 0,
+   "hashtags": [
+    "#AlloBank"
+   ],
+   "id": "ma39883ebf497",
+   "keywords": [
+    "allo bank",
+    "hemat",
+    "belanja",
+    "walau"
+   ],
+   "language": "Indonesia",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZ0t3VXdBbzNXbWRUT1JMUUcxbTRWcVExdl9DQkRfQ1kxRURvQWplLS13UVctdWNkajRtX2VhN3NhS3hTeDRNWEthNEwxVWRQWGU5OHp5NE9qVi1MOEo1M3JhLWlHNXRqYzFWMGRwTW1DTGRSbV9RMXdRT3NHQjdEcHB0NnRDaFlEVElkMDhFQ1F1Y1IyQk56Y0dNRGZzRGRBaVd0T1E5QlBlM2E4TFZJ?oc=5",
+   "organization": "Allo Bank",
+   "person": "",
+   "region": "Nasional",
+   "sentiment": "Neutral",
+   "sentimentWeight": 1,
+   "source": "20detik",
+   "statement": "Mau Hemat Pas Belanja Walau Udah Gajian? Bisa Pakai Allo PayLater! 20detik",
+   "title": "Mau Hemat Pas Belanja Walau Udah Gajian? Bisa Pakai Allo PayLater! - 20detik",
    "topic": "Bank Artha Graha Internasional"
   },
   {
@@ -1826,6 +1913,35 @@
    "source": "CNN Indonesia",
    "statement": "Diskon hingga 50% Tiap Hari, Hidup Lebih Seru Pakai Allo Bank PayLater CNN Indonesia",
    "title": "Diskon hingga 50% Tiap Hari, Hidup Lebih Seru Pakai Allo Bank PayLater - CNN Indonesia",
+   "topic": "Bank Artha Graha Internasional"
+  },
+  {
+   "brand": "Allo Bank",
+   "channel": "Media Online",
+   "comparisonWeight": 1,
+   "date": "2026-12-12",
+   "emotion": "Trust",
+   "engagement": 0,
+   "hashtags": [
+    "#AlloBank"
+   ],
+   "id": "ma89d14240f4d",
+   "keywords": [
+    "allo bank",
+    "belanja",
+    "alfamart",
+    "indomaret"
+   ],
+   "language": "Indonesia",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMzhTRzk1VU5ZbTBQS3pMYUVDS3VoZmk2OWs1RzBqQkRlUUdRUEVNOERKOWRWNlVKQ0JkZlBnaGliYy1GLXRTS09DWXRXNkZsODhSLXZ5TVUwTllnV2haTGRKSzA1T2otbzkxcGJHOWZjSmMtMmN4RFhUd3NTVWRlU2c2VlpMdjMya3kwQjdZbzUyMFBxdFpmb2hnN0ZFcWlfWnZUT0l6eHVmb1haOTk3ZVJR?oc=5",
+   "organization": "Allo Bank",
+   "person": "",
+   "region": "Nasional",
+   "sentiment": "Neutral",
+   "sentimentWeight": 1,
+   "source": "20detik",
+   "statement": "Belanja di Alfamart-Indomaret Lebih Murah Pakai Allo Bank Paylater! 20detik",
+   "title": "Belanja di Alfamart-Indomaret Lebih Murah Pakai Allo Bank Paylater! - 20detik",
    "topic": "Bank Artha Graha Internasional"
   },
   {
