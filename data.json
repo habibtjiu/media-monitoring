@@ -1,7 +1,94 @@
 {
- "generated_at": "2027-01-01T20:29:29.778755+00:00",
- "generated_at_wib": "02 Jan 2027, 03:29 WIB",
+ "generated_at": "2027-01-02T07:57:34.955879+00:00",
+ "generated_at_wib": "02 Jan 2027, 14:57 WIB",
  "items": [
+  {
+   "brand": "Sea Bank",
+   "channel": "Media Online",
+   "comparisonWeight": 1,
+   "date": "2027-01-02",
+   "emotion": "Trust",
+   "engagement": 0,
+   "hashtags": [
+    "#SeaBank"
+   ],
+   "id": "m07dd08033659",
+   "keywords": [
+    "sea bank",
+    "paling",
+    "banyak",
+    "dipertimbangkan"
+   ],
+   "language": "Indonesia",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQd2NTLTlsRUxqSXduTFBTZS1XZGtIN3NXUmVBbU5BaE9aSnFIeS1QUE9zSnhZOXNfakZZamd1MkU3cExRYndhYnE2YXV1OGhaaWZKQTNpVDVyWnI4dExFdHoybU9FaTd1c05ZLXJQdms2ZjQ0LWlsbUJPNTI0OGVzQXVrNHJmQncwNHA2UnBBWWhmeDdOT3BmcHBqazdPSE1FNGNjb25NRGVWUzBJSkxLeTJPRlR6Y2FtUFE?oc=5",
+   "organization": "Sea Bank",
+   "person": "",
+   "region": "Nasional",
+   "sentiment": "Neutral",
+   "sentimentWeight": 1,
+   "source": "GoodStats",
+   "statement": "Top 10 Bank yang Paling Banyak Dipertimbangkan di Indonesia 2026, BCA Teratas GoodStats",
+   "title": "Top 10 Bank yang Paling Banyak Dipertimbangkan di Indonesia 2026, BCA Teratas - GoodStats",
+   "topic": "Bank Artha Graha Internasional"
+  },
+  {
+   "brand": "Allo Bank",
+   "channel": "Media Online",
+   "comparisonWeight": 1,
+   "date": "2027-01-02",
+   "emotion": "Trust",
+   "engagement": 0,
+   "hashtags": [
+    "#AlloBank"
+   ],
+   "id": "m3d6a1dde25cc",
+   "keywords": [
+    "allo bank",
+    "tetap",
+    "wangi",
+    "meski"
+   ],
+   "language": "Indonesia",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQYzdiTlR3ai0zSDZHZEhzTmQ1a2JTQzFIQ0VrTjhxZW1TaFFDN25LXzZFMHBmTEFvVENGMGtWUm5MeC05ZzNMTTQtMFVONk92dkJ1ZzRZZm5SaWdrck1wZFhkOVhVMlBvSEdwRDlIMGVFSU91dkJlcTNVa290cERLY2xrLWNDZ2gxQ1N2c2FWRl9LcFppSVNlLU44LUFla1ozTnp2ZDBDb1lyTUhNVmxFdUUtc2ZwZGYwWHdVcTk3TEExTTZGOUtlMFU5S2EyclJ2dXc?oc=5",
+   "organization": "Allo Bank",
+   "person": "",
+   "region": "Nasional",
+   "sentiment": "Neutral",
+   "sentimentWeight": 1,
+   "source": "CNN Indonesia",
+   "statement": "Tetap Wangi Meski Cuaca Tak Menentu, Belanja Hemat Pakai Allo Paylater CNN Indonesia",
+   "title": "Tetap Wangi Meski Cuaca Tak Menentu, Belanja Hemat Pakai Allo Paylater - CNN Indonesia",
+   "topic": "Bank Artha Graha Internasional"
+  },
+  {
+   "brand": "Allo Bank",
+   "channel": "Media Online",
+   "comparisonWeight": 1,
+   "date": "2027-01-02",
+   "emotion": "Trust",
+   "engagement": 0,
+   "hashtags": [
+    "#AlloBank"
+   ],
+   "id": "m43b450479db1",
+   "keywords": [
+    "allo bank",
+    "belanja",
+    "diskon",
+    "hingga"
+   ],
+   "language": "Indonesia",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQW82SVJxUkFSRjdnWUNtTTZRcEhBMFlXdzVUcU93MnNPbC13YUQzX1BUeWNuRVJtbzVKZFc0ekRUYkFGUXNPdTdwYzQzODlYU210MTk3aTItTjdQb3FzUG1RN1BmNmZvSHloVlQ2eTh3a00yM2ZCa1REQkhEcWpDaGNTa1QySjgtRWljemJST19HRWk2RnlSVFc1bDdQYVgtaXY1Mg?oc=5",
+   "organization": "Allo Bank",
+   "person": "",
+   "region": "Nasional",
+   "sentiment": "Neutral",
+   "sentimentWeight": 1,
+   "source": "20detik",
+   "statement": "Mau Belanja Apa Aja Diskon hingga 50% Pakai Allo Paylater 20detik",
+   "title": "Mau Belanja Apa Aja Diskon hingga 50% Pakai Allo Paylater - 20detik",
+   "topic": "Bank Artha Graha Internasional"
+  },
   {
    "brand": "Allo Bank",
    "channel": "Media Online",
@@ -765,7 +852,7 @@
    "hashtags": [
     "#AlloBank"
    ],
-   "id": "m3f7e3185edd9",
+   "id": "me7adee74ed41",
    "keywords": [
     "allo bank",
     "bidik",
@@ -773,7 +860,7 @@
     "disiapkan"
    ],
    "language": "Indonesia",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9HRkU4S0wtR3VUcG1yQTJXVkd1eEl4cHRRZDhUSEFsZGdkVldsWlo4ZVIydzNEYXMtd0lUV2ZNSm85d3JhdFZERk42ZURHREZjT2hnT2lCX05PcjV4S1lDR0NZMXJ6QQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9MVWZEU29IV21uQUQxaDVvbnU5NE1ZUUtzdEV6RDN6TTdPQUFqc2xueEZVaG1Qb3p2ek82RjVuamZJelRhVXVwT3A3Z3hxZFhiQ1Y5MHNGTk1BWTBNOEpvOGhnZHR2QQ?oc=5",
    "organization": "Allo Bank",
    "person": "",
    "region": "Nasional",
@@ -869,35 +956,6 @@
    "source": "CentralBatam",
    "statement": "Saham ECII dan INPC Melonjak Saat IHSG Melemah CentralBatam",
    "title": "Saham ECII dan INPC Melonjak Saat IHSG Melemah - CentralBatam",
-   "topic": "Bank Artha Graha Internasional"
-  },
-  {
-   "brand": "Artha Graha",
-   "channel": "Media Online",
-   "comparisonWeight": 1,
-   "date": "2026-12-22",
-   "emotion": "Trust",
-   "engagement": 0,
-   "hashtags": [
-    "#BankArthaGraha"
-   ],
-   "id": "m86b536afd46d",
-   "keywords": [
-    "bank artha graha internasional",
-    "bank artha graha",
-    "artha graha",
-    "saham"
-   ],
-   "language": "Indonesia",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1uTmUyWjRteU1YU2s2VlFpaFgwaU9iT0MtMHlvVjlBaTVQZlhCTDNFTUUwQXF0ak16bWphSHo4cmhHZi1yQmhJRUktV1Z2Zmt5RnZMNUYyQ3h0aGppVDJyb1doczVmVi1WTGc?oc=5",
-   "organization": "Bank Artha Graha Internasional",
-   "person": "",
-   "region": "Nasional",
-   "sentiment": "Neutral",
-   "sentimentWeight": 1,
-   "source": "BeritaJejaring.co.id",
-   "statement": "Saham ECII dan INPC Melonjak Saat IHSG Melemah BeritaJejaring.co.id",
-   "title": "Saham ECII dan INPC Melonjak Saat IHSG Melemah - BeritaJejaring.co.id",
    "topic": "Bank Artha Graha Internasional"
   },
   {
@@ -1188,35 +1246,6 @@
    "source": "20detik",
    "statement": "Serbu! Makan di Trans Studio Mall Diskon 50% Pakai Allo Bank PayLater 20detik",
    "title": "Serbu! Makan di Trans Studio Mall Diskon 50% Pakai Allo Bank PayLater - 20detik",
-   "topic": "Bank Artha Graha Internasional"
-  },
-  {
-   "brand": "Allo Bank",
-   "channel": "Media Online",
-   "comparisonWeight": 1,
-   "date": "2026-12-20",
-   "emotion": "Trust",
-   "engagement": 0,
-   "hashtags": [
-    "#AlloBank"
-   ],
-   "id": "mfae86b2463fb",
-   "keywords": [
-    "allo bank",
-    "nongkrong",
-    "sendiri",
-    "ramai"
-   ],
-   "language": "Indonesia",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQOHFBMTBQcHQybGVTQmtvdmpjSlgtdkFfeW9Ta0owMUthUm1NUVJlUGJrUVlzN3NJZGhyQVVmNW9sY2paWjRGcTI2eEt2c1J2R19HTGdsRzhfS3R4anJteThQbGhtaW02am1ZWGt5OXpES09ERWFaOVRxQzNOR01hNHNlUHZHVnR1R0F4QWJZdi1QT0VIcW82aTIxQUcybnJDMzJsb0J6LVdmeGhDdFFmLTVSaXVmUEhqT1h2YUgwUHJNZTV2NVc1SFRXNWY2NF9mZEE?oc=5",
-   "organization": "Allo Bank",
-   "person": "",
-   "region": "Nasional",
-   "sentiment": "Neutral",
-   "sentimentWeight": 1,
-   "source": "CNN Indonesia",
-   "statement": "Nongkrong Sendiri atau Ramai-ramai, Seru Pakai Promo Kuliner Allo Bank CNN Indonesia",
-   "title": "Nongkrong Sendiri atau Ramai-ramai, Seru Pakai Promo Kuliner Allo Bank - CNN Indonesia",
    "topic": "Bank Artha Graha Internasional"
   },
   {
@@ -1914,6 +1943,35 @@
    "statement": "Diskon hingga 50% Tiap Hari, Hidup Lebih Seru Pakai Allo Bank PayLater CNN Indonesia",
    "title": "Diskon hingga 50% Tiap Hari, Hidup Lebih Seru Pakai Allo Bank PayLater - CNN Indonesia",
    "topic": "Bank Artha Graha Internasional"
+  },
+  {
+   "brand": "Sea Bank",
+   "channel": "Media Online",
+   "comparisonWeight": 1,
+   "date": "2026-12-11",
+   "emotion": "Trust",
+   "engagement": 0,
+   "hashtags": [
+    "#SeaBank"
+   ],
+   "id": "m5fff7960f22e",
+   "keywords": [
+    "sea bank",
+    "pedagang",
+    "pasar",
+    "jambu"
+   ],
+   "language": "Indonesia",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBKdl9WNUtMNEVsQk4tTHFjN2pZVkY2aG5vd2ZlbHNqam9scExIQ0ZIUGx3M2FSaW1VR25tYi0zNlliOHFmSXg1VmtFZ3l1UWpETnBjMkFDRE50NDV0U3c0MUh3M2pGSnVMNXMxa1R1M3Q?oc=5",
+   "organization": "Sea Bank",
+   "person": "",
+   "region": "Nasional",
+   "sentiment": "Positive",
+   "sentimentWeight": 1,
+   "source": "https://www.suaralandak.co.id/",
+   "statement": "Pedagang Pasar Jambu Dua Didorong Perluas Usaha Lewat Digitalisasi https://www.suaralandak.co.id/",
+   "title": "Pedagang Pasar Jambu Dua Didorong Perluas Usaha Lewat Digitalisasi - https://www.suaralandak.co.id/",
+   "topic": "Program Digital Banking"
   },
   {
    "brand": "Allo Bank",
@@ -2673,35 +2731,6 @@
    "brand": "Bank Saqu",
    "channel": "Media Online",
    "comparisonWeight": 1,
-   "date": "2026-12-04",
-   "emotion": "Trust",
-   "engagement": 0,
-   "hashtags": [
-    "#BankSaqu"
-   ],
-   "id": "mdc73d97a4573",
-   "keywords": [
-    "bank saqu",
-    "makan",
-    "akhir",
-    "tahun"
-   ],
-   "language": "Indonesia",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8yRTZocFctUzM3OGp5d1EycTc1NElnWmRsQ3l5d2duNVloZzVGNUg4dXUxVnVKWWlqdzFQa0VCWE5NWnVFUWZta2ZpMmJfeTNPQkNVSlJTUnhuYWFEckJ6T3h2NzV6UQ?oc=5",
-   "organization": "Bank Saqu",
-   "person": "",
-   "region": "Nasional",
-   "sentiment": "Neutral",
-   "sentimentWeight": 1,
-   "source": "TradingView",
-   "statement": "Makan Enak Akhir Tahun! Serbu Promo HokBen Cashback 50% Pakai Bank Saqu, yuk TradingView",
-   "title": "Makan Enak Akhir Tahun! Serbu Promo HokBen Cashback 50% Pakai Bank Saqu, yuk - TradingView",
-   "topic": "Bank Artha Graha Internasional"
-  },
-  {
-   "brand": "Bank Saqu",
-   "channel": "Media Online",
-   "comparisonWeight": 1,
    "date": "2026-12-03",
    "emotion": "Trust",
    "engagement": 0,
@@ -2725,35 +2754,6 @@
    "source": "Media Asuransi News",
    "statement": "Kenaikan Suku Bunga BI Diperkirakan Tekan Penjualan Kendaraan pada 2027 Media Asuransi News",
    "title": "Kenaikan Suku Bunga BI Diperkirakan Tekan Penjualan Kendaraan pada 2027 - Media Asuransi News",
-   "topic": "Bank Artha Graha Internasional"
-  },
-  {
-   "brand": "IBK Bank",
-   "channel": "Media Online",
-   "comparisonWeight": 1,
-   "date": "2026-12-03",
-   "emotion": "Trust",
-   "engagement": 0,
-   "hashtags": [
-    "#IBKBank"
-   ],
-   "id": "m55ae7615c4d8",
-   "keywords": [
-    "ibk bank",
-    "kejar",
-    "float",
-    "persen"
-   ],
-   "language": "Indonesia",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9qT3MxZlFjVXlsMVF2TGNtckdPcGhJSjFydjR1YmpWdHN2anpYazlCblNuVF84MUp0YjlBZ0lFQ1Y1R2ZnWFJuZG1QQS1PTmRPYXl6LTRmQTBfRmtscDJ6dFhYc3Jzdw?oc=5",
-   "organization": "Bank Indonesia",
-   "person": "",
-   "region": "Nasional",
-   "sentiment": "Neutral",
-   "sentimentWeight": 1,
-   "source": "Demokratis.co.id",
-   "statement": "IBK Bank Indonesia Kejar Free Float 15 Persen hingga 2029 Demokratis.co.id",
-   "title": "IBK Bank Indonesia Kejar Free Float 15 Persen hingga 2029 - Demokratis.co.id",
    "topic": "Bank Artha Graha Internasional"
   },
   {
